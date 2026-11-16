@@ -1,0 +1,158 @@
+% Appendices (placed after the references). App. D numbers from results_review/data/surrogate_check.json
+% and feasibility_ablation.json (HEADLINE_NUMBERS.md section P).
+
+\section{Ring and MZI Readout}
+\label{app:mzi}
+
+An MZI phase is proportional to $\neff$, so its row in $\mathbf{J}$ is parallel to the ring's $\neff$ row and only
+lowers the effective $\neff$ noise. For the sets of Table~\ref{tab:summary}, the CRLB with ring and MZI equals the CRLB
+of the ring alone with the combined $\neff$ noise to better than one part in $10^{12}$. For the two-width set, adding an
+MZI per structure lowers the bound from \qty{0.393}{\degree} (rings only) to \qty{0.389}{\degree}. If the MZI phase is
+three times noisier than our derived value, the bound is \qty{0.392}{\degree}; at ten times it is \qty{0.393}{\degree},
+the ring-only value. The MZI gain therefore depends on locating a broad fringe as precisely as a narrow resonance, an
+assumption we cannot support from the literature, and we base the proposal on rings. Several results were computed with
+the MZI included, and we label them as such.
+
+\section{Measurement-Model Variants}
+\label{app:noise}
+
+Fig.~\ref{fig:noise} shows how the two-width set (ring and MZI) responds to departures from the baseline noise model. A
+correlation between the $\neff$ and $\ngr$ errors of a ring lowers the bound. At the derived $\rho=-1/\sqrt2$ it gives
+\qty{0.336}{\degree}, and at $\rho=0.9$ it gives \qty{0.300}{\degree}. Treating the errors as independent is therefore
+conservative.
+
+A wavelength-calibration offset common to all rings matters. Left unknown, it raises the bound to \qty{1.07}{\degree}. A
+differential formulation does not recover the loss. With the resonances replaced by their differences from one
+reference structure and $\ngr$ taken from the free spectral range, which an offset does not change, the bound is
+\qty{1.07}{\degree} (\qty{1.08}{\degree} for rings alone), identical to the unknown-offset value, because differencing
+removes exactly the information that an unknown offset removes. An absolute reference does recover it. For a common
+reference error of \qty{0.1}{pm}, \qty{1}{pm} or \qty{5}{pm} the bound stays at \qty{0.389}{\degree} (rings alone,
+\qty{0.393}{\degree}). It rises by \qty{10}{\percent} only at a reference error of \qty{179}{pm} and doubles at
+\qty{902}{pm}. These requirements are loose compared with a gas-cell reference: the line centres of the NIST
+H$^{13}$C$^{14}$N cell SRM~2519a are certified to expanded uncertainties ($k=2$) of \qtyrange{0.04}{0.24}{pm}, and NIST
+describes procedures for calibration uncertainties below \qty{3}{pm} and from 3 to \qty{30}{pm}~\cite{nist2519a}. A cell
+fixes the laser at its lines; it does not remove the shift of the rings themselves with chip temperature, which the
+temperature results below address. If the reference error is instead independent for each structure, as for rings read
+in separate uncalibrated sweeps, the bound is \qty{0.389}{\degree}, \qty{0.396}{\degree} and \qty{0.441}{\degree} at
+0.1, 1 and \qty{5}{pm}.
+
+Temperature as a shared unknown changes little. With a prior of \qty{1}{K} the bound is \qty{0.392}{\degree}, and with
+no prior \qty{0.412}{\degree}. An independent temperature drift of each structure between its readouts is more
+damaging: at \qty{10}{mK} per structure the bound is \qty{0.393}{\degree}, and at \qty{100}{mK} it is
+\qty{0.460}{\degree}.
+
+\begin{figure}[!t]
+\centering
+\includegraphics{fig7_noise}
+\caption{Strip-angle CRLB of the two-width set under variants of the measurement model: stage~D, realistic priors,
+\qty{1}{pm}, ring and MZI unless the row states otherwise. Dotted line: baseline. Correlated ring errors lower the bound;
+an unknown calibration offset raises it most.}
+\label{fig:noise}
+\end{figure}
+
+\section{Spatial Correlation and Placement}
+\label{app:layout}
+
+\input{sections/tab_correlation}
+
+The replication results of Section~\ref{sec:replication} assume that the offsets of different copies are independent.
+Real variation is spatially correlated: the wavelength mismatch between identical rings grows with their
+separation~\cite{chrostowski2014}, and layout-aware models simulate correlated variation on a spatial
+grid~\cite{lu2017}. We found no published correlation length, so we assumed lengths $L$ of 0.05 to \qty{5}{mm} and
+correlated the offsets as $\exp(-d/L)$, with the copies placed in cells of pitch $s$, each cell holding one copy of every
+design. Two limiting models bracket the result (Table~\ref{tab:correlation}). If one random field acts on all
+structures, neighbouring designs share most of their offset, the fit absorbs the shared part, and fewer copies are
+needed: 8 for twice the bound at $L=\qty{1}{mm}$ and $s=\qty{0.15}{mm}$, against 34 for independent offsets. If instead
+only copies of the same design are correlated, nearby copies repeat one another, and more copies are needed unless they
+are spread out: at $L=\qty{1}{mm}$, 99 copies at $s=\qty{0.5}{mm}$ and more than 256 at $s=\qty{0.15}{mm}$. The first
+model favours compact cells, the second favours copies spaced by more than $L$. Which one applies depends on how much of
+the local variation is common to different designs at one place, which is the quantity that
+Section~\ref{sec:systematic} shows to be critical.
+
+Larger arrays also span process gradients. In the joint fit a linear gradient acts through the mean position of each
+design, so placement sets its effect. We modeled three placements in a rectangular array of $n\sqrt{N}$ columns and
+$\sqrt{N}$ rows at an assumed \qty{50}{\micro m} pitch, with $n$ the number of designs and the gradient along the
+columns: blocked (all copies of a design together), interleaved (one of each design repeated) and mirrored (interleaved
+cells in alternating order). For the two-width set at $N=16$, with spreads of \qty{0.3}{nm}, \qty{0.3}{\degree} and
+\qty{0.1}{nm}, the angle bias is \qty{2.34}{\degree} per nm/mm of thickness gradient when blocked, \qty{0.584}{\degree}
+when interleaved and zero when mirrored; per nm/mm of width gradient the values are \qty{-0.31}{\degree},
+\qty{-0.077}{\degree} and zero. For the blocked array the bias grows with $N$ (\qty{4.71}{\degree} at $N=64$), because
+the design centroids move apart, while for the interleaved array it does not (\qty{0.589}{\degree}). Fitting the
+gradient instead leaves the bound of the interleaved and mirrored arrays at \qty{1.11}{\degree}, its value without a
+gradient, and raises it for the blocked array
+(\qty{1.21}{\degree}). Xing \textit{et~al.}\ report a width trend below \qty{1}{nm} across a die and
+location-dependent thickness differences of \qty{0.4}{nm} and \qty{1.5}{nm} on two dies~\cite{xing2018}, without giving
+a die size, so we quote the gain per unit gradient. The model covers linear gradients only. It does not include
+curvature, short-range correlation or differences in local pattern density, and mirrored placement cancels the first
+order only.
+
+\section{Surrogate Model and Monte Carlo Details}
+\label{app:surrogate}
+
+\textit{Surrogate model.} Because thousands of fits need fast forward evaluations, each structure's $\neff$ and $\ngr$
+were represented by a polynomial in its own inputs (width, thickness, angle, slab, $\nsi$, $\nox$ for ribs; mid-height
+width, thickness and indices for strips, which encodes the symmetry), fitted to femwell solves on a Latin hypercube in a
+box of $\pm6$ marginal CRLB standard deviations around nominal, with the polynomial degree chosen by leave-one-out error.
+On held-out solves the strip surrogates are within $0.33\,\sigma_\phi$ in $\neff$ (with $\sigma_\phi$ expressed as an
+$\neff$ noise) and the 400--\qty{600}{nm} ribs within $1.13$--$2.24\,\sigma_\phi$. The \qty{300}{nm} ribs miss by
+$7.23\,\sigma_\phi$ (\qty{90}{nm} slab) and $27\,\sigma_\phi$ (\qty{50}{nm} slab). For these weakly confined ribs the
+misses come from femwell's remeshing scatter between unrelated geometries, which no smooth model can follow; the same
+scatter cancels within one finite-difference stencil, as the fixed-mesh check shows.
+
+\textit{Fits.} Each surrogate-data case uses 2000 noise realizations at $\sigma_\lambda=\qty{1}{pm}$, with prior centers
+drawn from the priors, and bounded nonlinear least squares from five starts (nominal and four random points in the box).
+A fit is flagged when it ends at the box edge, and as ambiguous when another start reaches a $\chi^2$ within 1 of the
+best with a different angle.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics{fig4_montecarlo}
+\caption{Monte Carlo fits of 2000 simulated noisy measurement sets per set at $\sigma_\lambda=\qty{1}{pm}$
+(stage~D, realistic priors, ring and MZI, bounded nonlinear least squares on the surrogate model). (a)~Histograms of
+the fitted strip angle for strip TE rings at five widths plus one \qty{500}{nm} rib (grey) and plus ribs of
+\qty{300}{nm} and \qty{500}{nm} (orange), both on a \qty{50}{nm} slab; dotted lines mark the $\pm\qty{3}{\degree}$ fit
+box. With one rib the fits spread over the whole box along the width/angle valley. (b)~Fitted-angle histograms for the
+two-width set and the best set of eight (\qty{90}{nm} slab) with Gaussians of the CRLB width (lines). With two or more
+rib widths the fit scatter matches the bound.}
+\label{fig:mc}
+\end{figure*}
+
+\textit{Surrogate data.} Fig.~\ref{fig:mc} compares the nonlinear fits on surrogate data with the bound. For the
+two-width set the fitted angles have a standard deviation of \qty{0.398}{\degree} (\qtyrange{0.385}{0.410}{\degree},
+95\% bootstrap interval), 1.02 times the CRLB, with a bias of \qty{-0.015 \pm 0.0089}{\degree}; none of the 2000 fits
+failed, ended ambiguous or reached the box edge. For the best set the spread is \qty{0.132}{\degree}
+(\qtyrange{0.125}{0.140}{\degree}), 0.95 times the CRLB, with a bias of \qty{0.0075 \pm 0.003}{\degree}; 4 fits ended at
+the box edge and none failed. The spread is slightly below the femwell CRLB because the surrogate's own bound at nominal
+is \qty{0.125}{\degree}; its \qty{300}{nm}-rib slopes are a smooth fit through the remeshing scatter. With one rib the
+linearized bound is \qty{29.5}{\degree}, so the $\pm\qty{3}{\degree}$ fit box confines the estimates, and the data do
+not: 1190 of the 2000 fits end at the edge of the box, 12 are ambiguous and 20 fail. The fitted widths and angles lie on
+a line of slope \qty{3.84}{nm} per degree with a correlation of 0.999998 (Fig.~\ref{fig:mc}(a)).
+
+\textit{Femwell data.} Fits that take both the data and the model from the surrogate cannot show what the surrogate's
+own errors do to the estimate. For the test of Section~\ref{sec:surrcheck}, the 20 parameter vectors per set were
+solved with femwell on the r12 mesh (160 solves for the best set, 140 for the two-width set), and these mode indices
+served as noiseless data; all fits used the surrogate as the model and the settings above. At these geometries the
+surrogate follows the strips to within $0.863\,\sigma_\phi$ in $\neff$, and its $\ngr$ errors stay below
+$0.0524\,\sigma_{\ngr}$. The \qty{300}{nm} ribs are again the weak point. On the \qty{50}{nm} slab their $\neff$ misses
+femwell by $5.17\,\sigma_\phi$ RMS and by $12.4\,\sigma_\phi$ at worst, and on the \qty{90}{nm} slab by
+$1.52\,\sigma_\phi$ and $3.37\,\sigma_\phi$.
+
+The two-width set does not pass these errors on to the angle (Section~\ref{sec:surrcheck}). The best set of eight does
+not reach its bound on femwell data. Its spread is \qty{0.207}{\degree} (\qtyrange{0.186}{0.225}{\degree}), 1.49 times
+the CRLB of \qty{0.139}{\degree}, and 14 fits end at the box edge, even though the surrogate errors on its
+\qty{300}{nm} rib are the smaller of the two.
+
+To locate this gap we repeated the 500 fits with the same noise draws and the data of some structures taken from the
+surrogate. Replacing only the \qty{300}{nm} rib with surrogate data leaves the spread at \qty{0.199}{\degree}
+(\qtyrange{0.18}{0.22}{\degree}), and keeping femwell data for that rib alone gives \qty{0.166}{\degree}, no more than
+the \qty{0.169}{\degree} obtained with surrogate data everywhere. The data error of the \qty{300}{nm} rib therefore does
+not explain the gap, and for the two-width set the much larger error of its \qty{300}{nm} rib has no effect either
+(\qty{0.402}{\degree} against \qty{0.403}{\degree}). Two other contributions remain. With surrogate data everywhere the
+spread is already 1.21 times the CRLB at these perturbed truths, against 0.95 times at the nominal point, so part of the
+gap appears without any model error, away from the nominal parameters. The rest, from \qty{0.169}{\degree} to
+\qty{0.207}{\degree}, requires femwell data for the other structures, among which the 400 to \qty{600}{nm} ribs have the
+largest surrogate errors, 0.329 to $0.613\,\sigma_\phi$ RMS. With 500 fits these intervals overlap, so the split between
+the two is approximate. This test does not address the effect of the \qty{300}{nm} rib derivatives on the bound itself,
+which moves by \qty{-15.3}{\percent} with fixed-mesh derivatives. We take \qty{0.39}{\degree} for the two-width set as
+the result that holds with an independent forward model, and report the best set as a CRLB of \qty{0.139}{\degree}
+shown beside its \qty{0.21}{\degree} spread on femwell data.

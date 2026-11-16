@@ -1,0 +1,61 @@
+\documentclass[journal]{IEEEtran}
+
+% ---------------------------------------------------------------- packages
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{siunitx}
+\sisetup{range-phrase=--, range-units=single, separate-uncertainty=true, group-digits=integer}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+
+% ---------------------------------------------------------------- todo notes
+% Set to true to hide every \todo{} for a clean version.
+\newif\iffinal
+\finalfalse
+\iffinal
+  \newcommand{\todo}[1]{}
+\else
+  \usepackage[colorinlistoftodos,textsize=scriptsize]{todonotes}
+  \setuptodonotes{inline,color=yellow!40}
+\fi
+
+\graphicspath{{figures/}}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\neff}{n_\mathrm{eff}}
+\newcommand{\ngr}{n_\mathrm{g}}
+\newcommand{\nsi}{n_\mathrm{Si}}
+\newcommand{\nox}{n_\mathrm{ox}}
+\newcommand{\sth}{\sigma_\theta}
+
+\begin{document}
+
+\title{Identifiability of the Waveguide Sidewall Angle in Silicon Photonic Test Structures}
+
+\author{\todo{author names: Unmol Sharma and David [co-author surname]}Unmol~Sharma and David~[LAST NAME]%
+\thanks{\todo{manuscript dates}Manuscript received [date]; revised [date].}%
+\thanks{\todo{affiliations and e-mails of both authors}U.~Sharma is with Vanderbilt University, Nashville, TN, USA (e-mail: [e-mail]).
+D.~[LAST NAME] is with the SOL Lab, Vanderbilt University, Nashville, TN, USA (e-mail: [e-mail]).}%
+\thanks{\todo{corresponding author}}}
+
+\maketitle
+
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/theory}
+\input{sections/structures}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\section*{Acknowledgment}
+\todo{acknowledgments: funding, lab, people}
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\end{document}

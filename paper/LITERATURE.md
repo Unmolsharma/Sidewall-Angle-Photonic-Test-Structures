@@ -419,16 +419,16 @@ All five extract width, thickness (and, in Butt et al., material indices) from r
 
 ### jiao2025
 
-- **Citation:** Lihong (Heidi) Jiao, Fedor Pikus, "Silicon Waveguides and Temperature-Dependent Performance", Mastering Optoelectronics - Fundamentals, Applications, and Innovations [Working Title], 2025, doi:10.5772/intechopen.1011647
-- **Verified:** VERIFIED (registry record) (abstract from crossref)
+- **Citation:** Lihong (Heidi) Jiao, Fedor Pikus, "Silicon Waveguides and Temperature-Dependent Performance", Advanced Optoelectronics and Photonic Technologies - Fundamentals, Devices, and Emerging Applications [Working Title], 2025, doi:10.5772/intechopen.1011647
+- **Verified:** VERIFIED (chapter page read 2026-11-16, Section 2.3 quoted in results_final/CITATIONS.md) (abstract from crossref)
 - **Summary:** Book chapter on silicon waveguides and their temperature dependence, with effective-index-method values for strip and rib.
 - **Cite for:** EIM n_eff of the 500 nm rib (2.602)
 - **Relation to our work:** Validation only.
 
 ### nist2519a
 
-- **Citation:** Sarah L. Gilbert, William C. Swann, Chih-Ming Wang, "Hydrogen cyanide H13C14N absorption reference for 1530 nm to 1565 nm wavelength calibration - SRM 2519a", NIST Special Publication 260-137, Gaithersburg, MD, 2005, doi:10.6028/NIST.SP.260-137
-- **Verified:** VERIFIED (NIST certificate and SP 260-137 read; quotes in results_final/CITATIONS.md)
+- **Citation:** National Institute of Standards and Technology, "Certificate of Analysis, Standard Reference Material 2519a: High Resolution Wavelength Calibration Reference for 1530 nm - 1565 nm, Hydrogen Cyanide {H$^{13}$C$^{14}$N}", NIST, Gaithersburg, MD, certificate issue date 13 May 2005, \url{https://tsapps.nist.gov/srmext/certificates/archives/2519a.pdf}, 2005
+- **Verified:** VERIFIED (SRM 2519a certificate read 2026-11-16; quotes in results_final/CITATIONS.md)
 - **Summary:** NIST standard reference gas cell for the 1530-1565 nm band: 54 H13C14N line centres certified with expanded (k = 2) uncertainties of 0.04-0.24 pm, with suggested calibration procedures for accuracies below 3 pm and from 3 to 30 pm.
 - **Cite for:** accuracy attainable for an absolute wavelength reference
 - **Relation to our work:** Sets the scale of the absolute reference that the two-width set needs; our reference sweep (0.1, 1 and 5 pm) brackets the certified lines and the two suggested procedures.

@@ -17,7 +17,9 @@ A candidate set is a subset of the strips together with ribs from one partial et
 thickness, since a test chip normally carries one partial-etch step. Sets contain at most eight structures. The
 objective is the CRLB $\sth$ of the strip angle at stage~D with realistic priors (Section~\ref{sec:theory}), and we
 minimize it by exhaustive enumeration of all admissible sets of each size. Ring-only searches also require at least
-one strip and one rib. A greedy search that adds one structure at a time serves as a check on the enumeration.
+one strip and one rib. A greedy search that adds one structure at a time serves as a check on the enumeration. It reached the exhaustive
+optimum in 25 of the 32 stage, prior and slab cases we compared and fell short in 7, with a bound up to a factor of 1.12
+larger.
 
 \subsection{Counting unknowns}
 
@@ -29,10 +31,5 @@ width of the same rib adds two observables and no unknowns. The two widths sense
 weights, which frees the rib's width information to break the strip degeneracy. Stage~B, where the rib shares the
 strip angle, is the exception, because one rib then adds only one unknown.
 
-\subsection{What the MZI adds}
-
-An MZI phase is proportional to $\neff$, so its row in $\mathbf{J}$ is parallel to the ring's $\neff$ row and only
-lowers the effective $\neff$ noise. For the two sets discussed in Section~\ref{sec:results}, the CRLB with ring and MZI
-equals the CRLB of the ring alone with the combined $\neff$ noise to better than one part in $10^{12}$. Because the
-two-width set gains about \qty{1}{\percent} from the MZI (Section~\ref{sec:mzi}), we propose ring-only test
-structures. Several results below were computed with the MZI included, and we label them as such.
+Adding an MZI to each ring changes the bound of the proposed set by about \qty{1}{\percent} (Appendix~\ref{app:mzi}),
+so we propose rings only. Several results below were computed with the MZI included, and we label them as such.

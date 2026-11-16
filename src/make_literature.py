@@ -27,10 +27,14 @@ MANUAL = {
                         title='Temperature-dependent absolute refractive index measurements of synthetic fused silica',
                         venue='arXiv:0805.0091', year=2008, doi='10.48550/arXiv.0805.0091',
                         status='VERIFIED (full text read; quotes in results_final/CITATIONS.md)', topic='noise'),
-    'nist2519a': dict(type='report', authors=['Sarah L. Gilbert', 'William C. Swann', 'Chih-Ming Wang'],
-                      title='Hydrogen cyanide H13C14N absorption reference for 1530 nm to 1565 nm wavelength calibration - SRM 2519a',
-                      venue='NIST Special Publication 260-137, Gaithersburg, MD', year=2005, doi='10.6028/NIST.SP.260-137',
-                      status='VERIFIED (NIST certificate and SP 260-137 read; quotes in results_final/CITATIONS.md)', topic='noise'),
+    # The DOI 10.6028/NIST.SP.260-137 resolves to the 1998 SP for the original SRM 2519 (1530-1560 nm), not to SRM 2519a, so
+    # the 2519a certificate itself (the source of every value we quote) is cited instead (checked 2026-11-16).
+    'nist2519a': dict(type='report', authors=['{{National Institute of Standards and Technology}}'],
+                      title='Certificate of Analysis, Standard Reference Material 2519a: High Resolution Wavelength Calibration Reference '
+                            'for 1530 nm - 1565 nm, Hydrogen Cyanide {H$^{13}$C$^{14}$N}',
+                      venue=r'NIST, Gaithersburg, MD, certificate issue date 13 May 2005, \url{https://tsapps.nist.gov/srmext/certificates/archives/2519a.pdf}',
+                      year=2005, doi=None,
+                      status='VERIFIED (SRM 2519a certificate read 2026-11-16; quotes in results_final/CITATIONS.md)', topic='noise'),
     'femwell': dict(type='software', authors=['Helge Gehring'], title='femwell: mode solver for photonic and electric waveguides based on FEM, version 0.1.12',
                     venue='https://github.com/HelgeGehring/femwell', year=None, doi=None, status='VERIFIED (installed package metadata)', topic='solver'),
     'empy': dict(type='software', authors=[], title='EMpy (ElectroMagneticPython), version 2.2.3', venue='https://github.com/lbolla/EMpy',
@@ -39,6 +43,10 @@ MANUAL = {
 
 # registry records upgraded after the full text was read (quotes in results_final/CITATIONS.md)
 FULLTEXT = {
+    # Crossref gives the book as "Mastering Optoelectronics ..."; the IntechOpen chapter page (read 2026-11-16) gives the edited
+    # volume below, eds. D. G. Popescu and M. S. Nazir, and Section 2.3 states n_eff = 2.602 for the 500 nm rib on a 90 nm slab.
+    'jiao2025': dict(venue='Advanced Optoelectronics and Photonic Technologies - Fundamentals, Devices, and Emerging Applications [Working Title]',
+                     status='VERIFIED (chapter page read 2026-11-16, Section 2.3 quoted in results_final/CITATIONS.md)'),
     'xing2018': dict(page='1008-1020', abstract_source=None,
                      status='VERIFIED (full text read, pp. 1008-1020; quotes with pages in results_final/CITATIONS.md)'),
 }
@@ -185,7 +193,7 @@ TOPICS = [('extraction', 'Optical extraction of waveguide geometry'), ('variabil
 
 
 def cite(r):
-    au = r.get('authors') or []
+    au = [x.strip('{}') for x in (r.get('authors') or [])]
     a = ', '.join(au[:6]) + (' et al.' if len(au) > 6 else '')
     parts = [a, f"\"{html.unescape(r.get('title', ''))}\"", html.unescape(r.get('venue') or '')]
     for k, lab in (('volume', 'vol. '), ('issue', 'no. '), ('page', '')):

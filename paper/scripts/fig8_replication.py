@@ -1,5 +1,5 @@
 """Fig. 8: strip-angle CRLB versus the number of copies N of each structure, for four levels of independent local
-variation, with the shared-parameter bound of one copy (and 1.5x, 2x) and the shared-parameter bound at the same N.
+variation (two-width set), with the shared-parameter bound of one copy (and 1.5x, 2x) and the shared-parameter bound at the same N.
 Stage D, realistic priors, 1 pm, ring and MZI.
 
 Data: results_review/data/feasibility.json (replication.<set>.ring_mzi)."""
@@ -17,9 +17,10 @@ def shade(c, f):
 def main():
     style.setup()
     R = style.load('results_review/data/feasibility.json')
-    fig, axes = plt.subplots(1, 2, figsize=(style.DOUBLE, 2.5), sharey=True)
+    fig, ax0 = plt.subplots(figsize=(style.SINGLE, 2.6))
+    axes = [ax0]
     N = [1, 4, 16, 64, 256]
-    sets = [('two', 'Two-width set (50 nm slab)', style.C['rib50']), ('best', 'Best set of 8 (90 nm slab)', style.C['rib90'])]
+    sets = [('two', 'Two-width set (50 nm slab)', style.C['rib50'])]
     marks = dict(low='o', moderate='s', high='^', worst='D')
     shades = dict(low=0.4, moderate=0.6, high=0.8, worst=1.0)
     for ax, (name, title, col), letter in zip(axes, sets, 'ab'):
@@ -35,10 +36,9 @@ def main():
         ax.set_xticks(N)
         ax.set_xticklabels([str(n) for n in N])
         ax.set_xlabel('Copies of each structure, $N$')
-        ax.text(0.03, 0.05, f'({letter}) {title}', transform=ax.transAxes, fontsize=7.5, fontweight='bold', va='bottom')
-        ax.legend(loc='upper right', handletextpad=0.4, borderaxespad=0.3, labelspacing=0.2, title=r'$\sigma_w,\ \sigma_\theta,\ \sigma_t$', title_fontsize=7)
+        ax.legend(loc='upper right', handletextpad=0.4, borderaxespad=0.3, labelspacing=0.15, fontsize=6.5, title=r'$\sigma_w,\ \sigma_\theta,\ \sigma_t$', title_fontsize=6.5)
     axes[0].set_ylabel(r'CRLB $\sigma_\theta$ (°)')
-    axes[0].set_ylim(0.005, 300)
+    axes[0].set_ylim(0.02, 60)
     style.save(fig, 'fig8_replication.pdf')
 
 

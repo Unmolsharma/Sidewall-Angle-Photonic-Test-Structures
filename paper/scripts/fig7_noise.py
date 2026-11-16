@@ -1,4 +1,4 @@
-"""Fig. 7: strip-angle CRLB of the two headline sets under variants of the measurement model (stage D, realistic
+"""Fig. 7: strip-angle CRLB of the two-width set under variants of the measurement model (stage D, realistic
 priors, 1 pm unless stated): correlation rho between the n_eff and n_g errors of one ring (the derived value
 -1/sqrt(2) and 0.9), an unknown common wavelength-calibration offset and one known to 10 pm, temperature as a shared
 unknown, an independent temperature drift per structure (10 mK), ring-only readout, and MZIs read 3x worse than rings.
@@ -24,18 +24,18 @@ def main():
             ('rings only', lambda n: R['mzi'][n]['ring_only'])]
     fig, ax = plt.subplots(figsize=(style.SINGLE, 2.7))
     y = np.arange(len(rows))[::-1]
-    for name, c, m, dy in (('two', style.C['rib50'], '^', 0.13), ('best', style.C['rib90'], 'v', -0.13)):
+    for name, c, m, dy in (('two', style.C['rib50'], '^', 0.0),):
         v = [f(name) for _, f in rows]
         ax.plot(v, y + dy, m, color=c, ms=4.5, ls='none', label={'two': 'two rib widths', 'best': 'best set of 8'}[name])
         ax.axvline(v[0], color=c, ls=':', lw=0.7)
     ax.set_yticks(y)
     ax.set_yticklabels([r for r, _ in rows], fontsize=7)
     ax.set_xscale('log')
-    ax.set_xlim(0.07, 1.6)
-    ax.set_xticks([0.1, 0.2, 0.5, 1])
-    ax.set_xticklabels(['0.1', '0.2', '0.5', '1'])
+    ax.set_xlim(0.25, 1.6)
+    ax.set_xticks([0.3, 0.5, 1])
+    ax.set_xticklabels(['0.3', '0.5', '1'])
+    ax.xaxis.set_minor_formatter(plt.NullFormatter())
     ax.set_xlabel(r'CRLB $\sigma_\theta$ (°)')
-    ax.legend(loc='lower right', handletextpad=0.2, borderaxespad=0.3)
     style.save(fig, 'fig7_noise.pdf')
 
 

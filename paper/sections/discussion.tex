@@ -5,8 +5,8 @@
 
 Width and thickness monitors made of strips cannot report the sidewall angle of an oxide-clad full etch, however
 many they are and in whichever polarization. The cost of that blindness is a misprediction of rib devices of
-\qty{710.8}{pm} per degree of tilt. That is comparable to the \qty{841.5}{pm} within-die spread that Zortman \textit{et~al.}\
-reported for microdisks, whose across-wafer spread was \qty{8.014}{nm}~\cite{zortman2010}, and well above the
+\qty{711}{pm} per degree of tilt. That is comparable to the \qty{841}{pm} within-die spread that Zortman \textit{et~al.}\
+reported for microdisks, whose across-wafer spread was \qty{8.01}{nm}~\cite{zortman2010}, and well above the
 \qty{\pm 32}{pm} accuracy reached by trimming~\cite{jayatilleka2021}. A bound of
 \qty{0.39}{\degree} on the angle sounds coarse next to these numbers. What a designer uses, however, is the predicted
 resonance of other devices, and in the ideal case of shared parameters the two-width set predicts a strip ring to
@@ -14,7 +14,7 @@ resonance of other devices, and in the ideal case of shared parameters the two-w
 is uncertain, but the combination of angle, width and thickness that sets each resonance is not. These are ideal-case values. With local
 offsets of \qty{0.3}{nm}, \qty{0.3}{\degree} and \qty{0.1}{nm}, the extraction still pins the local process mean, to \qty{56.5}{pm} for the
 strip ring with 34 copies, but an individual new ring differs from that mean by its own offsets, \qty{735}{pm} for the strip ring. The predicted true wavelength
-inherits the error of the absolute reference, for example \qty{10.01}{pm} with a \qty{10}{pm} reference, and degrades to \qty{982.2}{pm} without one. What the same
+inherits the error of the absolute reference, for example \qty{10.0}{pm} with a \qty{10}{pm} reference, and degrades to \qty{982}{pm} without one. What the same
 instrument reads for another device stays at \qty{0.458}{pm} in either case.
 
 \subsection{When the shared-parameter assumption breaks}
@@ -22,7 +22,7 @@ instrument reads for another device stays at \qty{0.458}{pm} in either case.
 The central limitation is the assumption, shared by every multi-device extraction~\cite{nrc2026}, that all
 structures of a set see the same process. Section~\ref{sec:variation} shows that the angle extraction is far more
 sensitive to it than a width or thickness extraction. The bound of the two-width set doubles once the structures'
-widths differ by \qty{0.03938}{nm} or their angles by \qty{0.01749}{\degree}, and uncorrected offsets of
+widths differ by \qty{0.04}{nm} or their angles by \qty{0.017}{\degree}, and uncorrected offsets of
 \qty{0.25}{\degree} produce biases of tens of degrees. For comparison, the best linewidth control reported for a
 CMOS line is \qty{0.6}{nm} within a chip~\cite{selvaraja2010}, and the mismatch between identical rings grows with
 their separation~\cite{chrostowski2014}, with layout-dependent systematic components~\cite{xing2023}. The closest
@@ -40,13 +40,13 @@ the requirement differs for random and systematic offsets. Random differences be
 replication (Section~\ref{sec:replication}). Systematic offsets that follow a design, for example through its width or
 surrounding pattern density~\cite{xing2023}, cannot be averaged. If they are smooth in width and shared by strips and ribs
 they can be fitted (Section~\ref{sec:systematic}); an uncorrected angle trend of \qty{0.25}{\degree} per \qty{100}{nm}, by contrast,
-biases the two-width estimate by \qty{6.869}{\degree}. Offsets of the ribs relative to the strips, and above all between
+biases the two-width estimate by \qty{6.87}{\degree}. Offsets of the ribs relative to the strips, and above all between
 the two rib widths, cannot be fitted and must be known independently. Because the ribs and strips come from different
 etch steps, such offsets are plausible, and their size is the first thing a test chip should measure.
 
 We keep the two-width set as the proposal because it is the set whose bound has been reached with an independent forward model
 (Section~\ref{sec:surrcheck}). Its advantage in tolerance appears only at the small spreads that double each bound. At the spreads reported for real processes
-the best set has the lower bound (Table~\ref{tab:local}), with the numerical caveat of Section~\ref{sec:surrcheck}.
+the best set has the lower bound (Section~\ref{sec:multi}), with the numerical caveat of Appendix~\ref{app:surrogate}.
 
 \subsection{What it would take}
 
@@ -75,7 +75,7 @@ and the co-location requirement above to make the conversion meaningful.
 
 The results are simulations, and no device was fabricated or measured. The symmetry argument is first-order and holds
 for oxide above and below the core. An air-clad strip is not mirror-symmetric (its angle/width ratio in our solves is
-0.9782), and we computed no bound for air-clad sets. The walls are ideal trapezoids tilting about their bottom edge,
+0.978), and we computed no bound for air-clad sets. The walls are ideal trapezoids tilting about their bottom edge,
 without corner rounding or roughness, the material indices are nominal values without dispersion, and $\ngr$ uses a fixed
 \qty{5}{nm} wavelength step; none of these choices was varied. Rings are assumed to have known resonance orders and
 lengths, so that each resonance gives $\neff$ directly. A calibration offset was tested as common to all rings and as independent per structure, and an unknown
@@ -89,7 +89,7 @@ percent. Halving or doubling the rib noise relative to the strips changes the tw
 less, at most \qty{0.6}{\percent} for factor-of-two changes. The two-width bound carries a numerical uncertainty of
 about \qty{5}{\percent}, the change when the domain is enlarged. The bound of the best set of eight depends on derivative accuracy,
 moving by \qty{-15.3}{\percent} between remeshed and fixed-mesh derivatives and by \qty{-27.5}{\percent} at half the
-derivative step, and fits of femwell data spread 1.487 times its bound for reasons that the \qty{300}{nm} rib alone does not explain (Section~\ref{sec:surrcheck}). We treat the rib and strip angles as independent because the two etches are separate steps, and
+derivative step, and fits of femwell data spread 1.49 times its bound for reasons that the \qty{300}{nm} rib alone does not explain (Appendix~\ref{app:surrogate}). We treat the rib and strip angles as independent because the two etches are separate steps, and
 Section~\ref{sec:results} shows how much a link would help. The analysis covers TE ribs only and the
 \qty{1.55}{\micro m} band.
 

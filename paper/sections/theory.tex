@@ -17,7 +17,7 @@ $\boldsymbol{\Sigma}$, the Fisher information matrix is
 J_{kj}=\frac{\partial f_k}{\partial p_j},
 \label{eq:fisher}
 \end{equation}
-where $\boldsymbol{\Sigma}=\mathrm{diag}(\sigma_k^2)$ in the baseline model (Section~\ref{sec:noise}
+where $\boldsymbol{\Sigma}=\mathrm{diag}(\sigma_k^2)$ in the baseline model (Appendix~\ref{app:noise}
 relaxes this) and $\boldsymbol{\Lambda}$ is diagonal in the parameters that
 have a Gaussian prior, with entries $1/\sigma_{p,j}^2$ (a prior on a difference of two parameters adds the
 corresponding rank-one term). The CRLB on the angle is~\cite{kay1993}
@@ -46,7 +46,7 @@ and our $\neff$ noise is smaller, which is one reason we also report the bounds 
 $\sigma_\lambda$. The MZI value assumes that a broad fringe is located as well as a narrow
 resonance, and the baseline treats the three errors as independent. If $\neff$ is read from one of the two
 resonances that define the FSR, the $\neff$ and $\ngr$ errors of a ring are correlated with $\rho=-1/\sqrt2$; with
-the mean of the two resonances they are uncorrelated. Section~\ref{sec:noise} evaluates both cases, a common
+the mean of the two resonances they are uncorrelated. Appendix~\ref{app:noise} evaluates both cases, a common
 calibration offset and temperature drift. At \qty{0.1}{pm} the ring must also be held to about \qty{1.25}{mK}, since its resonance moves
 by roughly \qty{80}{pm/K}~\cite{janz2023}.
 
@@ -90,7 +90,7 @@ therefore acts exactly like a width change of $-2(y_c-y_\mathrm{pivot})\tan\thet
 
 For a strip with oxide both below and above, the structure and its mode are mirror-symmetric about mid-height, so
 $y_c=t/2$ and $R=1$ exactly. A \qty{1}{\degree} tilt is then indistinguishable from a width change of
-$t\tan(\qty{1}{\degree})=\qty{3.8401}{nm}$ for $t=\qty{220}{nm}$. The relation holds at every wavelength, so it
+$t\tan(\qty{1}{\degree})=\qty{3.84}{nm}$ for $t=\qty{220}{nm}$. The relation holds at every wavelength, so it
 holds for $\ngr$ as well as for $\neff$, for TE and TM, and for every strip width. The angle column of $\mathbf{J}$ is
 then a fixed multiple of the width column for every strip observable, $\mathbf{F}$ is singular, and no set of strips
 determines $\theta$. The rotation of the wall about mid-height that remains after removing the uniform shift is odd
