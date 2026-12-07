@@ -1,0 +1,281 @@
+\section{Results}
+\label{sec:results}
+
+Unless stated otherwise, bounds are for stage~D (width, thickness, strip angle, etch depth, rib angle, $\nsi$ and
+$\nox$ unknown) with realistic priors, $\sigma_\lambda=\qty{1}{pm}$, at derivative step $h$, and ranges are over the
+steps $h/2$, $h$ and $2h$. Bounds labelled ``ring and MZI'' include an MZI per structure. Table~\ref{tab:summary}
+collects the main sets.
+
+\begin{table}[!t]
+\caption{Strip sidewall-angle CRLB $\sth$ for the main test-structure sets (stage~D, realistic priors). Ranges are
+over the derivative steps $h/2$, $h$, $2h$. MC: standard deviation of the fitted angle at \qty{1}{pm} (ring and
+MZI), for 2000 fits with surrogate data (sur., Appendix~\ref{app:surrogate}) and 500 fits with femwell data (fw., Section~\ref{sec:surrcheck}). One rib: strip TE rings at five widths plus a \qty{500}{nm} rib; two-width: the same strips plus ribs of \qty{300}{nm} and \qty{500}{nm}. The ring-only best set of eight has a different composition from the
+ring-and-MZI one; it is a numerical optimum and not proposed (Section~\ref{sec:multi}).}
+\label{tab:summary}
+\centering
+\setlength{\tabcolsep}{1.5pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Set & \multicolumn{3}{c}{$\sth$ at \qty{1}{pm} (\si{\degree})} & \qty{0.1}{pm} & \multicolumn{2}{c}{MC (\si{\degree})} \\
+ & ring & \multicolumn{2}{c}{ring and MZI} & (\si{\degree}) & sur. & fw. \\
+ & only & $h$ & range & & & \\
+\midrule
+Strips only & $\infty$ & $\infty$ & -- & $\infty$ & -- & -- \\
+One rib (\qty{70}{nm}) & -- & 25.19 & -- & -- & -- & -- \\
+Two-width (\qty{50}{nm}) & 0.3932 & 0.3891 & 0.3891--0.3997 & 0.04077 & 0.3976 & 0.4034 \\
+Best 8 (\qty{90}{nm}) & 0.1895 & 0.139 & 0.1007--0.1473 & 0.0139 & 0.1323 & 0.2067 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Strips are blind to the angle}
+
+Fig.~\ref{fig:sections} shows the mechanism. For the strip the wall weight $W(y)$ is symmetric about mid-height and
+its centroid sits at $y_c=t/2$. For the rib the weight is concentrated near the slab corner and the centroid lies below
+the middle of the wall. The femwell derivatives follow~\eqref{eq:R}. Over all ten strips, in TE and TM and for both
+$\neff$ and $\ngr$, the ratio $(\partial n/\partial\theta)/(\partial n/\partial w)$ lies between \qty{3.84}{nm} and
+\qty{3.87}{nm} per degree, against $t\tan(\qty{1}{\degree})=\qty{3.84}{nm}$; the largest deviation is
+\qty{0.84}{\percent}. The closed-form $R$ computed from the mode-field centroid matches the femwell ratio within
+\qty{0.79}{\percent} for the strips, a median of \qty{1.25}{\percent} for the ribs, and at worst \qty{5.4}{\percent}.
+For ribs, $R$ lies between 0.831 and 0.873 on the \qty{50}{nm} slab and between 0.750 and 0.799 on the
+\qty{90}{nm} slab, and it falls as the slab thickens (Fig.~\ref{fig:ratio}). With the symmetry imposed, the best set of
+strips of any size from one to eight has an infinite bound.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics{fig1_sections}
+\caption{Why a strip cannot see its sidewall angle. (a)~Oxide-clad strip, \qty{500}{nm}~$\times$~\qty{220}{nm}, and
+(b)~rib, \qty{500}{nm} wide on a \qty{90}{nm} slab, both TE at $\lambda=\qty{1.55}{\micro m}$, with the transverse
+intensity $|\mathbf{E}_t|^2$, the nominal wall (solid) and a tilted wall (dashed; \qty{8}{\degree}, exaggerated for
+visibility) pivoting about the bottom corner (dot). The femwell angle/width ratio $R$ is printed in each panel.
+(c)~First-order wall-perturbation weight $W$ along the right wall versus height above the pivot, normalized to its
+maximum, with the centroids $y_c$ (dashed). The strip weight is symmetric about mid-height, so a tilt is exactly a width
+change ($R=1$); the rib weight sits low on the wall, so $R<1$.}
+\label{fig:sections}
+\end{figure*}
+
+\begin{figure}[!t]
+\centering
+\includegraphics{fig2_ratio}
+\caption{Angle/width ratio $R$ of the TE ribs versus slab thickness for four rib widths (femwell derivatives at step
+$h$; $\lambda=\qty{1.55}{\micro m}$, $t=\qty{220}{nm}$, oxide-clad). Open symbols: closed form
+$R=(y_c-y_\mathrm{pivot})/(h/2)$ from the mode field at the \qty{50}{nm} and \qty{90}{nm} slabs. The line at $R=1$ is
+the strip value, set by symmetry. Every rib breaks the strip degeneracy, and thinner slabs break it least.}
+\label{fig:ratio}
+\end{figure}
+
+\subsection{One rib against unknown etch parameters}
+
+Fig.~\ref{fig:stages} follows a rib on a \qty{70}{nm} slab through the stages (ring and MZI). If the rib shares the
+strip angle (stage~B) and only its depth is unknown, one rib width already gives \qty{0.357}{\degree} and two widths
+give \qty{0.00365}{\degree}. When the rib has its own angle (stage~C), the single rib leaves the strip angle
+unidentifiable, as the count in Section~\ref{sec:structures} predicts, while the two-width set gives
+\qty{0.448}{\degree} without priors. Adding $\nsi$, $\nox$ (stage~D) and temperature (stage~E) moves the two-width
+bound to \qty{0.481}{\degree} without priors and to \qty{0.452}{\degree} and \qty{0.455}{\degree} with realistic
+priors.
+
+\begin{figure}[!t]
+\centering
+\includegraphics{fig3_stages}
+\caption{Strip sidewall-angle CRLB as process unknowns are added (B: etch depth, rib angle tied to the strip angle;
+C: separate rib angle; D: silicon and oxide indices; E: temperature), for strips alone (crosses), strips plus one
+\qty{500}{nm} rib (diamonds) and strips plus ribs of \qty{500}{nm} and \qty{300}{nm} (circles), all on a \qty{70}{nm}
+slab, without priors (open) and with realistic priors (filled), at $\sigma_\lambda=\qty{1}{pm}$, ring and MZI. Cases
+with a singular Fisher matrix are drawn in the band marked $\infty$. A second width of the same rib keeps the angle
+identifiable once the partial etch has its own angle.}
+\label{fig:stages}
+\end{figure}
+
+With a single rib whose etch angle is independent of the strip's (stage~C, \qty{70}{nm} slab, \qty{1}{pm}), prior
+knowledge improves the bound only partially. Realistic priors give $\sth=\qty{25.2}{\degree}$, knowing the etch depth to
+\qty{0.01}{nm} (far beyond what a separate thickness measurement provides) gives \qty{5.03}{\degree}, and tying the rib
+and strip angles to within \qty{1}{\degree} gives \qty{1.25}{\degree}. Two widths of the same rib reach
+\qty{0.448}{\degree} at the same stage without any of these assumptions. In stage~D with realistic priors, the single
+rib gives between \qty{24.4}{\degree} and \qty{45.4}{\degree} depending on the slab, values set by the priors.
+
+\subsection{Multi-width rib sets}
+\label{sec:multi}
+
+The two-width set consists of strip TE rings at the five widths plus ribs of \qty{300}{nm} and \qty{500}{nm} on a
+\qty{50}{nm} slab. Read by rings alone it gives $\sth=\qty{0.393}{\degree}$; adding an MZI to each ring changes the
+bound by about \qty{1}{\percent}, to \qty{0.389}{\degree} (\qtyrange{0.389}{0.400}{\degree} over steps), so we propose
+rings only (Appendix~\ref{app:mzi}). The bound is insensitive to derivative errors. On a fixed mesh it is
+\qty{0.394}{\degree} (ring and MZI), a \qty{1.3}{\percent} change, and random errors of $\pm\qty{0.3}{\percent}$ on
+every \qty{300}{nm}-rib derivative spread it only between \qty{0.364}{\degree} and \qty{0.420}{\degree} (5th to 95th
+percentile). At the best-case \qty{0.1}{pm} precision it shrinks tenfold, to \qty{0.0408}{\degree}, and it scales
+linearly with $\sigma_\lambda$ (\qty{0.196}{\degree} at \qty{0.5}{pm} and \qty{0.775}{\degree} at \qty{2}{pm}).
+
+The bound depends strongly on the slab (Fig.~\ref{fig:slab}). For rings alone it is lowest at \qty{50}{nm}
+(\qty{0.393}{\degree}), rises slowly toward thinner slabs, to \qty{0.408}{\degree} at \qty{40}{nm} and
+\qty{0.420}{\degree} at \qty{30}{nm}, and rises quickly toward thicker ones, to \qty{0.600}{\degree} at \qty{90}{nm} and
+\qty{4.09}{\degree} at \qty{150}{nm}. With an MZI the values are within \qty{1}{\percent} of these
+(\qty{0.389}{\degree}, \qty{0.403}{\degree}, \qty{0.414}{\degree}, \qty{0.597}{\degree} and \qty{4.09}{\degree}).
+Among the slabs simulated the optimum is therefore \qty{50}{nm}. Thinner slabs bring $R$ closer to 1
+(Fig.~\ref{fig:ratio}), but we have not separated that effect from the other ways the slab changes the two rib modes.
+Appendix~\ref{app:noise} tests the measurement model against correlated ring errors, a calibration offset and
+temperature; the calibration matters most, since without an absolute wavelength reference an unknown offset common to
+all rings raises the two-width bound from \qty{0.39}{\degree} to \qty{1.07}{\degree}.
+
+\begin{figure}[!t]
+\centering
+\includegraphics{fig5_slab}
+\caption{CRLB of the two-width set (strip TE rings at 400--\qty{600}{nm} plus ribs of \qty{300}{nm} and
+\qty{500}{nm}) versus slab thickness, stage~D, realistic priors, $\sigma_\lambda=\qty{1}{pm}$, ring and MZI,
+$\lambda=\qty{1.55}{\micro m}$. Bars span the derivative steps $h/2$, $h$, $2h$. The bound is lowest at \qty{50}{nm}
+and grows tenfold by \qty{150}{nm}.}
+\label{fig:slab}
+\end{figure}
+
+The exhaustive search finds lower bounds with more rib widths and some TM strips. The best set of eight with an MZI per
+structure (TE and TM strips of \qty{400}{nm} and \qty{600}{nm} and ribs of 300, 400, 500 and \qty{600}{nm} on a
+\qty{90}{nm} slab) has a bound of \qty{0.14}{\degree}, and the best ring-only set of eight \qty{0.19}{\degree}. We do not
+propose it. Its bound depends on the derivatives of the \qty{300}{nm} rib and moves by \qty{-15.3}{\percent} when they
+are taken on a fixed mesh, and fits of data from direct femwell solves spread by \qty{0.21}{\degree}, 1.49 times the
+bound, for reasons that the data error of that rib alone does not explain (Appendix~\ref{app:surrogate}). At the local
+offsets of Section~\ref{sec:replication} (\qty{0.3}{nm}, \qty{0.3}{\degree}, \qty{0.1}{nm}) one copy of it gives
+\qty{2.95}{\degree}, against \qty{4.4}{\degree} for the two-width set. We treat it as a numerical optimum and keep the
+two-width set as the result of this paper.
+
+\subsection{Monte Carlo fits}
+\label{sec:surrcheck}
+
+To test whether an actual estimator reaches the linearized bound, we fitted simulated noisy data with the full
+nonlinear model, using polynomial surrogates of the femwell solutions as the forward model
+(Appendix~\ref{app:surrogate}). The decisive test takes the data from direct femwell solves. For each set we drew 20
+parameter vectors from the CRLB covariance, solved every structure at each of them with femwell, and added 25 noise
+realizations at \qty{1}{pm}, giving 500 fits per set. For the two-width set the fitted angles scatter by
+\qty{0.403}{\degree} (\qtyrange{0.378}{0.427}{\degree}, 95\% bootstrap interval), 1.04 times the CRLB, with a mean
+error of \qty{0.025 \pm 0.018}{\degree}, and all 500 fits converge inside the box. The surrogate's errors do not reach
+the angle: replacing the femwell data of the \qty{300}{nm} rib, where the surrogate errs most, by surrogate data
+changes the spread only to \qty{0.402}{\degree}. With one rib, fits of surrogate data find the valley that the symmetry
+argument predicts. The linearized bound is \qty{29.5}{\degree}, 1190 of 2000 fits end at the edge of the
+$\pm\qty{3}{\degree}$ fit box, and the fitted widths and angles lie on a line of slope \qty{3.84}{nm} per degree with a
+correlation of 0.999998, against $t\tan(\qty{1}{\degree})=\qty{3.84}{nm}$ (Fig.~\ref{fig:mc}).
+
+\subsection{Departures from shared process parameters}
+\label{sec:variation}
+
+Every bound so far assumes that all structures in a set share one width offset, one thickness and one angle per etch.
+A departure common to all structures is absorbed into these parameters. Departures that differ between structures are
+not, and the fit converts them into a strip-angle error. For the two-width set the root-mean-square bias gain is
+\qty{220}{\degree} of strip-angle bias per degree of independent per-structure angle offset, and \qty{57.6}{\degree}
+per nanometre of independent width offset. Per-structure angle offsets with a standard deviation of \qty{0.25}{\degree}
+thus bias the estimate by \qty{54.9}{\degree} (standard deviation), and width offsets of \qty{0.5}{nm} bias it by
+\qty{28.8}{\degree}. An angle that changes linearly with waveguide width, by \qty{0.25}{\degree} per \qty{100}{nm},
+biases the estimate by \qty{6.87}{\degree}. Under such departures the shared-parameter fit returns no useful angle.
+
+If the departures are modeled as unknowns with a Gaussian prior (a random-effects model), the fit stays unbiased and
+the bound grows instead (Fig.~\ref{fig:variation}). For the two-width set, per-structure angle departures of
+\qty{0.01}{\degree} raise the bound to \qty{0.550}{\degree}, and \qty{0.1}{\degree} raises it to \qty{2.29}{\degree};
+width departures of \qty{0.1}{nm} raise it to \qty{1.14}{\degree}, and thickness departures of \qty{0.1}{nm} to
+\qty{2.54}{\degree}. The bound doubles at a per-structure spread of \qty{0.017}{\degree} in angle, \qty{0.04}{nm} in
+width or \qty{0.017}{nm} in thickness.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics{fig6_variation}
+\caption{Strip-angle CRLB of the two-width set when each structure may depart from the shared process parameters
+(random-effects model), versus the per-structure spread of (a)~the sidewall angle, (b)~the width and (c)~the thickness
+(stage~D, realistic priors, \qty{1}{pm}, ring and MZI). Dotted lines: shared-parameter CRLB. The bound doubles at
+spreads of a few hundredths of a nanometre or degree.}
+\label{fig:variation}
+\end{figure*}
+
+\input{sections/tab_local}
+\input{sections/tab_replication}
+
+\subsection{Realistic local variation and replication}
+\label{sec:replication}
+
+The spreads that double the bound are far below reported process control. Selvaraja \textit{et~al.}\ reported
+linewidth control better than \qty{0.6}{nm} within a chip~\cite{selvaraja2010}. Xing \textit{et~al.}\ extracted width and thickness
+standard deviations of \qty{1.26}{nm} and \qty{0.30}{nm} over 44 nominally identical sites of a die, and local variations
+of up to \qty{3}{nm} and \qty{0.5}{nm} between devices less than a few hundred microns apart~\cite{xing2018}. These values describe
+copies of one design, and the local values are maxima rather than standard deviations. None describes adjacent waveguides of
+different widths. We found no measured local spread of the sidewall angle, so the angle levels below are assumed.
+Table~\ref{tab:local} gives the bound for width spreads of 0.1 to \qty{1}{nm}, angle spreads of 0.1 to \qty{1}{\degree} and
+thickness spreads of 0.1 and \qty{0.3}{nm}. One copy of the two-width set gives between \qty{3.07}{\degree} and
+\qty{6.67}{\degree}. The readout no longer matters at these levels, since rings alone give the same bounds to three digits.
+
+Local offsets that differ between copies of a structure can be averaged. Suppose each structure is repeated $N$ times and all copies are
+fitted jointly, with shared process parameters and independent offsets $\mathbf{r}_{ij}$ of covariance $\mathbf{R}$. The copies of
+structure $i$ then enter only through their mean, whose covariance is
+$(\mathbf{S}_i+\mathbf{D}_i\mathbf{R}\mathbf{D}_i^{\mathsf T})/N$, where $\mathbf{S}_i$ is the readout noise and $\mathbf{D}_i$ holds the
+sensitivities to the structure's own width, thickness and angle. We confirmed this form against the Fisher matrix with every offset an
+explicit unknown. Table~\ref{tab:replication} and Fig.~\ref{fig:replication} give the result. The bound falls from
+\qty{4.4}{\degree} at $N=1$ to \qty{0.566}{\degree} at $N=64$ for spreads of \qty{0.3}{nm}, \qty{0.3}{\degree} and
+\qty{0.1}{nm}. Returning to twice the shared-parameter bound of one copy (\qty{0.778}{\degree}) takes $N=34$, and to 1.5 times
+(\qty{0.584}{\degree}) takes $N=61$. The requirements span $N=17$ at the smallest spreads to $N=84$ at the largest for twice the bound. The rule is
+$N\approx(\sigma_1/k\sigma_0)^2$, where $\sigma_1$ is the bound of one copy with variation, $\sigma_0$ the shared-parameter bound and
+$k$ the factor allowed. The same replication also lowers the shared-parameter bound, to \qty{0.0994}{\degree} at $N=16$, so the replicated bound
+remains roughly ten times above the noise limit of the same array.
+
+\begin{figure}[!t]
+\centering
+\includegraphics{fig8_replication}
+\caption{Strip-angle CRLB of the two-width set versus the number of copies $N$ of each structure, for four levels of
+independent local offsets, stage~D, realistic priors, \qty{1}{pm}, ring and MZI. Crosses: shared-parameter bound at the
+same $N$. Horizontal lines: shared-parameter bound of one copy (solid) and 1.5 times (dashed) and 2 times (dotted) that
+bound.}
+\label{fig:replication}
+\end{figure}
+
+These numbers assume that the offsets of different copies are independent. Spatially correlated offsets lower or raise
+the number of copies needed, depending on whether nearby designs share their offsets; for an assumed correlation length
+of \qty{1}{mm} the two limiting models of Appendix~\ref{app:layout} need between 8 and more than 256 copies for twice the
+bound. Larger arrays also span process gradients. Interleaved or mirrored placement of the copies keeps a linear gradient
+out of the fit, while placing all copies of a design together biases the angle by \qty{2.34}{\degree} per nm/mm of
+thickness gradient at $N=16$ (Appendix~\ref{app:layout}).
+
+\subsection{Random and systematic offsets}
+\label{sec:systematic}
+
+Replication works only for the random part of an offset. The fit sees the copies of design $i$ only through their mean,
+$\bar{\mathbf{y}}_i=\mathbf{f}_i(\mathbf{p})+\mathbf{D}_i\mathbf{s}_i+\mathbf{D}_i\bar{\mathbf{r}}_i+\bar{\boldsymbol{\epsilon}}_i$, where
+$\mathbf{r}_{ij}$ is the random offset of copy $j$ and $\mathbf{s}_i$ a systematic offset that every copy of the design shares, for example an
+etch bias that depends on the drawn width. The mean of the random offsets has covariance $\mathbf{R}/N$ and vanishes as $N$ grows; $\mathbf{s}_i$
+does not change with $N$. Unless the model contains it, a systematic offset acts as a fixed error that no number of copies removes. If it is a
+tenth of the local spread above, the two-width bound tends to \qty{0.176}{\degree} as $N$ grows, and if it is three tenths of the spreads of
+\qty{0.6}{nm}, \qty{0.5}{\degree} and \qty{0.3}{nm}, to \qty{1.35}{\degree}, so that no number of copies reaches twice the shared bound.
+
+\input{sections/tab_systematic}
+
+A systematic offset with a known form can instead be fitted. Table~\ref{tab:systematic} adds width offsets that depend on the drawn width,
+linear or quadratic in $(W-\bar W)/\qty{100}{nm}$, as nuisance parameters. Smooth offsets shared by strips and ribs are absorbed at a modest cost.
+Fitted without a prior, a linear term raises the bound from \qty{0.389}{\degree} to \qty{0.452}{\degree} and a quadratic one to
+\qty{0.675}{\degree}, and a linear term on the strips alone costs nothing (\qty{0.390}{\degree}). Offsets that separate the ribs from the strips are
+different. A width offset of the ribs relative to the strips makes the angle unidentifiable without a prior, because the strip angle reaches the
+fit only through the strips, where it equals a width change of $t\tan\theta$, and only the shared width offset ties the strip width to the ribs.
+With a prior $\sigma_\Delta$ on that offset the bound is $\sth=(\sigma_0^2+(\sigma_\Delta/\kappa)^2)^{1/2}$, with $\sigma_0$ the bound without
+the offset and $\kappa=t\tan\qty{1}{\degree}=\qty{3.84}{nm}$ per degree, which is
+\qty{0.397}{\degree} for $\sigma_\Delta=\qty{0.3}{nm}$ and \qty{0.468}{\degree} for \qty{1}{nm}. An offset that differs between the two rib widths
+is the most damaging: a prior of \qty{0.03}{nm} gives \qty{0.549}{\degree} and \qty{0.1}{nm} gives \qty{1.31}{\degree}, because the
+difference between the two ribs is what separates the rib's etch depth from its angle. Combined with random offsets of \qty{0.3}{nm},
+\qty{0.3}{\degree} and \qty{0.1}{nm}, a fitted linear term raises the copies needed for twice the shared bound from 34 to 48, and a
+fitted quadratic one to 56. Systematic offsets shared by strips and ribs and smooth in width can therefore be absorbed, while offsets of the
+ribs, and above all a difference between the two rib widths, must be measured independently or kept to hundredths of a nanometre.
+
+\subsection{Resonance prediction}
+\label{sec:prediction}
+
+When strip rings are fitted with the angle held at its nominal value, a real \qty{1}{\degree} tilt is absorbed as a width
+change of \qty{-3.84}{nm}. Using that width to predict a \qty{500}{nm} rib ring on a \qty{90}{nm} slab, whose angle
+sensitivity differs ($R<1$), mispredicts its resonance by $\delta\lambda=\lambda\,\delta\neff/\ngr=\qty{-711}{pm}$ per
+degree of unmodeled tilt.
+
+With the angle in the model, the question becomes how well the extracted parameters predict other devices on the same
+chip. We propagate the full parameter covariance of the two-width set to the resonance of a ring, using
+$\sigma_{\lambda,\mathrm{pred}}=\lambda\sqrt{\mathbf{g}^{\mathsf T}\mathbf{C}\mathbf{g}}/\ngr$, where $\mathbf{g}$ is the
+gradient of the device's $\neff$ and $\mathbf{C}$ is the inverse Fisher matrix. In the ideal case of shared parameters and no local
+offsets, a strip TE ring of \qty{500}{nm} is predicted to \qty{0.457}{pm} and a rib ring of \qty{500}{nm} on the \qty{50}{nm} slab to
+\qty{0.773}{pm} at \qty{1}{pm}. With local offsets of \qty{0.3}{nm}, \qty{0.3}{\degree} and \qty{0.1}{nm}, two terms enter. The fitted process
+mean at the array is uncertain by \qty{329}{pm} for the strip ring with one copy, \qty{56.5}{pm} with 34 copies and \qty{20.6}{pm} with
+256. A new device also carries its own local offsets, which no fit of other structures can know: \qty{735}{pm} for the strip ring,
+\qty{697}{pm} of it from the angle, and \qty{440}{pm} for the rib ring. Its predicted resonance is therefore uncertain by \qty{737}{pm}
+(strip) and \qty{445}{pm} (rib) with 34 copies. At such levels of local variation the extraction determines the local process mean well,
+but the resonance of an individual device is set by its own offsets. The angle uncertainty alone would give hundreds of picometres, but it is correlated with the width and
+thickness uncertainties, and the combination that sets the resonance is well determined. With an unknown calibration
+offset the predicted true wavelength degrades to \qty{982}{pm}, because the two-width set cannot separate the offset
+from the process parameters. An absolute reference passes its own error to the prediction: the strip ring is predicted to
+\qty{1.10}{pm} with a \qty{1}{pm} reference and to \qty{10.0}{pm} with a \qty{10}{pm} reference. What the same instrument will read
+for another device does not depend on the offset, and stays at \qty{0.458}{pm} when the offset is unknown.
