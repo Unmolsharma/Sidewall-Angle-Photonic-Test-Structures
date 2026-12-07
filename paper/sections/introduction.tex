@@ -1,42 +1,45 @@
 \section{Introduction}
 \label{sec:intro}
 
-Silicon photonic circuits route light through waveguides a few hundred nanometres wide, and nearly every device built
+Silicon photonic circuits route light through waveguides a few hundred nanometers wide, and nearly every device built
 from them, from ring filters and modulators to interferometric switches, works by interference. Interference makes
-these devices sensitive to their exact cross-section: a nanometre-scale change in waveguide width or thickness shifts
-the effective index of the guided mode and moves a ring resonance by hundreds of picometres~\cite{bogaerts2012,
-chrostowski2015}. Even in CMOS-grade fabrication, linewidth varies by fractions of a nanometre within a chip and by
-nanometres between chips~\cite{selvaraja2010}, so designers and foundries need to know what was actually made in order
+these devices sensitive to their exact cross-section: a nanometer-scale change in waveguide width or thickness shifts
+the effective index of the guided mode and moves a ring resonance by hundreds of picometers~\cite{bogaerts2012,
+chrostowski2015}. Even in CMOS-grade fabrication, linewidth varies by fractions of a nanometer within a chip and by
+nanometers between chips~\cite{selvaraja2010}, so designers and foundries need to know what was actually made in order
 to predict, trim and model their circuits~\cite{bogaerts2018,jayatilleka2021}.
 
 Foundries track this with optical test structures: rings and interferometers placed beside the product circuits and
-measured after fabrication. From the measured effective and group indices of a few such devices, one can work backwards
+measured after fabrication. From the measured effective and group indices of a few such devices, one can work backward
 to the width and thickness of the waveguides~\cite{xing2018,zortman2010,lu2017}. These methods are fast,
 non-destructive and can map variation across a whole wafer. However, they do not report the third dimension of the
 cross-section, the sidewall angle. Dry etching rarely produces vertical walls, and the tilt of a wall changes how the
-mode is confined, affects polarization coupling in tapers and rotators~\cite{dai2015,dai2011}, and is measured today
+mode is confined and affects polarization coupling in tapers and rotators~\cite{dai2015,dai2011}. It is measured today
 only by slower physical methods such as cross-sectional electron microscopy or atomic force microscopy at sampled
 sites~\cite{orji2018}. In optical extraction the angle is fixed instead: Xing \textit{et~al.}\ took the
 \qty{85}{\degree} given in the foundry handbook and noted that the error from the unknown wall shape is very hard to
 compensate~\cite{xing2018}.
 
-We found that this assumption could potentially be costly. In our simulations, if the walls of a strip waveguide tilt by \qty{1}{\degree} but the
+This assumption has a real cost. In our simulations, if the walls of a strip waveguide tilt by \qty{1}{\degree} but the
 monitor rings are fitted with vertical walls, the fit absorbs the tilt as a width change of \qty{-3.84}{nm} and reports
 nothing wrong. A rib ring on the same chip, predicted from that width, then misses its true resonance by about
 \qty{711}{pm}. That is comparable to the entire within-die resonance spread of \qty{105}{GHz} (\qty{841}{pm} at
 \qty{1550}{nm}) reported by Zortman \textit{et~al.}~\cite{zortman2010}, and more than twenty times the
-\qty{\pm 32}{pm} to which post-fabrication trimming can set a ring~\cite{jayatilleka2021}. As modulators and
-grating couplers are usually rib devices while routing uses strips, this mismatch affects most practical photonic circuits.
+\qty{\pm 32}{pm} to which post-fabrication trimming can set a ring~\cite{jayatilleka2021}. Because modulators and
+grating couplers are usually rib devices while routing uses strips, this mismatch affects most practical photonic
+circuits.
 
-In this paper, we ask which optical test structures can measure the sidewall angle, and how precisely. We first aim to find the answer through geometric observation.  A strip with glass above and below is mirror-symmetric about its mid-height, so
+In this paper, we ask which optical test structures can measure the sidewall angle, and how precisely. The answer
+starts from a geometric observation. A strip with glass above and below is mirror-symmetric about its mid-height, so
 the guided mode weights the top and bottom of each wall equally. Tilting the wall then has the same first-order effect
-as moving the whole wall by its mid-height displacement, which is exactly a width change. Thus, no number of strips, widths,
-polarizations or readouts can tell the two apart. We then determine which additional structures break this degeneracy,
-how precisely they can measure the angle under a measurement model built from published ring
-metrology~\cite{janz2023}, and what limits that precision in a real process. Like all multi-device extraction, the
-method assumes the structures share one set of process parameters, and much of the paper concerns what happens when
-they do not. This is a computational study: all results come from full-vector finite-element mode solutions, Fisher
-information and nonlinear fits of simulated data, and no device was fabricated.
+as moving the whole wall by its mid-height displacement, which is exactly a width change. Thus, to first order, no
+number of strips, widths, polarizations or readouts can tell the two apart. We then determine which additional
+structures break this degeneracy, how precisely they can measure the angle under a measurement model built from
+published ring metrology~\cite{janz2023}, and what limits that precision in a real process. Like all multi-device
+extraction, the method assumes the structures share one set of process parameters, and much of the paper concerns what
+happens when they do not. This is a computational study of test-structure design and identifiability: all results come
+from full-vector finite-element mode solutions, Fisher information and nonlinear fits of simulated data, and no device
+was fabricated.
 
 \subsection{Related work}
 
