@@ -18,7 +18,7 @@ def main():
     ax.errorbar(s, a, yerr=[a - lo, hi - a], fmt='-', color=style.C['rib50'], marker='^', ms=4, lw=0.9,
                 elinewidth=0.7, capsize=2)
     i = int(np.argmin(a))
-    ax.annotate(f'{a[i]:.2f}° at {s[i]} nm', (s[i], a[i]), xytext=(s[i] + 18, a[i] * 0.72), fontsize=7,
+    ax.annotate(f'{a[i]:.2f}° at {s[i]} nm', (s[i], a[i]), xytext=(s[i] + 18, a[i] * 0.72), fontsize=8,
                 arrowprops=dict(arrowstyle='-', lw=0.5, color='k'))
     ax.set_yscale('log')
     ax.set_xlabel('Slab thickness $s$ (nm)')

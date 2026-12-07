@@ -26,7 +26,7 @@ def main():
         ax.set_xscale('log')
         ax.set_yscale('log')
         ax.set_xlabel(xl)
-        ax.text(0.04, 0.96, f'({letter})', transform=ax.transAxes, fontsize=7.5, fontweight='bold', va='top')
+        ax.text(0.04, 0.96, f'({letter})', transform=ax.transAxes, fontsize=8.5, fontweight='bold', va='top')
     axes[0].set_ylabel(r'CRLB $\sigma_\theta$ (°)')
     axes[0].set_ylim(0.1, 20)
     style.save(fig, 'fig6_variation.pdf')

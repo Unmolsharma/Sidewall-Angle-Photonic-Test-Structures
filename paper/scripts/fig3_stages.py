@@ -22,7 +22,7 @@ def main():
     rows = list(csv.DictReader(open(os.path.join(style.REPO, 'results_final/sym_search_1pm/data/priors_table.csv'))))
     val = {(r['stage'], r['prior'], r['set']): float(r['a_deg_h']) for r in rows if r['rib_mult'] == '1.0'}
     fig, (band, ax) = plt.subplots(2, 1, figsize=(style.SINGLE, 2.75), sharex=True,
-                                   gridspec_kw=dict(height_ratios=[0.5, 4], hspace=0.02))
+                                   gridspec_kw=dict(height_ratios=[0.8, 4], hspace=0.02))
     for setname, label, c, m, ls, dx in SETS:
         for prior, filled, dd in (('none', False, -0.05), ('realistic', True, 0.05)):
             xs, ys = [], []
@@ -30,7 +30,7 @@ def main():
                 v, x = val[(st, prior, setname)], i + dx + dd
                 kw = dict(marker=m, color=c, mfc=c if filled else 'none', mew=0.8, ls='none', ms=4.5)
                 if math.isinf(v):
-                    band.plot(x, 0.5, **kw)
+                    band.plot(x, 0.3, **kw)
                 else:
                     ax.plot(x, v, **kw)
                     xs.append(x)
@@ -38,18 +38,18 @@ def main():
             if len(xs) > 1:
                 ax.plot(xs, ys, ls=ls, color=c, lw=0.8)
     band.set_ylim(0, 1)
-    band.set_yticks([0.5])
+    band.set_yticks([0.3])
     band.set_yticklabels([r'$\infty$'])
     band.tick_params(axis='x', which='both', bottom=False, top=False)
-    band.text(0.33, 0.5, 'unidentifiable', fontsize=7, va='center', ha='center')
+    band.text(1.5, 0.78, 'unidentifiable (singular Fisher matrix)', fontsize=8, va='center', ha='center')
     ax.set_yscale('log')
     ax.set_ylim(1.5e-3, 1.5e2)
     ax.set_xlim(-0.45, 3.45)
     ax.set_xticks(range(4))
     ax.set_xticklabels(['B: + depth', 'C: + rib angle', 'D: + $n_\\mathrm{Si}$, $n_\\mathrm{ox}$', 'E: + $T$'])
     ax.set_ylabel(r'CRLB $\sigma_\theta$ (°)')
-    ax.text(1.15, 45, 'strips + one rib', color=style.C['rib70'], fontsize=7, va='center')
-    ax.text(1.15, 0.85, 'strips + two rib widths', color=style.C['rib70'], fontsize=7, va='center')
+    ax.text(1.15, 45, 'strips + one rib', color=style.C['rib70'], fontsize=8, va='center')
+    ax.text(1.15, 0.85, 'strips + two rib widths', color=style.C['rib70'], fontsize=8, va='center')
     ax.plot([], [], 'o', mfc='none', mec='k', mew=0.8, ms=4, label='no priors')
     ax.plot([], [], 'o', mfc='k', mec='k', ms=4, label='realistic priors')
     ax.plot([], [], 'x', color='k', ms=4, label='strips only')

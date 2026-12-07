@@ -47,9 +47,9 @@ def main():
     strips = [v for u, v in R.items() if u.startswith('strip')]
     ax.axhline(1.0, color=style.C['strip_TE'], lw=1.2)
     ax.text(25, 1.0 + 0.008, f'strips, TE and TM ({min(strips):.4f}–{max(strips):.4f})', color=style.C['strip_TE'],
-            fontsize=7, va='bottom')
+            fontsize=8, va='bottom')
     ax.plot([], [], marker='o', mfc='none', mec='k', mew=0.6, ms=6, ls='none', label='closed form, field centroid')
-    ax.legend(loc='upper right', handletextpad=0.3, borderaxespad=0.3, bbox_to_anchor=(1.0, 0.93), labelspacing=0.25)
+    ax.legend(loc='lower left', handletextpad=0.3, borderaxespad=0.3, labelspacing=0.25)
     ax.set_xlabel('Slab thickness $s$ (nm)')
     ax.set_ylabel(r'Angle/width ratio $R$')
     ax.set_xlim(22, 158)

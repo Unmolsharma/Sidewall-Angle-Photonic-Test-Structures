@@ -36,7 +36,7 @@ def main():
         ax.set_xticks(N)
         ax.set_xticklabels([str(n) for n in N])
         ax.set_xlabel('Copies of each structure, $N$')
-        ax.legend(loc='upper right', handletextpad=0.4, borderaxespad=0.3, labelspacing=0.15, fontsize=6.5, title=r'$\sigma_w,\ \sigma_\theta,\ \sigma_t$', title_fontsize=6.5)
+        ax.legend(loc='upper right', handletextpad=0.4, borderaxespad=0.3, labelspacing=0.15, fontsize=8, title=r'$\sigma_w,\ \sigma_\theta,\ \sigma_t$', title_fontsize=8)
     axes[0].set_ylabel(r'CRLB $\sigma_\theta$ (°)')
     axes[0].set_ylim(0.02, 60)
     style.save(fig, 'fig8_replication.pdf')

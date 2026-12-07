@@ -6,7 +6,7 @@ import matplotlib as mpl
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 FIG = os.path.join(REPO, 'paper', 'figures')
-SINGLE, DOUBLE = 3.5, 7.16          # column widths (in)
+SINGLE, DOUBLE = 3.48, 7.12         # IEEE column and text widths (252 pt, 516 pt), in inches
 
 # Okabe-Ito; one colour per structure family, used in every figure
 C = dict(strip_TE='#0072B2', strip_TM='#56B4E9', rib50='#D55E00', rib90='#E69F00', rib70='#CC79A7',
@@ -17,8 +17,8 @@ MARK = dict(strip_TE='o', strip_TM='s', rib50='^', rib90='v', rib70='D', other='
 def setup():
     mpl.rcParams.update({
         'font.family': 'serif', 'font.serif': ['Times New Roman', 'STIXGeneral', 'DejaVu Serif'],
-        'mathtext.fontset': 'stix', 'font.size': 8, 'axes.labelsize': 8, 'axes.titlesize': 8,
-        'xtick.labelsize': 7.5, 'ytick.labelsize': 7.5, 'legend.fontsize': 7.5,
+        'mathtext.fontset': 'stix', 'font.size': 8.5, 'axes.labelsize': 8.5, 'axes.titlesize': 8.5,
+        'xtick.labelsize': 8, 'ytick.labelsize': 8, 'legend.fontsize': 8,
         'axes.linewidth': 0.6, 'xtick.major.width': 0.6, 'ytick.major.width': 0.6,
         'xtick.minor.width': 0.4, 'ytick.minor.width': 0.4, 'lines.linewidth': 1.0, 'lines.markersize': 4,
         'xtick.direction': 'in', 'ytick.direction': 'in', 'xtick.top': True, 'ytick.right': True,
@@ -31,7 +31,7 @@ def load(rel):
 
 
 def panel(ax, letter, x=-0.02, y=1.0):
-    ax.text(x, y, f'({letter})', transform=ax.transAxes, ha='right', va='top', fontsize=8, fontweight='bold')
+    ax.text(x, y, f'({letter})', transform=ax.transAxes, ha='right', va='top', fontsize=8.5, fontweight='bold')
 
 
 def save(fig, name):

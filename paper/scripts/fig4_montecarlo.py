@@ -35,16 +35,16 @@ def main():
     ax.set_yscale('log')
     for x0 in (-box['a'], box['a']):
         ax.axvline(x0, color='k', ls=':', lw=0.6)
-    ax.text(0.07, 0.97, f"one rib (grey): {R['c']['n_at_bound']} of {R['c']['n_sets']} fits at the box edge;\n"
+    ax.text(0.07, 0.97, f"one rib (gray): {R['c']['n_at_bound']} of {R['c']['n_sets']} fits at the box edge;\n"
             f"fitted width vs angle: slope {V['c']['slope_w_per_a_nm_per_deg']:.3f} nm/°, correlation "
             f"{V['c']['corr_w_a']:.6f}\n" + r"(line $t\tan\theta$: " + f"{slope:.3f} nm/°)",
-            transform=ax.transAxes, fontsize=6.5, va='top')
-    ax.text(0.63, 0.6, 'two rib widths', color=style.C['rib50'], transform=ax.transAxes, fontsize=7)
+            transform=ax.transAxes, fontsize=8, va='top')
+    ax.text(0.63, 0.6, 'two rib widths', color=style.C['rib50'], transform=ax.transAxes, fontsize=8)
     ax.set_xlabel(r'Fitted angle $\hat\theta-\theta_0$ (°)')
     ax.set_ylabel('Fits per bin')
     ax.set_xlim(-box['a'] * 1.08, box['a'] * 1.08)
     ax.set_ylim(0.8, 3e3)
-    ax.text(-0.13, 1.0, '(a)', transform=ax.transAxes, fontsize=7.5, fontweight='bold', va='top')
+    ax.text(-0.13, 1.0, '(a)', transform=ax.transAxes, fontsize=8.5, fontweight='bold', va='top')
 
     bins = np.linspace(-1.5, 1.5, 61)
     x = np.linspace(-1.5, 1.5, 400)
@@ -55,12 +55,12 @@ def main():
         s = R[case]['crb_a_fd']
         hx.plot(x, np.exp(-0.5 * (x / s) ** 2) / (s * np.sqrt(2 * np.pi)), ls, color='k', lw=0.7)
         peak = 1 / (s * np.sqrt(2 * np.pi))
-        hx.text(s * 1.25, peak * 0.8 if case == 'a' else peak * 1.05, f"{label}\nCRLB {s:.3f}°, fits {R[case]['a_std_all']:.3f}°",
-                color=col, fontsize=6.5, va='center')
+        hx.text(s * 1.25 if case == 'a' else s * 0.55, peak * 0.8 if case == 'a' else peak * 1.55, f"{label}\nCRLB {s:.3f}°, fits {R[case]['a_std_all']:.3f}°",
+                color=col, fontsize=8, va='center')
     hx.set_xlabel(r'Fitted angle $\hat\theta-\theta_0$ (°)')
     hx.set_ylabel('Probability density (1/°)')
     hx.set_xlim(-1.5, 1.5)
-    hx.text(-0.13, 1.0, '(b)', transform=hx.transAxes, fontsize=7.5, fontweight='bold', va='top')
+    hx.text(-0.13, 1.0, '(b)', transform=hx.transAxes, fontsize=8.5, fontweight='bold', va='top')
     style.save(fig, 'fig4_montecarlo.pdf')
 
 

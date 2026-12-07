@@ -106,15 +106,15 @@ def main():
         else:
             ax.set_yticklabels([])
         name = '(a) strip, 500 nm' if geom == 'strip' else '(b) rib, 500 nm, 90 nm slab'
-        ax.text(-0.59, 0.375, name, color='w', fontsize=7.5, va='top', fontweight='bold')
+        ax.text(-0.59, 0.375, name, color='w', fontsize=8, va='top', fontweight='bold')
         Rf = xc[uid]['R_femwell_neff']
-        ax.text(0.59, -0.155, rf'$R={Rf:.3f}$', color='w', fontsize=7.5, ha='right', va='bottom')
+        ax.text(0.59, -0.155, rf'$R={Rf:.3f}$', color='w', fontsize=8, ha='right', va='bottom')
         c = style.C['strip_TE'] if geom == 'strip' else style.C['rib90']
         hgt = (yb - y0) / (t - y0)
         prof_ax.plot(prof, hgt, '-', color=c, marker='os'[k], ms=3, lw=0.9, label='strip' if k == 0 else 'rib')
         prof_ax.axhline((yc - y0) / (t - y0), color=c, ls='--', lw=0.8)
         prof_ax.text(0.03, (yc - y0) / (t - y0) + (0.03 if k == 0 else -0.03), 'strip $y_c$' if k == 0 else 'rib $y_c$',
-                     color=c, fontsize=7, va='bottom' if k == 0 else 'top')
+                     color=c, fontsize=8, va='bottom' if k == 0 else 'top')
     cb = fig.colorbar(pc, ax=axes[:2], shrink=0.85, pad=0.01, fraction=0.025, aspect=15)
     cb.set_label(r'$|\mathbf{E}_t|^2$ (normalized)')
     prof_ax.set_xlim(0, 1.05)
@@ -123,7 +123,7 @@ def main():
     prof_ax.set_ylabel(r'$(y-y_\mathrm{pivot})/h$')
     prof_ax.yaxis.set_label_position('right')
     prof_ax.yaxis.tick_right()
-    prof_ax.text(0.04, 0.97, '(c)', transform=prof_ax.transAxes, fontsize=7.5, fontweight='bold', va='top')
+    prof_ax.text(0.04, 0.97, '(c)', transform=prof_ax.transAxes, fontsize=8.5, fontweight='bold', va='top')
     style.save(fig, 'fig1_sections.pdf')
 
 

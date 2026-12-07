@@ -29,7 +29,7 @@ def main():
         ax.plot(v, y + dy, m, color=c, ms=4.5, ls='none', label={'two': 'two rib widths', 'best': 'best set of 8'}[name])
         ax.axvline(v[0], color=c, ls=':', lw=0.7)
     ax.set_yticks(y)
-    ax.set_yticklabels([r for r, _ in rows], fontsize=7)
+    ax.set_yticklabels([r for r, _ in rows], fontsize=8)
     ax.set_xscale('log')
     ax.set_xlim(0.25, 1.6)
     ax.set_xticks([0.3, 0.5, 1])
