@@ -32,23 +32,50 @@ singular values below a fixed small fraction of the largest are treated as zero.
 The noise is set by the precision $\sigma_\lambda$ with which a resonance wavelength can be located. Janz
 \textit{et~al.}\ report that wavelength changes of \qty{1}{pm} or less are routinely measured with calibrated tunable
 lasers, and that a temperature-stabilized ring reached a \qty{0.1}{pm} uncertainty set by the laser
-repeatability~\cite{janz2023}. We take \qty{1}{pm} as the primary case and \qty{0.1}{pm} as the best case. The
-conversion to the three observables is ours. A resonance shift obeys
-$\delta\lambda/\lambda=\delta\neff/\ngr$, so $\sigma_{\neff}=\ngr\sigma_\lambda/\lambda$; the group index follows from
-one free spectral range, $\ngr=\lambda^2/(L\,\mathrm{FSR})$, measured with two resonances, so
-$\sigma_{\ngr}=\sqrt2\,\sigma_\lambda\ngr^2L/\lambda^2$; and an MZI fringe read as precisely as a ring resonance gives
-$\sigma_\phi=2\pi\ngr L\sigma_\lambda/\lambda^2$. With $\lambda=\qty{1.55}{\micro m}$, a ring and MZI length
-$L=\qty{100}{\micro m}$ and $\ngr=4.26$, the largest group index among the structures used, $\sigma_\lambda=\qty{1}{pm}$
-gives $\sigma_{\neff}=\num{2.75e-6}$, $\sigma_{\ngr}=\num{1.07e-3}$ and $\sigma_\phi=\qty{1.11e-3}{rad}$. These
-three values are derived, not measured. Measured high-order MZIs fitted by Xing \textit{et~al.}\ gave average
-fitting errors of \num{1.1e-5} in $\neff$ and \num{1.0e-3} in $\ngr$~\cite{xing2018}. Our $\ngr$ noise matches theirs,
-and our $\neff$ noise is smaller, which is one reason we also report the bounds as linear functions of
-$\sigma_\lambda$. The MZI value assumes that a broad fringe is located as well as a narrow
-resonance, and the baseline treats the three errors as independent. If $\neff$ is read from one of the two
-resonances that define the FSR, the $\neff$ and $\ngr$ errors of a ring are correlated with $\rho=-1/\sqrt2$; with
-the mean of the two resonances they are uncorrelated. Appendix~\ref{app:noise} evaluates both cases, a common
-calibration offset and temperature drift. At \qty{0.1}{pm} the ring must also be held to about \qty{1.25}{mK}, since its resonance moves
-by roughly \qty{80}{pm/K}~\cite{janz2023}.
+repeatability~\cite{janz2023}. We take \qty{1}{pm} as the primary case and \qty{0.1}{pm} as the best case.
+
+The conversion from $\sigma_\lambda$ to the three observables is ours. A resonance shift obeys
+$\delta\lambda/\lambda=\delta\neff/\ngr$; the group index follows from one free spectral range,
+$\ngr=\lambda^2/(L\,\mathrm{FSR})$, measured with two resonances; and we assume an MZI fringe is located as precisely as
+a ring resonance. This gives
+\begin{equation}
+\sigma_{\neff}=\frac{\ngr\sigma_\lambda}{\lambda},\qquad
+\sigma_{\ngr}=\frac{\sqrt{2}\,\sigma_\lambda\ngr^2L}{\lambda^2},\qquad
+\sigma_\phi=\frac{2\pi\ngr L\sigma_\lambda}{\lambda^2}.
+\label{eq:noise}
+\end{equation}
+Table~\ref{tab:noise} lists the resulting values for $\lambda=\qty{1.55}{\micro m}$, a ring and MZI length
+$L=\qty{100}{\micro m}$ and $\ngr=4.26$, the largest group index among the structures used. These values are derived,
+not measured. Our $\ngr$ noise matches the fitting errors Xing \textit{et~al.}\ obtained on measured high-order
+MZIs~\cite{xing2018}, while our $\neff$ noise is about four times smaller, which is one reason we report every bound as a
+linear function of $\sigma_\lambda$.
+
+\begin{table}[!htb]
+\centering
+\caption{Measurement noise from \eqref{eq:noise} for $\lambda=\qty{1.55}{\micro m}$, $L=\qty{100}{\micro m}$ and
+$\ngr=4.26$: $\neff$ from the resonance position, $\ngr$ from one free spectral range and $\phi$ from an MZI fringe.
+Values are derived, not measured; the last column gives the average fitting errors of measured high-order
+MZIs~\cite{xing2018}.}
+\label{tab:noise}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & $\sigma_\lambda=\qty{1}{pm}$ & $\sigma_\lambda=\qty{0.1}{pm}$ & Xing \textit{et~al.}~\cite{xing2018} \\
+\midrule
+$\sigma_{\neff}$     & \num{2.75e-6} & \num{2.75e-7} & \num{1.1e-5} \\
+$\sigma_{\ngr}$      & \num{1.07e-3} & \num{1.07e-4} & \num{1.0e-3} \\
+$\sigma_\phi$ (rad)  & \num{1.11e-3} & \num{1.11e-4} & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Three assumptions in this model deserve note. The MZI value assumes that a broad fringe is located as well as a narrow
+resonance. The baseline treats the three errors as independent; if $\neff$ is read from one of the two resonances that
+define the FSR, the $\neff$ and $\ngr$ errors of a ring are correlated with $\rho=-1/\sqrt{2}$, whereas with the mean of
+the two resonances they are uncorrelated. Appendix~\ref{app:noise} evaluates both cases, together with a common
+calibration offset and temperature drift. Finally, the \qty{0.1}{pm} case requires the ring to be held to about
+\qty{1.25}{mK}, since its resonance moves by roughly \qty{80}{pm/K}~\cite{janz2023}.
 
 \subsection{Unknown parameters and priors}
 

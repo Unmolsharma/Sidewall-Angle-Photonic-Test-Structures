@@ -1,17 +1,13 @@
 \begin{abstract}
-Ring and interferometer test structures monitor the width and thickness of silicon waveguides, but none reports the
-sidewall angle, and a tilt that a width fit absorbs mispredicts rib devices by hundreds of picometres. We report four
-findings on which test structures can measure the angle. First, oxide-clad strips are blind to it, because their
-mirror symmetry makes a wall tilt equal, to first order, to a width change. Second, one partially etched rib is
-insufficient. Third, two widths of the same rib restore identifiability: in the ideal case where all structures share
-one set of process parameters, rings on several strip widths and two rib widths bound the strip angle at
-\qty{0.39}{\degree} for a \qty{1}{pm} resonance-wavelength precision, and fits of finite-element data reach that bound.
-Fourth, fabrication consistency is the practical limit. With independent local offsets of \qty{0.3}{nm} in width,
-\qty{0.3}{\degree} in angle and \qty{0.1}{nm} in thickness, one copy of the set gives \qty{4.4}{\degree}. Fitting
-copies jointly averages these random offsets, and 34 or 61 copies of each structure return the bound to two or 1.5
-times its ideal value. Systematic offsets, shared by every copy of a design, do not average. Smooth width-dependent
-etch biases can be fitted, but a width offset of the ribs relative to the strips, or between the two rib widths, must
-be known independently. Whether a process meets these requirements has not been measured.
+Silicon photonic devices work by interference, so nanometre-scale errors in the waveguide cross-section shift their
+behavior. Foundries monitor waveguide width and thickness non-destructively using optical test structures such as ring resonators, but they always assume the sidewall angle rather than measure it. We show that this is a consequence of symmetry. In an oxide-clad strip, a wall tilt is equivalent to a width change, resulting in no set of strip structures that can determine the angle. This causes an unmeasured \qty{1}{\degree} tilt to be absorbed silently into the fitted width,
+yet shifts the predicted resonance of a rib device on the same chip by about \qty{711}{pm}. A partially etched rib
+breaks the symmetry, but a single rib cannot recover the angle, because its separate etch introduces its own depth and
+angle. Two widths of the same rib can.  Using finite-element mode solutions, Fisher information and nonlinear fits, we
+find that strip rings combined with two rib widths bound the sidewall angle at \qty{0.39}{\degree} for a \qty{1}{pm}
+resonance precision when all structures share their process parameters. Under the assumption of realistic local variation, this is raised to 
+\qty{4.4}{\degree} for a single copy of the set, but replicating each structure 34 times brings the bound back to within
+twice its ideal value. We state the requirements a test chip must meet. 
 \end{abstract}
 
 \begin{IEEEkeywords}
