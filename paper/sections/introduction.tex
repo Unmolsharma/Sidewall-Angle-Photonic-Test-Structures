@@ -44,47 +44,39 @@ was fabricated.
 \subsection{Related work}
 
 \textit{Optical extraction of waveguide geometry.} Xing \textit{et~al.}\ fitted the effective and group indices of a
-low-order and a high-order MZI, mapped them to linewidth and thickness with a third-order polynomial, and reached
-total errors of \qty{0.37}{nm} and \qty{0.26}{nm} on 44 sites of an MPW die; they also showed how the index range
-must be bounded for the inversion to pick the right interference order~\cite{xing2018}. Later work extracted the same two dimensions
-from a single high-order MZI~\cite{liu2025}, from racetrack resonators feeding a layout-aware variability
-model~\cite{lu2017}, from ring biosensors read in TE and TM~\cite{atsumi2012}, and from microdisks read in both
-polarizations~\cite{zortman2010}. MZI sets have mapped the effective index and its thermo-optic coefficient across
-wafers~\cite{dwivedi2015}. For silicon nitride, unbalanced MZIs determined thickness, width offset and both material
-indices across a \qty{300}{mm} wafer~\cite{butt2024}. Rib waveguides have been characterized with two racetracks of
-different perimeter, with a cross-section estimate checked against STEM~\cite{zhang2024}. A recent patent
-application determines the geometry from many resonances of one ring. In its background, it states that methods
-using several devices must assume that the devices share the same width and thickness variations, and that this
-condition ``is recognized as often not satisfied''~\cite{nrc2026}. None of these works extracts the sidewall angle.
+low-order and a high-order MZI, mapped them to linewidth and thickness with a polynomial model, and reached total
+errors of \qty{0.37}{nm} and \qty{0.26}{nm} on an MPW die~\cite{xing2018}. Later work extracted the same two
+dimensions from a single high-order MZI~\cite{liu2025}, racetracks feeding a layout-aware variability
+model~\cite{lu2017}, rings and microdisks read in TE and TM~\cite{atsumi2012,zortman2010}, and wafer-scale MZI sets in
+silicon~\cite{dwivedi2015} and silicon nitride~\cite{butt2024}; for ribs, two racetracks of different perimeter gave a
+cross-section estimate checked against STEM~\cite{zhang2024}. A recent patent application, which instead uses many
+resonances of one ring, notes that multi-device methods must assume the devices share the same width and thickness
+variations, a condition ``recognized as often not satisfied''~\cite{nrc2026}. None of these works extracts the
+sidewall angle.
 
-\textit{Fabrication variability.} Width and thickness vary systematically with layout and position. Hierarchical
-models separate layout-dependent from random contributions and tie die-scale linewidth variation to pattern
-density~\cite{xing2023}, and the resonance mismatch between identical rings grows linearly with their
-separation~\cite{chrostowski2014}. CMOS-line fabrication has reached linewidth control better than \qty{0.6}{nm}
-within a chip and \qty{2}{nm} chip-to-chip~\cite{selvaraja2010}. Wafer-scale resonator statistics~\cite{robinson2025,mdpi2025,aim2023}
-and variability-aware design flows~\cite{bogaerts2018} show why such numbers matter for yield. Ring basics,
-including the relation between resonance, free spectral range and group index, are reviewed
-in~\cite{bogaerts2012,chrostowski2015}.
+\textit{Fabrication variability.} Width and thickness vary with layout and position. Hierarchical models separate
+layout-dependent from random contributions~\cite{xing2023}, layout-aware models simulate spatially correlated variation
+on a grid~\cite{lu2017}, and the resonance mismatch between identical rings grows linearly with their
+separation~\cite{chrostowski2014}. CMOS-line fabrication has reached linewidth control better than \qty{0.6}{nm} within
+a chip and \qty{2}{nm} chip-to-chip~\cite{selvaraja2010}. Wafer-scale resonator statistics~\cite{robinson2025,
+mdpi2025,aim2023} show how such variation spreads device performance.
 
 \textit{Sidewall angle and physical metrology.} Angled sidewalls break the vertical symmetry of a waveguide and cause
 TM-to-TE hybridization and conversion in tapers~\cite{dai2015,mdpi2021}, the mechanism behind some polarization
-rotators~\cite{dai2011}. Sidewall roughness causes backscattering and polarization rotation~\cite{morichetti2010}
-and sets the loss floor of high-Q rings~\cite{biberman2012}. Dimensional metrology measures the profile directly.
-Cross-sectional TEM is destructive and AFM and SEM are local~\cite{orji2018}. 3D-AFM resolves sidewalls of vertical and
-undercut structures with die-level reproducibility better than \qty{2}{\percent}~\cite{yoo2022}. Scatterometry is
-fast but model-based, and its inverse problem can have correlated parameters and non-unique
-solutions~\cite{raymond2005,orji2018}.
+rotators~\cite{dai2011}. Physical metrology measures the profile directly but slowly: cross-sectional TEM is
+destructive, AFM and SEM are local~\cite{orji2018}, and 3D-AFM resolves vertical and undercut sidewalls with die-level
+reproducibility better than \qty{2}{\percent}~\cite{yoo2022}. Scatterometry is fast but model-based, and its inverse
+problem can have correlated parameters and non-unique solutions~\cite{raymond2005,orji2018}.
 
-\textit{Experiment design and identifiability.} The Cram\'er--Rao lower bound (CRLB) and Fisher information are the
-standard tools for asking how well a parameter can be estimated from a measurement~\cite{kay1993}, and optimal
-experiment design chooses measurements to improve them~\cite{pukelsheim2006}. A parameter is structurally
-unidentifiable when the model output cannot distinguish it from others for any data~\cite{bellman1970}, and
-practically unidentifiable when finite, noisy data leave it unbounded~\cite{raue2009}. In dimensional metrology the
-Fisher matrix has been used to choose the wavelength and angles of EUV scatterometry so as to break parameter
-correlations~\cite{klein2025}, and simulation studies have mapped the sensitivity limits of optical CD
-metrology~\cite{silver2007}. Offset and model errors in inverse scatterometry have been propagated to the fitted
-profile~\cite{alassaad2007} and estimated jointly with it~\cite{henn2012}. In optics more broadly, Fisher
-information has guided the design of maximally informative illumination~\cite{bouchet2021}.
+\textit{Experiment design and identifiability.} The Cram\'er--Rao lower bound (CRLB) and the Fisher information
+quantify how well a parameter can be estimated from a measurement~\cite{kay1993}, and optimal experiment design chooses
+measurements to improve them~\cite{pukelsheim2006}. A parameter is structurally unidentifiable when the model output
+cannot distinguish it from others for any data~\cite{bellman1970}, and practically unidentifiable when finite, noisy
+data leave it unbounded~\cite{raue2009}. Fisher information has guided the choice of illumination in
+optics~\cite{bouchet2021} and of the wavelengths and angles of EUV scatterometry~\cite{klein2025}; simulations have
+mapped the sensitivity limits of optical CD metrology~\cite{silver2007}, and offset and model errors in inverse
+scatterometry have been propagated to the fitted profile~\cite{alassaad2007} or estimated jointly with
+it~\cite{henn2012}. These studies choose how to measure a given structure, not which structures to measure.
 
 \subsection{Contribution}
 
@@ -92,21 +84,22 @@ Previous optical extraction leaves the sidewall angle out. Previous identifiabil
 to measure one fixed structure. Here we choose which waveguides to measure, and we show that the choice decides
 whether the angle is identifiable at all. Specifically:
 \begin{itemize}
-\item We show, to first order and confirm with mode solutions, that oxide-clad strips are exactly blind to the
-sidewall angle, with the angle/width ratio $R=(y_c-y_\mathrm{pivot})/(h/2)$ set by the centroid of the
-wall-perturbation weight.
-\item We give a counting argument, confirmed by the Fisher matrix and by nonlinear fits, that one rib from a separate
-etch leaves the strip angle unidentifiable, and that a known etch depth does not change this.
-\item We find that two widths of the same rib restore identifiability. A ring-only set of five strips and two ribs
-bounds the strip angle at \qty{0.393}{\degree} at a \qty{1}{pm} precision, and we test this bound against correlated
-noise, calibration offsets, temperature and the readout. Nonlinear fits of data from direct femwell solves reach 1.04
-times the bound.
-\item We show that fabrication consistency, not readout precision, is the practical limit. Departures of a few
-hundredths of a nanometre or degree between structures double the bound. At reported levels of local variation one copy of the
-set gives several degrees. We give the replication rule that recovers the bound for random offsets and its dependence on spatial
-correlation, show which systematic offsets can be fitted and which make the angle unidentifiable, and give the layouts that keep
-process gradients out of the fit and the wavelength reference the set needs.
+\item \textit{Strips are blind.} To first order, oxide-clad strips cannot separate the sidewall angle from the width:
+their mirror symmetry centers the wall-perturbation weight at mid-height, so a tilt acts exactly as a width change.
+Mode solutions confirm this.
+\item \textit{One rib is insufficient.} A rib from a separate etch leaves the angle unidentifiable (stage~C of
+Section~\ref{sec:theory}, \qty{1}{pm}, \qty{70}{nm} slab). Priors help only partly: \qty{25.2}{\degree} with realistic priors, \qty{5.0}{\degree} with the
+etch depth known to \qty{0.01}{nm} and \qty{1.25}{\degree} with the rib and strip angles tied to within
+\qty{1}{\degree}.
+\item \textit{Two widths restore identifiability.} Five strip rings and two rib rings bound the angle at
+\qty{0.39}{\degree} with shared process parameters and a \qty{1}{pm} readout, and nonlinear fits of data from direct
+femwell solves reach 1.04 times the bound.
+\item \textit{Fabrication consistency is the practical limit.} Under local offsets of \qty{0.3}{nm}, \qty{0.3}{\degree}
+and \qty{0.1}{nm}, one copy of the set gives \qty{4.4}{\degree}, and 34 or 61 copies per structure return the bound to
+twice or 1.5 times its ideal value. Replication averages only random offsets. Smooth width-dependent offsets shared by
+strips and ribs can be fitted; offsets of the ribs relative to the strips and between the two rib widths must be known
+independently. We also give the placement and wavelength reference the set needs.
 \end{itemize}
 
-An exhaustive search also finds larger sets with lower Cram\'er--Rao bounds. We report the best set of eight as a bound, beside its
+An exhaustive search also finds larger sets with lower CRLBs. We report the best set of eight as a bound, beside its
 result on femwell data, and do not build the proposal on it.
