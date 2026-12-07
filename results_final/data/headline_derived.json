@@ -48,6 +48,22 @@
   ]
  },
  {
+  "meaning": "SIGMA_NG at 0.1 pm",
+  "value": 0.00010682448301570025,
+  "formula": "same formula, sigma_lambda 0.1 pm",
+  "inputs": [
+   "results_montecarlo/noise_sourced/data/noise_sourced.json"
+  ]
+ },
+ {
+  "meaning": "SIGMA_PHASE at 0.1 pm",
+  "value": 0.00011141048661221659,
+  "formula": "same formula, sigma_lambda 0.1 pm",
+  "inputs": [
+   "results_montecarlo/noise_sourced/data/noise_sourced.json"
+  ]
+ },
+ {
   "meaning": "Temperature stability needed for the 0.1 pm case (mK)",
   "value": 1.25,
   "formula": "sigma_lambda / (pm per K), both quoted above",
