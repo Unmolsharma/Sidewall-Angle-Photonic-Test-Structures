@@ -28,7 +28,7 @@ reference structure and $\ngr$ taken from the free spectral range, which an offs
 removes exactly the information that an unknown offset removes. An absolute reference does recover it. For a common
 reference error of \qty{0.1}{pm}, \qty{1}{pm} or \qty{5}{pm} the bound stays at \qty{0.389}{\degree} (rings alone,
 \qty{0.393}{\degree}). It rises by \qty{10}{\percent} only at a reference error of \qty{179}{pm} and doubles at
-\qty{902}{pm}. These requirements are loose compared with a gas-cell reference: the line centres of the NIST
+\qty{902}{pm}. These requirements are loose compared with a gas-cell reference: the line centers of the NIST
 H$^{13}$C$^{14}$N cell SRM~2519a are certified to expanded uncertainties ($k=2$) of \qtyrange{0.04}{0.24}{pm}, and NIST
 describes procedures for calibration uncertainties below \qty{3}{pm} and from 3 to \qty{30}{pm}~\cite{nist2519a}. A cell
 fixes the laser at its lines; it does not remove the shift of the rings themselves with chip temperature, which the
@@ -61,11 +61,11 @@ separation~\cite{chrostowski2014}, and layout-aware models simulate correlated v
 grid~\cite{lu2017}. We found no published correlation length, so we assumed lengths $L$ of 0.05 to \qty{5}{mm} and
 correlated the offsets as $\exp(-d/L)$, with the copies placed in cells of pitch $s$, each cell holding one copy of every
 design. Two limiting models bracket the result (Table~\ref{tab:correlation}). If one random field acts on all
-structures, neighbouring designs share most of their offset, the fit absorbs the shared part, and fewer copies are
+structures, neighboring designs share most of their offset, the fit absorbs the shared part, and fewer copies are
 needed: 8 for twice the bound at $L=\qty{1}{mm}$ and $s=\qty{0.15}{mm}$, against 34 for independent offsets. If instead
 only copies of the same design are correlated, nearby copies repeat one another, and more copies are needed unless they
 are spread out: at $L=\qty{1}{mm}$, 99 copies at $s=\qty{0.5}{mm}$ and more than 256 at $s=\qty{0.15}{mm}$. The first
-model favours compact cells, the second favours copies spaced by more than $L$. Which one applies depends on how much of
+model favors compact cells, the second favors copies spaced by more than $L$. Which one applies depends on how much of
 the local variation is common to different designs at one place, which is the quantity that
 Section~\ref{sec:systematic} shows to be critical.
 
@@ -109,9 +109,10 @@ best with a different angle.
 \includegraphics{fig4_montecarlo}
 \caption{Monte Carlo fits of 2000 simulated noisy measurement sets per set at $\sigma_\lambda=\qty{1}{pm}$
 (stage~D, realistic priors, ring and MZI, bounded nonlinear least squares on the surrogate model). (a)~Histograms of
-the fitted strip angle for strip TE rings at five widths plus one \qty{500}{nm} rib (grey) and plus ribs of
+the fitted strip angle for strip TE rings at five widths plus one \qty{500}{nm} rib (gray) and plus ribs of
 \qty{300}{nm} and \qty{500}{nm} (orange), both on a \qty{50}{nm} slab; dotted lines mark the $\pm\qty{3}{\degree}$ fit
-box. With one rib the fits spread over the whole box along the width/angle valley. (b)~Fitted-angle histograms for the
+box. With one rib the fits spread over the whole box along the width/angle valley, so the plotted spread is capped by
+the box, not set by the data. (b)~Fitted-angle histograms for the
 two-width set and the best set of eight (\qty{90}{nm} slab) with Gaussians of the CRLB width (lines). With two or more
 rib widths the fit scatter matches the bound.}
 \label{fig:mc}
@@ -153,6 +154,6 @@ gap appears without any model error, away from the nominal parameters. The rest,
 \qty{0.207}{\degree}, requires femwell data for the other structures, among which the 400 to \qty{600}{nm} ribs have the
 largest surrogate errors, 0.329 to $0.613\,\sigma_\phi$ RMS. With 500 fits these intervals overlap, so the split between
 the two is approximate. This test does not address the effect of the \qty{300}{nm} rib derivatives on the bound itself,
-which moves by \qty{-15.3}{\percent} with fixed-mesh derivatives. We take \qty{0.39}{\degree} for the two-width set as
+which moves by \qty{-15.3}{\percent} with fixed-mesh derivatives. We take \qty{0.39}{\degree} (shared parameters, \qty{1}{pm}) for the two-width set as
 the result that holds with an independent forward model, and report the best set as a CRLB of \qty{0.139}{\degree}
 shown beside its \qty{0.21}{\degree} spread on femwell data.

@@ -3,7 +3,7 @@
 
 Unless stated otherwise, bounds are for stage~D (width, thickness, strip angle, etch depth, rib angle, $\nsi$ and
 $\nox$ unknown) with realistic priors, $\sigma_\lambda=\qty{1}{pm}$, at derivative step $h$, and ranges are over the
-steps $h/2$, $h$ and $2h$. Bounds labelled ``ring and MZI'' include an MZI per structure. Table~\ref{tab:summary}
+steps $h/2$, $h$ and $2h$. Bounds labeled ``ring and MZI'' include an MZI per structure. Table~\ref{tab:summary}
 collects the main sets.
 
 \begin{table}[!t]
@@ -88,7 +88,7 @@ identifiable once the partial etch has its own angle.}
 
 With a single rib whose etch angle is independent of the strip's (stage~C, \qty{70}{nm} slab, \qty{1}{pm}), prior
 knowledge improves the bound only partially. Realistic priors give $\sth=\qty{25.2}{\degree}$, knowing the etch depth to
-\qty{0.01}{nm} (far beyond what a separate thickness measurement provides) gives \qty{5.03}{\degree}, and tying the rib
+\qty{0.01}{nm} (far beyond what a separate thickness measurement provides) gives \qty{5.0}{\degree}, and tying the rib
 and strip angles to within \qty{1}{\degree} gives \qty{1.25}{\degree}. Two widths of the same rib reach
 \qty{0.448}{\degree} at the same stage without any of these assumptions. In stage~D with realistic priors, the single
 rib gives between \qty{24.4}{\degree} and \qty{45.4}{\degree} depending on the slab, values set by the priors.
@@ -110,11 +110,12 @@ The bound depends strongly on the slab (Fig.~\ref{fig:slab}). For rings alone it
 \qty{0.420}{\degree} at \qty{30}{nm}, and rises quickly toward thicker ones, to \qty{0.600}{\degree} at \qty{90}{nm} and
 \qty{4.09}{\degree} at \qty{150}{nm}. With an MZI the values are within \qty{1}{\percent} of these
 (\qty{0.389}{\degree}, \qty{0.403}{\degree}, \qty{0.414}{\degree}, \qty{0.597}{\degree} and \qty{4.09}{\degree}).
-Among the slabs simulated the optimum is therefore \qty{50}{nm}. Thinner slabs bring $R$ closer to 1
+\qty{50}{nm} is the best of the slabs simulated (\qtyrange{30}{150}{nm}). Thinner slabs bring $R$ closer to 1
 (Fig.~\ref{fig:ratio}), but we have not separated that effect from the other ways the slab changes the two rib modes.
 Appendix~\ref{app:noise} tests the measurement model against correlated ring errors, a calibration offset and
 temperature; the calibration matters most, since without an absolute wavelength reference an unknown offset common to
-all rings raises the two-width bound from \qty{0.39}{\degree} to \qty{1.07}{\degree}.
+all rings raises the two-width bound from \qty{0.39}{\degree} to \qty{1.07}{\degree} (\qty{1.08}{\degree} for rings
+alone). An absolute reference such as a gas cell~\cite{nist2519a} restores the bound.
 
 \begin{figure}[!t]
 \centering
@@ -159,7 +160,7 @@ Every bound so far assumes that all structures in a set share one width offset, 
 A departure common to all structures is absorbed into these parameters. Departures that differ between structures are
 not, and the fit converts them into a strip-angle error. For the two-width set the root-mean-square bias gain is
 \qty{220}{\degree} of strip-angle bias per degree of independent per-structure angle offset, and \qty{57.6}{\degree}
-per nanometre of independent width offset. Per-structure angle offsets with a standard deviation of \qty{0.25}{\degree}
+per nanometer of independent width offset. Per-structure angle offsets with a standard deviation of \qty{0.25}{\degree}
 thus bias the estimate by \qty{54.9}{\degree} (standard deviation), and width offsets of \qty{0.5}{nm} bias it by
 \qty{28.8}{\degree}. An angle that changes linearly with waveguide width, by \qty{0.25}{\degree} per \qty{100}{nm},
 biases the estimate by \qty{6.87}{\degree}. Under such departures the shared-parameter fit returns no useful angle.
@@ -177,7 +178,7 @@ width or \qty{0.017}{nm} in thickness.
 \caption{Strip-angle CRLB of the two-width set when each structure may depart from the shared process parameters
 (random-effects model), versus the per-structure spread of (a)~the sidewall angle, (b)~the width and (c)~the thickness
 (stage~D, realistic priors, \qty{1}{pm}, ring and MZI). Dotted lines: shared-parameter CRLB. The bound doubles at
-spreads of a few hundredths of a nanometre or degree.}
+spreads of a few hundredths of a nanometer or degree.}
 \label{fig:variation}
 \end{figure*}
 
@@ -253,7 +254,7 @@ is the most damaging: a prior of \qty{0.03}{nm} gives \qty{0.549}{\degree} and \
 difference between the two ribs is what separates the rib's etch depth from its angle. Combined with random offsets of \qty{0.3}{nm},
 \qty{0.3}{\degree} and \qty{0.1}{nm}, a fitted linear term raises the copies needed for twice the shared bound from 34 to 48, and a
 fitted quadratic one to 56. Systematic offsets shared by strips and ribs and smooth in width can therefore be absorbed, while offsets of the
-ribs, and above all a difference between the two rib widths, must be measured independently or kept to hundredths of a nanometre.
+ribs, and above all a difference between the two rib widths, must be measured independently or kept to hundredths of a nanometer.
 
 \subsection{Resonance prediction}
 \label{sec:prediction}
@@ -267,15 +268,16 @@ With the angle in the model, the question becomes how well the extracted paramet
 chip. We propagate the full parameter covariance of the two-width set to the resonance of a ring, using
 $\sigma_{\lambda,\mathrm{pred}}=\lambda\sqrt{\mathbf{g}^{\mathsf T}\mathbf{C}\mathbf{g}}/\ngr$, where $\mathbf{g}$ is the
 gradient of the device's $\neff$ and $\mathbf{C}$ is the inverse Fisher matrix. In the ideal case of shared parameters and no local
-offsets, a strip TE ring of \qty{500}{nm} is predicted to \qty{0.457}{pm} and a rib ring of \qty{500}{nm} on the \qty{50}{nm} slab to
-\qty{0.773}{pm} at \qty{1}{pm}. With local offsets of \qty{0.3}{nm}, \qty{0.3}{\degree} and \qty{0.1}{nm}, two terms enter. The fitted process
-mean at the array is uncertain by \qty{329}{pm} for the strip ring with one copy, \qty{56.5}{pm} with 34 copies and \qty{20.6}{pm} with
+offsets, a strip TE ring of \qty{500}{nm} is predicted to \qty{0.46}{pm} and a rib ring of \qty{500}{nm} on the \qty{50}{nm} slab to
+\qty{0.77}{pm} at \qty{1}{pm}. With local offsets of \qty{0.3}{nm}, \qty{0.3}{\degree} (assumed; no measured local angle spread has been published) and
+\qty{0.1}{nm}, two terms enter. The fitted process
+mean at the array is uncertain by \qty{329}{pm} for the strip ring with one copy, \qty{57}{pm} with 34 copies and \qty{20.6}{pm} with
 256. A new device also carries its own local offsets, which no fit of other structures can know: \qty{735}{pm} for the strip ring,
 \qty{697}{pm} of it from the angle, and \qty{440}{pm} for the rib ring. Its predicted resonance is therefore uncertain by \qty{737}{pm}
-(strip) and \qty{445}{pm} (rib) with 34 copies. At such levels of local variation the extraction determines the local process mean well,
-but the resonance of an individual device is set by its own offsets. The angle uncertainty alone would give hundreds of picometres, but it is correlated with the width and
+(strip) and \qty{445}{pm} (rib) with 34 copies. At such levels of local variation the extraction measures the process, not each device: it pins the
+local process mean, but the resonance of an individual device is set by its own offsets. The angle uncertainty alone would give hundreds of picometers, but it is correlated with the width and
 thickness uncertainties, and the combination that sets the resonance is well determined. With an unknown calibration
 offset the predicted true wavelength degrades to \qty{982}{pm}, because the two-width set cannot separate the offset
 from the process parameters. An absolute reference passes its own error to the prediction: the strip ring is predicted to
 \qty{1.10}{pm} with a \qty{1}{pm} reference and to \qty{10.0}{pm} with a \qty{10}{pm} reference. What the same instrument will read
-for another device does not depend on the offset, and stays at \qty{0.458}{pm} when the offset is unknown.
+for another device does not depend on the offset, and stays at \qty{0.46}{pm} when the offset is unknown.
