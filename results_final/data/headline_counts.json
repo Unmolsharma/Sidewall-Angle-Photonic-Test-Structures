@@ -1,17 +1,17 @@
 {
  "counts": {
   "COMPUTED": 2086,
-  "DERIVED": 15,
+  "DERIVED": 17,
   "CITED": 23,
   "ASSUMED": 27
  },
- "n_rows": 2151,
+ "n_rows": 2153,
  "commits": {
   "results_final/data/assumption_sensitivity.json": "6fc942a",
   "results_final/data/citations.json": "04b1de5",
   "results_final/data/crosschecks.json": "6fc942a",
   "results_final/data/environment.json": "36304e6",
-  "results_final/data/headline_derived.json": "6fc942a",
+  "results_final/data/headline_derived.json": "7ef37ba",
   "results_final/data/validation.json": "2ce4641",
   "results_final/sym_search_1pm/data/d_prior_sweep.json": "6fc942a",
   "results_final/sym_search_1pm/data/priors_table.csv": "6fc942a",

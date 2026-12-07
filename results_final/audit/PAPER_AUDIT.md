@@ -3,19 +3,15 @@
 
 Every number with a decimal point or exponent in `paper/main.tex` and `paper/sections/*.tex` (comments, \todo notes, labels, references and file names removed) is traced against `results_final/HEADLINE_NUMBERS.md`, `results_final/CLAIMS.md`, `results_final/ASSUMPTIONS.md`, `results_final/CITATIONS.md`, `results_final/data/validation.json`. TRACED = a value in these files rounds to the number at the precision shown. Chance-match rate of this pool: 62%.
 
-**483 numbers, 483 traced, 0 untraced.**
+**485 numbers, 485 traced, 0 untraced.**
 
 
 ## All numbers
 
 | file | line | number | traced to |
 |---|---|---|---|
-| `paper/sections/abstract.tex` | 8 | 0.39 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/abstract.tex` | 9 | 0.3 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/abstract.tex` | 10 | 0.3 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/abstract.tex` | 10 | 0.1 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/abstract.tex` | 10 | 4.4 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/abstract.tex` | 11 | 1.5 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/abstract.tex` | 7 | 0.39 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/abstract.tex` | 9 | 4.4 | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/appendix.tex` | 10 | 0.393 | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/appendix.tex` | 10 | 0.389 | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/appendix.tex` | 11 | 0.392 | results_final/HEADLINE_NUMBERS.md |
@@ -146,12 +142,12 @@ Every number with a decimal point or exponent in `paper/main.tex` and `paper/sec
 | `paper/sections/discussion.tex` | 91 | -27.5% | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/discussion.tex` | 92 | 1.49 | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/discussion.tex` | 94 | 1.55 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/introduction.tex` | 6 | -3.84 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/introduction.tex` | 35 | 0.37 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/introduction.tex` | 35 | 0.26 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/introduction.tex` | 50 | 0.6 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/introduction.tex` | 88 | 0.393 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/introduction.tex` | 89 | 1.04 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/introduction.tex` | 23 | -3.84 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/introduction.tex` | 44 | 0.37 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/introduction.tex` | 44 | 0.26 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/introduction.tex` | 59 | 0.6 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/introduction.tex` | 97 | 0.393 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/introduction.tex` | 98 | 1.04 | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/methods.tex` | 10 | 1.4 | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/methods.tex` | 10 | 1.2 | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/methods.tex` | 10 | 3.48 | results_final/HEADLINE_NUMBERS.md |
@@ -481,15 +477,21 @@ Every number with a decimal point or exponent in `paper/main.tex` and `paper/sec
 | `paper/sections/tab_systematic.tex` | 17 | 4.47 | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/theory.tex` | 34 | 0.1 | results_final/HEADLINE_NUMBERS.md |
 | `paper/sections/theory.tex` | 35 | 0.1 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 40 | 1.55 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 41 | 4.26 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 42 | 2.75e-6 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 42 | 1.07e-3 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 42 | 1.11e-3 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 44 | 1.1e-5 | results_final/CITATIONS.md |
-| `paper/sections/theory.tex` | 44 | 1.0e-3 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 50 | 0.1 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 50 | 1.25 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 61 | 8.67e-5 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 61 | 1.5 | results_final/HEADLINE_NUMBERS.md |
-| `paper/sections/theory.tex` | 93 | 3.84 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 47 | 1.55 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 48 | 4.26 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 55 | 1.55 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 56 | 4.26 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 64 | 0.1 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 66 | 2.75e-6 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 66 | 2.75e-7 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 66 | 1.1e-5 | results_final/CITATIONS.md |
+| `paper/sections/theory.tex` | 67 | 1.07e-3 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 67 | 1.07e-4 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 67 | 1.0e-3 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 68 | 1.11e-3 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 68 | 1.11e-4 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 77 | 0.1 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 78 | 1.25 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 88 | 8.67e-5 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 88 | 1.5 | results_final/HEADLINE_NUMBERS.md |
+| `paper/sections/theory.tex` | 120 | 3.84 | results_final/HEADLINE_NUMBERS.md |
