@@ -249,7 +249,8 @@ def build():
                        ('SIGMA_PHASE', 'sigma_phase = 2 pi n_g L sigma_lambda / lambda^2 (MZI fringe read like a ring resonance)')):
         derived(sec, lv[k], f'{k} at 1 pm', formula + ', sigma_lambda 1 pm, lambda 1.55 um, L 100 um, n_g 4.26', ['ns'], 3)
     lv = ns['noise']['sourced optimistic (0.1 pm)']
-    derived(sec, lv['SIGMA_NEFF'], 'SIGMA_NEFF at 0.1 pm', 'same formula, sigma_lambda 0.1 pm', ['ns'], 3)
+    for k in ('SIGMA_NEFF', 'SIGMA_NG', 'SIGMA_PHASE'):
+        derived(sec, lv[k], f'{k} at 0.1 pm', 'same formula, sigma_lambda 0.1 pm', ['ns'], 3)
     dt = quoted_number('janz2023', 3, r'approximately (\d+) pm/K')
     s01 = quoted_number('janz2023', 0, r'±([\d.]+) pm')
     cited(sec, f'{fmt(dt)} pm/K', 'Resonance temperature coefficient of Si rings (approximate)', 'janz2023', 3)
