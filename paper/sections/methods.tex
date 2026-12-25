@@ -16,9 +16,10 @@ group index comes from a central difference over \qty{\pm 5}{nm} in wavelength.
 
 \textit{Derivatives.} We took central differences about each nominal tilt from 0 to \qty{15}{\degree}, with steps of
 \qty{5}{nm} in width, \qty{2}{nm} in thickness and slab, \qty{1}{\degree} in angle, $0.002$ in index and \qty{2}{nm} in wall
-shape. The nodes of one mesh are moved onto each changed geometry, which avoids the scatter of remeshing. This matters:
+shape. The nodes of one mesh are moved onto each changed geometry, which avoids most of the scatter of remeshing. This matters:
 the angle signal is small, and at vertical walls it must vanish. It does so to within a false bound of
 \qty{2.9}{\degree} for the ten strips, about 100 times weaker than the signal at \qty{5}{\degree}; at exactly
-vertical walls we impose the symmetry. Appendix~\ref{app:checks} lists the checks. Halving or doubling the steps, a finer
+vertical walls we impose the symmetry. Other solvers and meshes that agree well in $\neff$ give much stronger false information
+(Appendix~\ref{app:checks}, Table~\ref{tab:solver}), so the derivatives have to be checked, not only the index. The same appendix lists our other checks. Halving or doubling the steps, a finer
 mesh, a larger domain and remeshing leave the ideal bound of the ten strips at \qty{5}{\degree} between \qty{0.029}{\degree}
 and \qty{0.033}{\degree} and the realistic one between \qty{1.52}{\degree} and \qty{1.55}{\degree}.

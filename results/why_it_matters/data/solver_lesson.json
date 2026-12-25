@@ -1,0 +1,106 @@
+{
+ "bounds": {
+  "EMpy, original averaging": {
+   "indices_known": 0.024983667775197047,
+   "ideal_case": null,
+   "max_ratio_error": 0.04836775248457004
+  },
+  "EMpy, cell-exact averaging": {
+   "indices_known": 0.24850080267268776,
+   "ideal_case": null,
+   "max_ratio_error": 0.010412871609014829
+  },
+  "femwell, remeshed": {
+   "indices_known": 0.7287253371144484,
+   "ideal_case": 0.7691059536474761,
+   "max_ratio_error": 0.0016606242899599444
+  },
+  "femwell, moved nodes": {
+   "indices_known": 2.073300079212389,
+   "ideal_case": 2.9138156706755325,
+   "max_ratio_error": 0.0009703968875121038
+  }
+ },
+ "with_symmetry_imposed": "inf",
+ "femwell_steps_ideal_case": {
+  "moved nodes, step x0.5": 17.531985370776184,
+  "moved nodes, step x1": 2.9138156706755325,
+  "moved nodes, step x2": 0.6349229537381346,
+  "remeshed, step x0.5": 0.4244984033751549,
+  "remeshed, step x1": 0.7691059536474761,
+  "remeshed, step x2": 0.5336310461235878
+ },
+ "agreement": {
+  "original": {
+   "neff_max_rel_diff_ten_strips": 0.0295316616251855,
+   "median_derivative_diff_ten_strips": {
+    "dneff_dw": 0.29924469888339544,
+    "dneff_dt": 0.07050124789796286,
+    "dneff_da": 0.28181411775443727,
+    "dng_dw": 0.4315380312509903,
+    "dng_dt": 0.22370457992948084,
+    "dng_da": 0.4148710849728684
+   },
+   "median_derivative_diff_all": {
+    "dneff_dw": 0.2952981646995645,
+    "dneff_dt": 0.11634049882308106,
+    "dneff_da": 0.2930669552869248,
+    "dng_dw": 0.3529026520036931,
+    "dng_dt": 0.08859229553478198,
+    "dng_da": 0.3076628142216538
+   }
+  },
+  "corrected": {
+   "neff_max_rel_diff_ten_strips": 0.007906363196985566,
+   "median_derivative_diff_ten_strips": {
+    "dneff_dw": 0.06863787674752758,
+    "dneff_dt": 0.1213638771448225,
+    "dneff_da": 0.06915190105055091,
+    "dng_dw": 0.13140439639775142,
+    "dng_dt": 0.24977841024177883,
+    "dng_da": 0.12293544943683266
+   },
+   "median_derivative_diff_all": {
+    "dneff_dw": 0.058160724259655905,
+    "dneff_dt": 0.04742005836780688,
+    "dneff_da": 0.05909549565252953,
+    "dng_dw": 0.1330161501961949,
+    "dng_dt": 0.08199023660258375,
+    "dng_da": 0.13997354325998101
+   }
+  }
+ },
+ "structures_all": 30,
+ "structure_ids": [
+  "strip_TE_400",
+  "strip_TE_450",
+  "strip_TE_500",
+  "strip_TE_550",
+  "strip_TE_600",
+  "strip_TM_400",
+  "strip_TM_450",
+  "strip_TM_500",
+  "strip_TM_550",
+  "strip_TM_600",
+  "slot_TE_150",
+  "slot_TE_165",
+  "slot_TE_180",
+  "slot_TE_195",
+  "slot_TE_210",
+  "slot_TM_150",
+  "slot_TM_165",
+  "slot_TM_180",
+  "slot_TM_195",
+  "slot_TM_210",
+  "rib_TE_400",
+  "rib_TE_450",
+  "rib_TE_500",
+  "rib_TE_550",
+  "rib_TE_600",
+  "swg_TE_400",
+  "swg_TE_450",
+  "swg_TE_500",
+  "swg_TE_550",
+  "swg_TE_600"
+ ]
+}

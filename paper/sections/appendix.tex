@@ -50,6 +50,35 @@ Remeshed & 0.0300 & 1.52 & 0.221 & 6.51 \\
 \end{tabular}
 \end{table}
 
+\textit{False information from derivative errors.} Close agreement in $\neff$ does not mean agreement in the derivatives, and
+derivative errors can create angle information that does not exist. Table~\ref{tab:solver} gives the bound of the ten strips at
+vertical walls when the symmetry is not imposed. The true answer is no bound, so any finite value is false, and larger is better.
+The finite-difference solver EMpy~\cite{empy} with cell-exact averaging agrees with remeshed femwell within \qty{0.79}{\percent} in $\neff$ for
+the ten strips. Yet its derivatives with respect to width, thickness and angle differ by a median of 4.7 to \qty{14}{\percent} (30 saved structures: strips,
+ribs, slots and subwavelength gratings), and it reports a false \qty{0.25}{\degree}. On a regular grid a moving wall cuts through cells, and
+remeshing adds scatter; moving the nodes of one mesh avoids most of both. Even then the value depends on the step (0.63 to
+\qty{17.5}{\degree}). A known symmetry is a better test than agreement between solvers. We tested only these strips and settings, and
+this does not rank the solvers in general.
+
+\begin{table}[!htb]
+\caption{False angle bound (degrees) of the ten strips at vertical walls without the symmetry; ring readout, \qty{1}{pm}. ``Indices known'':
+only width, thickness and angle unknown. ``Ideal case'': the material indices are unknown too; EMpy has no saved index derivatives.
+$R$ error: largest departure of $R$ from 1.}
+\label{tab:solver}
+\centering
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Derivatives & Indices known & Ideal case & $R$ error \\
+\midrule
+EMpy, original averaging & 0.025 & -- & \qty{4.8}{\percent} \\
+EMpy, cell-exact averaging & 0.25 & -- & \qty{1.0}{\percent} \\
+femwell, remeshed & 0.73 & 0.77 & \qty{0.17}{\percent} \\
+femwell, moved nodes & 2.1 & 2.9 & \qty{0.10}{\percent} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 \textit{Decay length.} With 10 instead of \qty{20}{nm} for footing and rounding, the bound of the ten strips with
 \qty{2}{nm} shape priors falls from \qty{0.34}{\degree} to \qty{0.22}{\degree}; with \qty{40}{nm} it rises to
 \qty{0.52}{\degree}.
@@ -62,49 +91,32 @@ than \qty{0.02}{dB/cm}.
 \section{Nonlinear Fits}
 \label{app:fits}
 
-We drew 60 random chips at a nominal tilt of \qty{5}{\degree}. The shared parameters follow the covariance of the bound, and
-the wall shapes and local offsets follow their priors. Each chip has ten different trapezoids, each meshed and solved on its
-own, and is read 20 times with fresh noise. The fit has 38 unknowns: five shared parameters, three wall shapes and three
-local offsets for each ring. Its forward model is a polynomial trained on 125 other finite-element solutions per ring. Its
-error is at most 2.2 times the \qty{1}{pm} readout error in $\neff$ and 0.05 times that in $\ngr$, which is small compared
-with the local variation. On the same chips, data from the polynomial give \qty{1.50}{\degree} and finite-element data
-\qty{1.51}{\degree}, so the polynomial is accurate enough to stand in for the solver.
+We drew 60 random chips at a nominal tilt of \qty{5}{\degree}: shared parameters from the covariance of the bound, wall
+shapes and local offsets from their priors. Each has ten different trapezoids, meshed and solved on their own, and is read
+20 times with fresh noise. The fit has 38 unknowns: five shared parameters, three wall shapes and three local offsets per
+ring. Its forward model is a polynomial trained on 125 other finite-element solutions per ring, with an error of at most 2.2
+times the \qty{1}{pm} readout error in $\neff$ and 0.05 times that in $\ngr$. With wall shape and local variation unknown, one
+copy scatters by \qty{1.51}{\degree} on finite-element data (95\% interval 1.33 to \qty{1.68}{\degree}) and
+\qty{1.50}{\degree} on polynomial data for the same chips, against a bound of \qty{1.36}{\degree}. The polynomial can
+therefore stand in for the solver.
 
-We then used polynomial data for larger tests with 2000 new chips each, all with a true tilt of exactly \qty{5}{\degree}.
-With wall shape and local variation one copy gives \qty{1.58}{\degree} and ten copies \qty{0.57}{\degree}, against bounds
-of 1.36 and \qty{0.56}{\degree}. Adding free dispersion slopes and the trends with width gives 1.87 and
-\qty{0.56}{\degree}, against 1.53 and \qty{0.58}{\degree}; the intervals are 1.78 to 1.95 and 0.54 to
-\qty{0.58}{\degree}. The median error of one copy, \qty{1.03}{\degree}, is what a normal distribution with the width of
-the bound would give, so the excess comes from the tails. No fit failed. In the first test, restarts from two other angles found
-no better minimum in 200 repeated fits. In the full case 21\% of the one-copy fits end outside the range on which the polynomial was
-trained, so that value is less certain than the others.
+Larger tests used polynomial data for 2000 new chips each, all with a true tilt of \qty{5}{\degree}. With wall shape and local
+variation, 1 and 10 copies give 1.58 and \qty{0.57}{\degree}, against bounds of 1.36 and \qty{0.56}{\degree}. Adding free
+dispersion slopes and the trends gives 1.87 and \qty{0.56}{\degree}, against 1.53 and \qty{0.58}{\degree}; the intervals are
+1.78 to 1.95 and 0.54 to \qty{0.58}{\degree}. The median error of one copy, \qty{1.03}{\degree}, is what a normal
+distribution with the width of the bound would give, so the excess comes from the tails. No fit failed, and 200 restarts in
+the first test found no better minimum. In the full case 21\% of the one-copy fits end outside the range on which the
+polynomial was trained, so that value is less certain than the others.
 
 \section{One Rib Cross-Section}
 \label{app:rib}
 
-We changed the angle of the rib of Section~\ref{sec:prior}, then re-fitted width, height and slab to $\neff$ at nine
-wavelengths from 1525 to \qty{1565}{nm}, with a new mode solution of the changed geometry at every step of the fit.
-Table~\ref{tab:rib} gives the result for TE. Without the re-fit a change of \qty{5}{\degree} moves $\neff$ by up to
-\num{0.013}; after it, by less than \num{e-7}, far below any readout error. A finer mesh and measured material dispersion change the re-fitted dimensions by less than
-\qty{0.03}{nm}.
-
-\begin{table}[!htb]
-\caption{Changes of width, height and slab that hide a change of the angle in one rib cross-section (TE), and the largest
-$\neff$ difference left between 1525 and \qty{1565}{nm}.}
-\label{tab:rib}
-\centering
-\begin{tabular}{@{}ccccc@{}}
-\toprule
-Angle & Width & Height & Slab & Left in $\neff$ \\
-(\si{\degree}) & (nm) & (nm) & (nm) & \\
-\midrule
-$+5$ & $+10.03$ & $+0.077$ & $-0.139$ & \num{4.2e-8} \\
-$-5$ & $-9.76$ & $+0.023$ & $+0.109$ & \num{4.7e-8} \\
-\bottomrule
-\end{tabular}
-\end{table}
+We changed the angle of the rib of Section~\ref{sec:prior}, then re-fitted width, height and slab to the TE $\neff$ at nine
+wavelengths from 1525 to \qty{1565}{nm}, with a new mode solution at every step of the fit. A change of \qty{+5}{\degree} is hidden
+by \qty{+10.03}{nm} in width, \qty{+0.077}{nm} in height and \qty{-0.139}{nm} in slab; \qty{-5}{\degree} by $-9.76$, $+0.023$
+and \qty{+0.109}{nm}. Without the re-fit $\neff$ moves by up to \num{0.013}; after it, by less than \num{e-7}, far below any
+readout error. A finer mesh and measured material dispersion change the re-fitted dimensions by less than \qty{0.03}{nm}.
 
 Adding TM is not a simple remedy for this rib. Its TM-like mode has $\neff\approx1.585$, below the 1.90 of the TE mode of the
-\qty{68.2}{nm} slab, so it leaks sideways into the slab and its index depends on the surroundings. In our simulations the index moves from 1.585 to 1.620
-when the domain is made 25\% larger, so we give no angle bound for this rib with TM added. Strips have no
-slab and do not have this problem.
+\qty{68.2}{nm} slab, so it leaks sideways into the slab. In our simulations its index moves from 1.585 to 1.620 when the
+domain is made 25\% larger, so we give no angle bound for this rib with TM added. Strips do not have this problem.
