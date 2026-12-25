@@ -42,3 +42,143 @@ D|none {'rib_TE_300_slab50 + rib_TE_500_slab50': 0.3875, 'rib_TE_300_slab70 + ri
 D|realistic {'rib_TE_300_slab50 + rib_TE_500_slab50': 0.3668, 'rib_TE_300_slab70 + rib_TE_500_slab70': 0.4253, 'rib_TE_300_slab90 + rib_TE_500_slab90': 0.561, 'rib_TE_300_slab110 + rib_TE_500_slab110': 0.8022, 'rib_TE_300_slab130 + rib_TE_500_slab130': 1.2152, 'rib_TE_300_slab150 + rib_TE_500_slab150': 3.8327}
 
 
+### sym_search.py placeholder ../results/final/sym_search_placeholder/data (exit 0, 234 s)
+p + rib70 (500 + 300 nm)   sigma_d None: 0.004331 [0.004297..0.004331]
+  C strip + rib70 (500 nm)         sigma_d 0.01: 4.711 [4.6..4.711]
+  C strip + rib70 (500 nm)         sigma_d 0.03: 4.723 [4.612..4.723]
+  C strip + rib70 (500 nm)         sigma_d 0.1: 4.868 [4.753..4.868]
+  C strip + rib70 (500 nm)         sigma_d 0.3: 5.989 [5.847..5.989]
+  C strip + rib70 (500 nm)         sigma_d 1.0: 13.2 [12.89..13.2]
+  C strip + rib70 (500 nm)         sigma_d 2.0: 25.12 [24.51..25.12]
+  C strip + rib70 (500 nm)         sigma_d 5.0: 61.86 [60.37..61.86]
+  C strip + rib70 (500 nm)         sigma_d None: inf [inf..inf]
+  C strip + rib70 (500 + 300 nm)   sigma_d 0.01: 0.06187 [0.06187..0.06506]
+  C strip + rib70 (500 + 300 nm)   sigma_d 0.03: 0.1685 [0.1685..0.1768]
+  C strip + rib70 (500 + 300 nm)   sigma_d 0.1: 0.3458 [0.3458..0.3602]
+  C strip + rib70 (500 + 300 nm)   sigma_d 0.3: 0.4086 [0.4086..0.4241]
+  C strip + rib70 (500 + 300 nm)   sigma_d 1.0: 0.4182 [0.4182..0.4337]
+  C strip + rib70 (500 + 300 nm)   sigma_d 2.0: 0.4189 [0.4189..0.4344]
+  C strip + rib70 (500 + 300 nm)   sigma_d 5.0: 0.4191 [0.4191..0.4346]
+  C strip + rib70 (500 + 300 nm)   sigma_d None: 0.4192 [0.4192..0.4347]
+C|none: best one-etch 8 -> 0.1443 at slab 90: ['strip_TE_400', 'strip_TM_500', 'strip_TM_550', 'strip_TM_600', 'rib_TE_300_slab90', 'rib_TE_400_slab90', 'rib_TE_500_slab90', 'rib_TE_600_slab90']
+C|none: strips only best -> {1: inf, 2: inf, 3: inf, 4: inf, 5: inf, 6: inf, 7: inf, 8: inf}
+C|realistic: best one-etch 8 -> 0.1443 at slab 90: ['strip_TE_400', 'strip_TM_500', 'strip_TM_550', 'strip_TM_600', 'rib_TE_300_slab90', 'rib_TE_400_slab90', 'rib_TE_500_slab90', 'rib_TE_600_slab90']
+C|realistic: strips only best -> {1: inf, 2: inf, 3: inf, 4: inf, 5: inf, 6: inf, 7: inf, 8: inf}
+D|none: best one-etch 8 -> 0.1617 at slab 90: ['strip_TE_400', 'strip_TE_600', 'strip_TM_400', 'strip_TM_600', 'rib_TE_300_slab90', 'rib_TE_400_slab90', 'rib_TE_500_slab90', 'rib_TE_600_slab90']
+D|none: strips only best -> {1: inf, 2: inf, 3: inf, 4: inf, 5: inf, 6: inf, 7: inf, 8: inf}
+D|realistic: best one-etch 8 -> 0.1616 at slab 90: ['strip_TE_400', 'strip_TE_600', 'strip_TM_400', 'strip_TM_600', 'rib_TE_300_slab90', 'rib_TE_400_slab90', 'rib_TE_500_slab90', 'rib_TE_600_slab90']
+D|realistic: strips only best -> {1: inf, 2: inf, 3: inf, 4: inf, 5: inf, 6: inf, 7: inf, 8: inf}
+C|none {'rib_TE_300_slab30 + rib_TE_500_slab30': 0.3807, 'rib_TE_300_slab40 + rib_TE_500_slab40': 0.3711, 'rib_TE_300_slab50 + rib_TE_500_slab50': 0.3594, 'rib_TE_300_slab70 + rib_TE_500_slab70': 0.4192, 'rib_TE_300_slab90 + rib_TE_500_slab90': 0.5552, 'rib_TE_300_slab110 + rib_TE_500_slab110': 0.7961, 'rib_TE_300_slab130 + rib_TE_500_slab130': 1.208, 'rib_TE_300_slab150 + rib_TE_500_slab150': 3.809}
+C|realistic {'rib_TE_300_slab30 + rib_TE_500_slab30': 0.3805, 'rib_TE_300_slab40 + rib_TE_500_slab40': 0.371, 'rib_TE_300_slab50 + rib_TE_500_slab50': 0.3592, 'rib_TE_300_slab70 + rib_TE_500_slab70': 0.4189, 'rib_TE_300_slab90 + rib_TE_500_slab90': 0.5548, 'rib_TE_300_slab110 + rib_TE_500_slab110': 0.7955, 'rib_TE_300_slab130 + rib_TE_500_slab130': 1.2067, 'rib_TE_300_slab150 + rib_TE_500_slab150': 3.8082}
+D|none {'rib_TE_300_slab30 + rib_TE_500_slab30': 0.4117, 'rib_TE_300_slab40 + rib_TE_500_slab40': 0.4005, 'rib_TE_300_slab50 + rib_TE_500_slab50': 0.3875, 'rib_TE_300_slab70 + rib_TE_500_slab70': 0.4508, 'rib_TE_300_slab90 + rib_TE_500_slab90': 0.5962, 'rib_TE_300_slab110 + rib_TE_500_slab110': 0.8597, 'rib_TE_300_slab130 + rib_TE_500_slab130': 1.3134, 'rib_TE_300_slab150 + rib_TE_500_slab150': 4.2096}
+D|realistic {'rib_TE_300_slab30 + rib_TE_500_slab30': 0.3914, 'rib_TE_300_slab40 + rib_TE_500_slab40': 0.3802, 'rib_TE_300_slab50 + rib_TE_500_slab50': 0.3668, 'rib_TE_300_slab70 + rib_TE_500_slab70': 0.4253, 'rib_TE_300_slab90 + rib_TE_500_slab90': 0.561, 'rib_TE_300_slab110 + rib_TE_500_slab110': 0.8022, 'rib_TE_300_slab130 + rib_TE_500_slab130': 1.2152, 'rib_TE_300_slab150 + rib_TE_500_slab150': 3.8327}
+
+
+### sym_search.py 1pm ../results/final/sym_search_1pm/data (exit 0, 135 s)
+B strip + rib70 (500 + 300 nm)   sigma_d None: 0.00365 [0.003622..0.00365]
+  C strip + rib70 (500 nm)         sigma_d 0.01: 5.032 [4.913..5.032]
+  C strip + rib70 (500 nm)         sigma_d 0.03: 5.044 [4.925..5.044]
+  C strip + rib70 (500 nm)         sigma_d 0.1: 5.179 [5.057..5.179]
+  C strip + rib70 (500 nm)         sigma_d 0.3: 6.245 [6.097..6.245]
+  C strip + rib70 (500 nm)         sigma_d 1.0: 13.32 [13..13.32]
+  C strip + rib70 (500 nm)         sigma_d 2.0: 25.18 [24.57..25.18]
+  C strip + rib70 (500 nm)         sigma_d 5.0: 61.89 [60.39..61.89]
+  C strip + rib70 (500 nm)         sigma_d None: inf [inf..inf]
+  C strip + rib70 (500 + 300 nm)   sigma_d 0.01: 0.06154 [0.06154..0.06472]
+  C strip + rib70 (500 + 300 nm)   sigma_d 0.03: 0.17 [0.17..0.1785]
+  C strip + rib70 (500 + 300 nm)   sigma_d 0.1: 0.3612 [0.3612..0.3764]
+  C strip + rib70 (500 + 300 nm)   sigma_d 0.3: 0.4349 [0.4349..0.4514]
+  C strip + rib70 (500 + 300 nm)   sigma_d 1.0: 0.4465 [0.4465..0.463]
+  C strip + rib70 (500 + 300 nm)   sigma_d 2.0: 0.4474 [0.4474..0.4639]
+  C strip + rib70 (500 + 300 nm)   sigma_d 5.0: 0.4476 [0.4476..0.4642]
+  C strip + rib70 (500 + 300 nm)   sigma_d None: 0.4477 [0.4477..0.4642]
+C|none: best one-etch 8 -> 0.1237 at slab 90: ['strip_TE_400', 'strip_TM_500', 'strip_TM_550', 'strip_TM_600', 'rib_TE_300_slab90', 'rib_TE_400_slab90', 'rib_TE_500_slab90', 'rib_TE_600_slab90']
+C|none: strips only best -> {1: inf, 2: inf, 3: inf, 4: inf, 5: inf, 6: inf, 7: inf, 8: inf}
+C|realistic: best one-etch 8 -> 0.1237 at slab 90: ['strip_TE_400', 'strip_TM_500', 'strip_TM_550', 'strip_TM_600', 'rib_TE_300_slab90', 'rib_TE_400_slab90', 'rib_TE_500_slab90', 'rib_TE_600_slab90']
+C|realistic: strips only best -> {1: inf, 2: inf, 3: inf, 4: inf, 5: inf, 6: inf, 7: inf, 8: inf}
+D|none: best one-etch 8 -> 0.139 at slab 90: ['strip_TE_400', 'strip_TE_600', 'strip_TM_400', 'strip_TM_600', 'rib_TE_300_slab90', 'rib_TE_400_slab90', 'rib_TE_500_slab90', 'rib_TE_600_slab90']
+D|none: strips only best -> {1: inf, 2: inf, 3: inf, 4: inf, 5: inf, 6: inf, 7: inf, 8: inf}
+D|realistic: best one-etch 8 -> 0.139 at slab 90: ['strip_TE_400', 'strip_TE_600', 'strip_TM_400', 'strip_TM_600', 'rib_TE_300_slab90', 'rib_TE_400_slab90', 'rib_TE_500_slab90', 'rib_TE_600_slab90']
+D|realistic: strips only best -> {1: inf, 2: inf, 3: inf, 4: inf, 5: inf, 6: inf, 7: inf, 8: inf}
+C|none {'rib_TE_300_slab30 + rib_TE_500_slab30': 0.4064, 'rib_TE_300_slab40 + rib_TE_500_slab40': 0.3963, 'rib_TE_300_slab50 + rib_TE_500_slab50': 0.3837, 'rib_TE_300_slab70 + rib_TE_500_slab70': 0.4477, 'rib_TE_300_slab90 + rib_TE_500_slab90': 0.593, 'rib_TE_300_slab110 + rib_TE_500_slab110': 0.8504, 'rib_TE_300_slab130 + rib_TE_500_slab130': 1.2903, 'rib_TE_300_slab150 + rib_TE_500_slab150': 4.0688}
+C|realistic {'rib_TE_300_slab30 + rib_TE_500_slab30': 0.4062, 'rib_TE_300_slab40 + rib_TE_500_slab40': 0.3961, 'rib_TE_300_slab50 + rib_TE_500_slab50': 0.3835, 'rib_TE_300_slab70 + rib_TE_500_slab70': 0.4474, 'rib_TE_300_slab90 + rib_TE_500_slab90': 0.5925, 'rib_TE_300_slab110 + rib_TE_500_slab110': 0.8496, 'rib_TE_300_slab130 + rib_TE_500_slab130': 1.2888, 'rib_TE_300_slab150 + rib_TE_500_slab150': 4.0677}
+D|none {'rib_TE_300_slab30 + rib_TE_500_slab30': 0.4379, 'rib_TE_300_slab40 + rib_TE_500_slab40': 0.4264, 'rib_TE_300_slab50 + rib_TE_500_slab50': 0.4129, 'rib_TE_300_slab70 + rib_TE_500_slab70': 0.4809, 'rib_TE_300_slab90 + rib_TE_500_slab90': 0.6365, 'rib_TE_300_slab110 + rib_TE_500_slab110': 0.9182, 'rib_TE_300_slab130 + rib_TE_500_slab130': 1.4028, 'rib_TE_300_slab150 + rib_TE_500_slab150': 4.4953}
+D|realistic {'rib_TE_300_slab30 + rib_TE_500_slab30': 0.414, 'rib_TE_300_slab40 + rib_TE_500_slab40': 0.4027, 'rib_TE_300_slab50 + rib_TE_500_slab50': 0.3891, 'rib_TE_300_slab70 + rib_TE_500_slab70': 0.4521, 'rib_TE_300_slab90 + rib_TE_500_slab90': 0.5972, 'rib_TE_300_slab110 + rib_TE_500_slab110': 0.8549, 'rib_TE_300_slab130 + rib_TE_500_slab130': 1.2957, 'rib_TE_300_slab150 + rib_TE_500_slab150': 4.0886}
+
+
+### strips_angle_info.py (exit 0, 73 s)
+  5-95% 0.00495..0.0239
+  strip TE 5 + rib70 500 + 300 (E, realistic) nominal 0.414  median 0.0166  5-95% 0.00714..0.0509
+  best one-etch set (C, none, 8)       nominal 0.145  median 0.0123  5-95% 0.00503..0.0418
+  best one-etch set (D, realistic, 8)  nominal 0.167  median 0.0277  5-95% 0.0118..0.0925
+R - R_exact vs step (h/2, h, 2h):
+  strip_TE_400   neff: +2.9e-04 +1.8e-04 -2.7e-04  ng: +1.3e-03 +1.5e-03 +1.9e-03
+  strip_TE_450   neff: -1.4e-05 -1.9e-05 -2.1e-05  ng: +3.7e-05 +9.0e-05 +3.9e-04
+  strip_TE_500   neff: -1.1e-04 +2.4e-04 +6.2e-05  ng: -4.0e-04 +5.1e-04 -3.9e-05
+  strip_TE_550   neff: +4.3e-04 +2.9e-04 +7.2e-05  ng: +1.1e-03 +5.8e-04 -1.7e-04
+  strip_TE_600   neff: -7.4e-06 -7.2e-06 +1.8e-04  ng: +1.7e-04 -3.1e-05 +5.8e-05
+  strip_TM_400   neff: +1.3e-03 +9.4e-04 +3.1e-06  ng: +1.7e-03 +1.7e-03 +1.8e-03
+  strip_TM_450   neff: +2.3e-04 -1.3e-05 +1.2e-03  ng: +1.1e-03 +1.3e-03 +2.2e-03
+  strip_TM_500   neff: -3.1e-04 +1.3e-03 +9.3e-04  ng: +1.1e-03 +1.7e-03 +2.6e-03
+  strip_TM_550   neff: +2.8e-03 +1.8e-03 +1.3e-03  ng: +1.7e-03 +2.4e-03 +5.4e-03
+  strip_TM_600   neff: +1.4e-03 +1.3e-03 +5.3e-03  ng: +3.2e-03 +8.5e-03 +2.9e-02
+R - R_exact (strips, h): {'strip_TE_400': {'neff': '+1.8e-04', 'ng': '+1.5e-03'}, 'strip_TE_450': {'neff': '-1.9e-05', 'ng': '+9.0e-05'}, 'strip_TE_500': {'neff': '+2.4e-04', 'ng': '+5.1e-04'}, 'strip_TE_550': {'neff': '+2.9e-04', 'ng': '+5.8e-04'}, 'strip_TE_600': {'neff': '-7.2e-06', 'ng': '-3.1e-05'}, 'strip_TM_400': {'neff': '+9.4e-04', 'ng': '+1.7e-03'}, 'strip_TM_450': {'neff': '-1.3e-05', 'ng': '+1.3e-03'}, 'strip_TM_500': {'neff': '+1.3e-03', 'ng': '+1.7e-03'}, 'strip_TM_550': {'neff': '+1.8e-03', 'ng': '+2.4e-03'}, 'strip_TM_600': {'neff': '+1.3e-03', 'ng': '+8.5e-03'}}
+nominal: {'strip TE 5 widths': 1.3310267874456307, 'best strips-only (C, 8)': 0.6135201593226559, 'strip TE 5 + rib70 500 (C)': 1.3310267874448378, 'strip TE 5 + rib70 500 + 300 (C)': 0.39972786045306363, 'strip TE 5 + rib70 500 + 300 (E, realistic)': 0.41388627468144934, 'best one-etch set (C, none, 8)': 0.14483594067449135, 'best one-etch set (D, realistic, 8)': 0.16703864453321088}
+exact symmetry: {'strip TE 5 widths': inf, 'best strips-only (C, 8)': inf, 'strip TE 5 + rib70 500 (C)': inf, 'strip TE 5 + rib70 500 + 300 (C)': 0.4191647919649886, 'strip TE 5 + rib70 500 + 300 (E, realistic)': 0.4283155983481892, 'best one-etch set (C, none, 8)': 0.14660174660228303, 'best one-etch set (D, realistic, 8)': 0.16859878015817917}
+strips-only subsets: {'all': 0.6135201593226559, 'TE structures only': 2.0908190814848835, 'TM structures only': 0.7417253877734464, 'n_eff + MZI phase only (no n_g)': 0.6136211120226223, 'n_g only': 45.395125398702916}
+strip TE 5 widths {'strip TE neff': '0.13', 'strip TE ng': '0.00', 'strip TE phase': '0.87'}
+best strips-only (C, 8) {'strip TE neff': '0.04', 'strip TE ng': '0.00', 'strip TE phase': '0.27', 'strip TM neff': '0.09', 'strip TM ng': '0.00', 'strip TM phase': '0.61'}
+strip TE 5 + rib70 500 (C) {'rib neff': '0.00', 'rib ng': '0.00', 'rib phase': '0.00', 'strip TE neff': '0.13', 'strip TE ng': '0.00', 'strip TE phase': '0.87'}
+strip TE 5 + rib70 500 + 300 (C) {'rib neff': '0.00', 'rib ng': '0.91', 'rib phase': '0.00', 'strip TE neff': '0.01', 'strip TE ng': '0.00', 'strip TE phase': '0.08'}
+strip TE 5 + rib70 500 + 300 (E, realistic) {'prior prior': '0.02', 'rib neff': '0.00', 'rib ng': '0.87', 'rib phase': '0.00', 'strip TE neff': '0.01', 'strip TE ng': '0.01', 'strip TE phase': '0.09'}
+best one-etch set (C, none, 8) {'rib neff': '0.11', 'rib ng': '0.09', 'rib phase': '0.75', 'strip TE neff': '0.00', 'strip TE ng': '0.00', 'strip TE phase': '0.02', 'strip TM neff': '0.00', 'strip TM ng': '0.00', 'strip TM phase': '0.02'}
+best one-etch set (D, realistic, 8) {'prior prior': '0.09', 'rib neff': '0.08', 'rib ng': '0.11', 'rib phase': '0.54', 'strip TE neff': '0.02', 'strip TE ng': '0.00', 'strip TE phase': '0.11', 'strip TM neff': '0.00', 'strip TM ng': '0.05', 'strip TM phase': '0.00'}
+
+
+### montecarlo.py plan (exit 0, 7 s)
+designs: [('strip_TE_400', 'narrow', [1.0, 1.0, 0.0006, 0.0012]), ('strip_TE_600', 'narrow', [1.0, 1.0, 0.0006, 0.0012]), ('strip_TM_400', 'narrow', [1.0, 1.0, 0.0001, 0.0001]), ('strip_TM_600', 'narrow', [1.0, 1.0, 0.0001, 0.0001]), ('rib_TE_300_slab90', 'narrow', [3.7178, 1.0, 1.9339, 1.0, 0.0001, 0.0001]), ('rib_TE_400_slab90', 'narrow', [3.7178, 1.0, 1.9339, 1.0, 0.0001, 0.0001]), ('rib_TE_500_slab90', 'narrow', [3.7178, 1.0, 1.9339, 1.0, 0.0001, 0.0001]), ('rib_TE_600_slab90', 'narrow', [3.7178, 1.0, 1.9339, 1.0, 0.0001, 0.0001]), ('strip_TE_450', 'narrow', [1.0, 1.0, 0.0006, 0.0012]), ('strip_TE_500', 'narrow', [1.0, 1.0, 0.0006, 0.0012]), ('strip_TE_550', 'narrow', [1.0, 1.0, 0.0006, 0.0012]), ('rib_TE_300_slab50', 'narrow', [8.4273, 1.0, 3.1014, 1.0, 0.0006, 0.0012]), ('rib_TE_500_slab50', 'narrow', [8.4273, 1.0, 3.1014, 1.0, 0.0006, 0.0012]), ('rib_TE_500_slab50', 'wide', [12.0, 1.0, 5.0, 1.0, 0.0006, 0.0012])]
+strip: 182 solves, per-solve median 6.3 s, mean 14.8 s (one worker)
+rib: 266 solves, per-solve median 47.4 s, mean 104.5 s (one worker)
+total 448 solves; worker-hours 3.82 (median) .. 8.47 (mean); with 4 workers ~0.95 .. 2.12 h if per-solve times hold under load
+
+
+### montecarlo.py fit (exit 0, 7 s)
+strip_TE_400|narrow          quad    train  25 (axis 5) test  6: n_eff rms 1.77e-07 (= 0.07 sigma_phase), max 2.99e-07; n_g rms 6.16e-07 (= 0.001 sigma_ng)
+strip_TE_600|narrow          quad    train  25 (axis 5) test  6: n_eff rms 1.41e-07 (= 0.06 sigma_phase), max 2.46e-07; n_g rms 1.20e-07 (= 0.000 sigma_ng)
+strip_TM_400|narrow          quad    train  23 (axis 3) test  6: n_eff rms 2.00e-07 (= 0.08 sigma_phase), max 4.02e-07; n_g rms 3.95e-06 (= 0.004 sigma_ng)
+strip_TM_600|narrow          quad    train  23 (axis 3) test  6: n_eff rms 5.55e-07 (= 0.23 sigma_phase), max 1.22e-06; n_g rms 8.22e-07 (= 0.001 sigma_ng)
+rib_TE_300_slab90|narrow     full    train  41 (axis 11) test  8: n_eff rms 1.99e-05 (= 8.06 sigma_phase), max 4.52e-05; n_g rms 3.48e-05 (= 0.035 sigma_ng)
+rib_TE_400_slab90|narrow     reduced train  41 (axis 11) test  8: n_eff rms 6.16e-06 (= 2.50 sigma_phase), max 1.21e-05; n_g rms 3.82e-06 (= 0.004 sigma_ng)
+rib_TE_500_slab90|narrow     reduced train  41 (axis 11) test  8: n_eff rms 4.37e-06 (= 1.77 sigma_phase), max 6.88e-06; n_g rms 1.85e-06 (= 0.002 sigma_ng)
+rib_TE_600_slab90|narrow     reduced train  41 (axis 11) test  8: n_eff rms 3.10e-06 (= 1.26 sigma_phase), max 5.74e-06; n_g rms 2.10e-06 (= 0.002 sigma_ng)
+strip_TE_450|narrow          quad    train  25 (axis 5) test  6: n_eff rms 8.85e-08 (= 0.04 sigma_phase), max 1.13e-07; n_g rms 2.60e-07 (= 0.000 sigma_ng)
+strip_TE_500|narrow          reduced train  25 (axis 5) test  6: n_eff rms 9.07e-07 (= 0.37 sigma_phase), max 1.52e-06; n_g rms 2.48e-06 (= 0.002 sigma_ng)
+strip_TE_550|narrow          reduced train  25 (axis 5) test  6: n_eff rms 8.53e-07 (= 0.35 sigma_phase), max 1.80e-06; n_g rms 2.01e-06 (= 0.002 sigma_ng)
+rib_TE_300_slab50|narrow     full    train  47 (axis 17) test  8: n_eff rms 7.42e-05 (= 30.09 sigma_phase), max 1.12e-04; n_g rms 2.64e-04 (= 0.264 sigma_ng)
+rib_TE_500_slab50|narrow     reduced train  47 (axis 17) test  8: n_eff rms 3.10e-06 (= 1.26 sigma_phase), max 4.69e-06; n_g rms 1.29e-05 (= 0.013 sigma_ng)
+rib_TE_500_slab50|wide       reduced train  49 (axis 19) test  8: n_eff rms 1.31e-05 (= 5.32 sigma_phase), max 2.75e-05; n_g rms 4.35e-05 (= 0.044 sigma_ng)
+
+
+### montecarlo.py surrcheck (exit 0, 6 s)
+strip_TE_400|narrow          n_eff rms 0.06 sigma_phase, n_g rms 0.001 sigma_ng
+strip_TE_600|narrow          n_eff rms 0.05 sigma_phase, n_g rms 0.000 sigma_ng
+strip_TM_400|narrow          n_eff rms 0.07 sigma_phase, n_g rms 0.004 sigma_ng
+strip_TM_600|narrow          n_eff rms 0.20 sigma_phase, n_g rms 0.001 sigma_ng
+rib_TE_300_slab90|narrow     n_eff rms 7.23 sigma_phase, n_g rms 0.033 sigma_ng
+rib_TE_400_slab90|narrow     n_eff rms 2.24 sigma_phase, n_g rms 0.004 sigma_ng
+rib_TE_500_slab90|narrow     n_eff rms 1.59 sigma_phase, n_g rms 0.002 sigma_ng
+rib_TE_600_slab90|narrow     n_eff rms 1.13 sigma_phase, n_g rms 0.002 sigma_ng
+strip_TE_450|narrow          n_eff rms 0.03 sigma_phase, n_g rms 0.000 sigma_ng
+strip_TE_500|narrow          n_eff rms 0.33 sigma_phase, n_g rms 0.002 sigma_ng
+strip_TE_550|narrow          n_eff rms 0.31 sigma_phase, n_g rms 0.002 sigma_ng
+rib_TE_300_slab50|narrow     n_eff rms 27.01 sigma_phase, n_g rms 0.247 sigma_ng
+rib_TE_500_slab50|narrow     n_eff rms 1.13 sigma_phase, n_g rms 0.012 sigma_ng
+rib_TE_500_slab50|wide       n_eff rms 4.78 sigma_phase, n_g rms 0.041 sigma_ng
+
+
+### montecarlo.py mc (exit 0, 1277 s)
+case a: CRB fd 0.1616, surrogate 0.1461; MC std 0.1635 [0.1548, 0.172], bias +0.009717 +- 0.0037; ok 1989, failed 0, at bound 11, ambiguous 0; chi2 mean 20.15 (dof 20); fit to femwell nominal: a = +0.02142
+case b: CRB fd 0.3668, surrogate 0.372; MC std 0.3742 [0.3626, 0.3853], bias -0.01482 +- 0.0084; ok 2000, failed 0, at bound 0, ambiguous 0; chi2 mean 16.57 (dof 17); fit to femwell nominal: a = +0.004968
+case c: CRB fd 29.44, surrogate 31.96; MC std 2.475 [2.455, 2.493], bias -0.1672 +- 0.055; ok 820, failed 6, at bound 1163, ambiguous 11; chi2 mean 15.06 (dof 14); fit to femwell nominal: a = +0.00141
+
+
