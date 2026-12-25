@@ -91,7 +91,7 @@ All five extract width, thickness (and, in Butt et al., material indices) from r
 
 ### xing2023
 
-- **Citation:** Yufei Xing, Jiaxing Dong, Umar Khan, Wim Bogaerts, "Capturing the Effects of Spatial Process Variations in Silicon Photonic Circuits", ACS Photonics, acsphotonics.2c01194, 2022, doi:10.1021/acsphotonics.2c01194
+- **Citation:** Yufei Xing, Jiaxing Dong, Umar Khan, Wim Bogaerts, "Capturing the Effects of Spatial Process Variations in Silicon Photonic Circuits", ACS Photonics, vol. 10, no. 4, 928-944, 2023, doi:10.1021/acsphotonics.2c01194
 - **Verified:** VERIFIED (registry record) (abstract from OpenAlex)
 - **Summary:** Extracts a granular map of line width and thickness on a silicon photonics wafer and separates layout- and location-dependent systematic variation from random variation with a hierarchical model; systematic contributions dominate and die-scale line-width variation correlates with pattern density.
 - **Cite for:** spatial structure of width/thickness variation; pattern-density dependence
@@ -163,7 +163,7 @@ All five extract width, thickness (and, in Butt et al., material indices) from r
 
 ### bogaerts2012
 
-- **Citation:** W. Bogaerts, P. De Heyn, T. Van Vaerenbergh, K. De Vos, S. Kumar Selvaraja, T. Claes et al., "Silicon microring resonators", Laser & Photonics Reviews, vol. 6, no. 1, 47-73, 2011, doi:10.1002/lpor.201100017
+- **Citation:** W. Bogaerts, P. De Heyn, T. Van Vaerenbergh, K. De Vos, S. Kumar Selvaraja, T. Claes et al., "Silicon microring resonators", Laser & Photonics Reviews, vol. 6, no. 1, 47-73, 2012, doi:10.1002/lpor.201100017
 - **Verified:** VERIFIED (registry record) (abstract from crossref)
 - **Summary:** Review of silicon microring resonators: theory, sensitivity to fabrication and perturbations, and applications.
 - **Cite for:** ring resonator basics (resonance, FSR, group index)
@@ -255,7 +255,7 @@ All five extract width, thickness (and, in Butt et al., material indices) from r
 
 ### klein2025
 
-- **Citation:** Clay Klein, Nicholas W. Jenkins, Yunzhe Shao, Yunhao Li, Seungbeom Park, Wookrae Kim et al., "Optimized EUV scatterometry measurements with tunable high harmonic generation and the Fisher information matrix", Metrology, Inspection, and Process Control XXXIX, 5, 2025, doi:10.1117/12.3051113
+- **Citation:** Clay Klein, Nicholas W. Jenkins, Yunzhe Shao, Yunhao Li, Seungbeom Park, Wookrae Kim et al., "Optimized EUV scatterometry measurements with tunable high harmonic generation and the Fisher information matrix", Proc. SPIE, Metrology, Inspection, and Process Control XXXIX, 2025, doi:10.1117/12.3051113
 - **Verified:** VERIFIED (registry record) (abstract from OpenAlex)
 - **Summary:** Uses the Fisher information matrix to choose wavelength and incidence angles that maximize EUV scatterometry sensitivity on a damascene sample and break correlations between parameters.
 - **Cite for:** Fisher-information experiment design in dimensional metrology
@@ -287,7 +287,7 @@ All five extract width, thickness (and, in Butt et al., material indices) from r
 
 ### silver2007
 
-- **Citation:** Richard Silver, Thomas Germer, Ravikiran Attota, Bryan M. Barnes, Benjamin Bunday, John Allgair et al., "Fundamental limits of optical critical dimension metrology: a simulation study", SPIE Proceedings Metrology, Inspection, and Process Control for Microlithography XXI, vol. 6518, 65180U, 2007, doi:10.1117/12.716604
+- **Citation:** Richard Silver, Thomas Germer, Ravikiran Attota, Bryan M. Barnes, Benjamin Bunday, John Allgair et al., "Fundamental limits of optical critical dimension metrology: a simulation study", Proc. SPIE, Metrology, Inspection, and Process Control for Microlithography XXI, vol. 6518, 65180U, 2007, doi:10.1117/12.716604
 - **Verified:** VERIFIED (registry record) (abstract from OpenAlex)
 - **Summary:** SEMATECH study of the limits of optical critical-dimension scatterometry: model comparison and sensitivity across process stacks and measurement modalities.
 - **Cite for:** sensitivity limits of OCD metrology
@@ -295,7 +295,7 @@ All five extract width, thickness (and, in Butt et al., material indices) from r
 
 ### alassaad2007
 
-- **Citation:** Rayan M. Al-Assaad, Dale M. Byrne, "Error analysis in inverse scatterometry I Modeling", Journal of the Optical Society of America A, vol. 24, no. 2, 326, 2007, doi:10.1364/josaa.24.000326
+- **Citation:** Rayan M. Al-Assaad, Dale M. Byrne, "Error analysis in inverse scatterometry I Modeling", Journal of the Optical Society of America A, vol. 24, no. 2, 326-338, 2007, doi:10.1364/josaa.24.000326
 - **Verified:** VERIFIED (registry record) (abstract from OpenAlex)
 - **Summary:** Models random and offset errors in inverse scatterometry and propagates them to profile-parameter estimates.
 - **Cite for:** systematic (offset) errors in inverse metrology
@@ -377,7 +377,7 @@ All five extract width, thickness (and, in Butt et al., material indices) from r
 
 ### femwell
 
-- **Citation:** Helge Gehring, "femwell: mode solver for photonic and electric waveguides based on FEM, version 0.1.12", https://github.com/HelgeGehring/femwell
+- **Citation:** Helge Gehring, "femwell: mode solver for photonic and electric waveguides based on FEM, version 0.1.12", https://github.com/HelgeGehring/femwell, 2025
 - **Verified:** VERIFIED (installed package metadata)
 - **Summary:** FEM mode solver for photonic waveguides (software).
 - **Cite for:** software used
@@ -385,7 +385,7 @@ All five extract width, thickness (and, in Butt et al., material indices) from r
 
 ### empy
 
-- **Citation:** "EMpy (ElectroMagneticPython), version 2.2.3", https://github.com/lbolla/EMpy
+- **Citation:** Lorenzo Bolla, "EMpy (ElectroMagneticPython), version 2.2.3", https://github.com/lbolla/EMpy, 2026
 - **Verified:** VERIFIED (installed package metadata)
 - **Summary:** Python electromagnetics package with a finite-difference mode solver (software).
 - **Cite for:** software of the earlier comparison
@@ -403,7 +403,7 @@ All five extract width, thickness (and, in Butt et al., material indices) from r
 
 ### frey2006
 
-- **Citation:** Bradley J. Frey, Douglas B. Leviton, Timothy J. Madison, "Temperature-dependent refractive index of silicon and germanium", SPIE Proceedings Optomechanical Technologies for Astronomy, vol. 6273, 62732J, 2006, doi:10.1117/12.672850
+- **Citation:** Bradley J. Frey, Douglas B. Leviton, Timothy J. Madison, "Temperature-dependent refractive index of silicon and germanium", Proc. SPIE, Optomechanical Technologies for Astronomy, vol. 6273, 62732J, 2006, doi:10.1117/12.672850
 - **Verified:** VERIFIED (registry record) (abstract from OpenAlex)
 - **Summary:** Absolute refractive index and dn/dT of silicon and germanium from cryogenic to room temperature.
 - **Cite for:** n_Si, dn/dT of Si

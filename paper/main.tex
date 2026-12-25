@@ -11,17 +11,6 @@
 \usepackage[hidelinks]{hyperref}
 \usepackage{cite}
 
-% ---------------------------------------------------------------- todo notes
-% Set to true to hide every \todo{} for a clean version.
-\newif\iffinal
-\finalfalse
-\iffinal
-  \newcommand{\todo}[1]{}
-\else
-  \usepackage[colorinlistoftodos,textsize=scriptsize]{todonotes}
-  \setuptodonotes{inline,color=yellow!40}
-\fi
-
 \graphicspath{{figures/}}
 
 % ---------------------------------------------------------------- notation
@@ -35,11 +24,12 @@
 
 \title{Identifiability of the Waveguide Sidewall Angle in Silicon Photonic Test Structures}
 
-\author{\todo{author names: Unmol Sharma and David [co-author surname]}Unmol~Sharma and David~[LAST NAME]%
-\thanks{\todo{manuscript dates}Manuscript received [date]; revised [date].}%
-\thanks{\todo{affiliations and e-mails of both authors}U.~Sharma is with Vanderbilt University, Nashville, TN, USA (e-mail: [e-mail]).
-D.~[LAST NAME] is with the SOL Lab, Vanderbilt University, Nashville, TN, USA (e-mail: [e-mail]).}%
-\thanks{\todo{corresponding author}}}
+\author{Unmol~Sharma and David~Hyde%
+\thanks{Preprint, December 2026. (Corresponding author: Unmol Sharma.)}%
+\thanks{U.~Sharma is with the Department of Electrical and Computer Engineering, Vanderbilt University, Nashville, TN 37235
+USA (e-mail: unmol.sharma@vanderbilt.edu).}%
+\thanks{D.~Hyde is with the Department of Computer Science, Vanderbilt University, Nashville, TN 37235 USA (e-mail:
+david.hyde.1@vanderbilt.edu).}}
 
 \maketitle
 
@@ -53,11 +43,13 @@ D.~[LAST NAME] is with the SOL Lab, Vanderbilt University, Nashville, TN, USA (e
 \input{sections/conclusion}
 
 \section*{Acknowledgment}
-\todo{acknowledgments: funding, lab, people}
+The authors thank the members of the SOL Lab at Vanderbilt University for helpful discussions, and the developers of
+femwell~\cite{femwell}, scikit-fem~\cite{gustafsson2020}, NumPy and SciPy, on which the simulations in this work are
+built.
 
 \section*{Data and Code Availability}
-The simulation and analysis code and the generated data are available in the project's GitHub
-repository\todo{final public URL of the repository (or its Zenodo DOI)}.
+The simulation and analysis code and the generated data are available at
+\url{https://github.com/Unmolsharma/Sidewall-Angle-Photonic-Test-Structures}.
 
 \bibliographystyle{IEEEtran}
 \bibliography{refs}

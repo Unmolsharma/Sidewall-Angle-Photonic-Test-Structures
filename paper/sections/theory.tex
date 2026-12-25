@@ -4,10 +4,10 @@
 \subsection{Measurement model and CRLB}
 
 Each test structure is a waveguide of bottom width $w$ in a silicon film of thickness $t$, read out by a ring
-resonator and, in some of the sets we compare, also by a Mach--Zehnder interferometer (MZI). The unknown parameters form a vector $\mathbf{p}$ that always
+resonator and, optionally, also by an MZI. The unknown parameters form a vector $\mathbf{p}$ that always
 contains the strip width offset, the film thickness and the strip sidewall angle $\theta$, measured from vertical
 with the top narrower. A ring gives two observables, the effective index $\neff$ through the resonance position and
-the group index $\ngr$ through the free spectral range; an MZI gives one phase. Reading $\neff$ from a resonance
+the group index $\ngr$ through the free spectral range (FSR); an MZI gives one phase. Reading $\neff$ from a resonance
 position assumes that the resonance order and the ring length are known, so that a wavelength shift maps onto an index
 change; we make this assumption throughout. Stacking all observables into
 $\mathbf{y}=\mathbf{f}(\mathbf{p})+\boldsymbol{\epsilon}$ with Gaussian noise of covariance
@@ -103,14 +103,14 @@ evaluated on the core side, $\Delta\varepsilon=\varepsilon_1-\varepsilon_2$, and
 the core and cladding permittivities. A uniform width increase $\delta w$ moves both walls outward by $\delta w/2$.
 Comparing the two perturbations for both walls of a symmetric waveguide gives
 \begin{equation}
-\frac{\partial\neff/\partial\theta}{\partial\neff/\partial w}=-h\,R\,\tan(\qty{1}{\degree})\ \text{per degree},
+\frac{\partial\neff/\partial\theta}{\partial\neff/\partial w}=-H\,R\,\tan(\qty{1}{\degree})\ \text{per degree},
 \label{eq:R}
 \end{equation}
 \begin{equation}
-R=\frac{y_c-y_\mathrm{pivot}}{h/2},
+R=\frac{y_c-y_\mathrm{pivot}}{H/2},
 \label{eq:Rdef}
 \end{equation}
-where $h$ is the height of the tilted wall and $y_c=\int yW\,dy/\int W\,dy$ is the centroid of the wall weight. We
+where $H$ is the height of the tilted wall and $y_c=\int yW\,dy/\int W\,dy$ is the centroid of the wall weight. We
 write~\eqref{eq:R} in the form of a central difference over $\pm\qty{1}{\degree}$, which is how the derivatives are
 computed; the exact derivative has $\pi/180$ in place of $\tan(\qty{1}{\degree})$. A tilt
 therefore acts exactly like a width change of $-2(y_c-y_\mathrm{pivot})\tan\theta$.
@@ -124,6 +124,6 @@ determines $\theta$. The rotation of the wall about mid-height that remains afte
 under the mirror operation and enters only at second order.
 
 A rib breaks the mirror symmetry. Its wall is the upper part of the cross-section, its pivot is the slab top, and the
-slab pulls the mode down toward the wall's lower corner. Then $y_c<y_\mathrm{pivot}+h/2$ and $R<1$, and the angle
+slab pulls the mode down toward the wall's lower corner. Then $y_c<y_\mathrm{pivot}+H/2$ and $R<1$, and the angle
 column of a rib is no longer parallel to its width column. Whether this new direction survives in a joint fit depends
 on how many unknowns the rib brings, which we count in Section~\ref{sec:structures}.

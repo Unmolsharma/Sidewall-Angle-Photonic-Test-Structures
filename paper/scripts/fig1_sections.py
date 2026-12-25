@@ -120,7 +120,7 @@ def main():
     prof_ax.set_xlim(0, 1.05)
     prof_ax.set_ylim(0, 1)
     prof_ax.set_xlabel('Wall weight (normalized)')
-    prof_ax.set_ylabel(r'$(y-y_\mathrm{pivot})/h$')
+    prof_ax.set_ylabel(r'$(y-y_\mathrm{pivot})/H$')
     prof_ax.yaxis.set_label_position('right')
     prof_ax.yaxis.tick_right()
     prof_ax.text(0.04, 0.97, '(c)', transform=prof_ax.transAxes, fontsize=8.5, fontweight='bold', va='top')

@@ -36,5 +36,5 @@ def panel(ax, letter, x=-0.02, y=1.0):
 
 def save(fig, name):
     os.makedirs(FIG, exist_ok=True)
-    fig.savefig(os.path.join(FIG, name))          # exact figure size (constrained layout), no cropping
+    fig.savefig(os.path.join(FIG, name), metadata={'CreationDate': None})   # exact size, no cropping; no date, so reruns are byte-identical
     print('wrote', name)

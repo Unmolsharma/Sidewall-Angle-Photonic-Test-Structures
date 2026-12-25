@@ -15,8 +15,8 @@ to the width and thickness of the waveguides~\cite{xing2018,zortman2010,lu2017}.
 non-destructive and can map variation across a whole wafer. However, they do not report the third dimension of the
 cross-section, the sidewall angle. Dry etching rarely produces vertical walls, and the tilt of a wall changes how the
 mode is confined and affects polarization coupling in tapers and rotators~\cite{dai2015,dai2011}. It is measured today
-only by slower physical methods such as cross-sectional electron microscopy or atomic force microscopy at sampled
-sites~\cite{orji2018}. In optical extraction the angle is fixed instead: Xing \textit{et~al.}\ took the
+only by slower physical methods such as cross-sectional electron microscopy or atomic force microscopy (AFM) at
+sampled sites~\cite{orji2018}. In optical extraction the angle is fixed instead: Xing \textit{et~al.}\ took the
 \qty{85}{\degree} given in the foundry handbook and noted that the error from the unknown wall shape is very hard to
 compensate~\cite{xing2018}.
 
@@ -44,12 +44,13 @@ was fabricated.
 \subsection{Related work}
 
 \textit{Optical extraction of waveguide geometry.} Xing \textit{et~al.}\ fitted the effective and group indices of a
-low-order and a high-order MZI, mapped them to linewidth and thickness with a polynomial model, and reached total
-errors of \qty{0.37}{nm} and \qty{0.26}{nm} on an MPW die~\cite{xing2018}. Later work extracted the same two
-dimensions from a single high-order MZI~\cite{liu2025}, racetracks feeding a layout-aware variability
-model~\cite{lu2017}, rings and microdisks read in TE and TM~\cite{atsumi2012,zortman2010}, and wafer-scale MZI sets in
+low-order and a high-order Mach--Zehnder interferometer (MZI), mapped them to linewidth and thickness with a polynomial
+model, and reached total errors of \qty{0.37}{nm} and \qty{0.26}{nm} on a multi-project-wafer (MPW)
+die~\cite{xing2018}. Later work extracted the same two dimensions from a single high-order MZI~\cite{liu2025},
+racetracks feeding a layout-aware variability model~\cite{lu2017}, rings and microdisks read in transverse-electric
+(TE) and transverse-magnetic (TM) polarization~\cite{atsumi2012,zortman2010}, and wafer-scale MZI sets in
 silicon~\cite{dwivedi2015} and silicon nitride~\cite{butt2024}; for ribs, two racetracks of different perimeter gave a
-cross-section estimate checked against STEM~\cite{zhang2024}. A recent patent application, which instead uses many
+cross-section estimate checked against scanning transmission electron microscopy~\cite{zhang2024}. A recent patent application, which instead uses many
 resonances of one ring, notes that multi-device methods must assume the devices share the same width and thickness
 variations, a condition ``recognized as often not satisfied''~\cite{nrc2026}. None of these works extracts the
 sidewall angle.
@@ -63,8 +64,9 @@ mdpi2025,aim2023} show how such variation spreads device performance.
 
 \textit{Sidewall angle and physical metrology.} Angled sidewalls break the vertical symmetry of a waveguide and cause
 TM-to-TE hybridization and conversion in tapers~\cite{dai2015,mdpi2021}, the mechanism behind some polarization
-rotators~\cite{dai2011}. Physical metrology measures the profile directly but slowly: cross-sectional TEM is
-destructive, AFM and SEM are local~\cite{orji2018}, and 3D-AFM resolves vertical and undercut sidewalls with die-level
+rotators~\cite{dai2011}. Physical metrology measures the profile directly but slowly: cross-sectional transmission
+electron microscopy is destructive, AFM and scanning electron microscopy (SEM) are local~\cite{orji2018}, and 3D-AFM
+resolves vertical and undercut sidewalls with die-level
 reproducibility better than \qty{2}{\percent}~\cite{yoo2022}. Scatterometry is fast but model-based, and its inverse
 problem can have correlated parameters and non-unique solutions~\cite{raymond2005,orji2018}.
 
@@ -73,8 +75,8 @@ quantify how well a parameter can be estimated from a measurement~\cite{kay1993}
 measurements to improve them~\cite{pukelsheim2006}. A parameter is structurally unidentifiable when the model output
 cannot distinguish it from others for any data~\cite{bellman1970}, and practically unidentifiable when finite, noisy
 data leave it unbounded~\cite{raue2009}. Fisher information has guided the choice of illumination in
-optics~\cite{bouchet2021} and of the wavelengths and angles of EUV scatterometry~\cite{klein2025}; simulations have
-mapped the sensitivity limits of optical CD metrology~\cite{silver2007}, and offset and model errors in inverse
+optics~\cite{bouchet2021} and of the wavelengths and angles of extreme-ultraviolet scatterometry~\cite{klein2025};
+simulations have mapped the sensitivity limits of optical critical-dimension metrology~\cite{silver2007}, and offset and model errors in inverse
 scatterometry have been propagated to the fitted profile~\cite{alassaad2007} or estimated jointly with
 it~\cite{henn2012}. These studies choose how to measure a given structure, not which structures to measure.
 
@@ -91,8 +93,8 @@ Mode solutions confirm this.
 Section~\ref{sec:theory}, \qty{1}{pm}, \qty{70}{nm} slab). Priors help only partly: \qty{25.2}{\degree} with realistic priors, \qty{5.0}{\degree} with the
 etch depth known to \qty{0.01}{nm} and \qty{1.25}{\degree} with the rib and strip angles tied to within
 \qty{1}{\degree}.
-\item \textit{Two widths restore identifiability.} Five strip rings and two rib rings bound the angle at
-\qty{0.39}{\degree} with shared process parameters and a \qty{1}{pm} readout, and nonlinear fits of data from direct
+\item \textit{Two widths restore identifiability.} Five strip and two rib structures with ring (and optional MZI)
+readout bound the angle at \qty{0.39}{\degree} with shared process parameters and \qty{1}{pm} resonance precision, and nonlinear fits of data from direct
 femwell solves reach 1.04 times the bound.
 \item \textit{Fabrication consistency is the practical limit.} Under local offsets of \qty{0.3}{nm}, \qty{0.3}{\degree}
 and \qty{0.1}{nm}, one copy of the set gives \qty{4.4}{\degree}, and 34 or 61 copies per structure return the bound to

@@ -5,11 +5,11 @@
 
 Strip monitors of width and thickness cannot report the sidewall angle of an oxide-clad full etch, to first order,
 however many they are and in whichever polarization. Left out of the model, the angle costs \qty{711}{pm} per degree
-in the predicted resonance of a rib device. A bound of \qty{0.39}{\degree} (shared parameters, \qty{1}{pm}) sounds coarse next to that, but a designer
-uses the predicted resonance of other devices, not the angle itself. In the ideal case of shared process parameters,
-the two-width set predicts a strip ring to \qty{0.46}{pm} and a rib ring to \qty{0.77}{pm} at a \qty{1}{pm} readout
-(Section~\ref{sec:prediction}), because the combination of angle, width and thickness that sets each resonance is far
-better determined than the angle. Local variation changes this. With offsets of \qty{0.3}{nm}, \qty{0.3}{\degree} and
+in the predicted resonance of a rib device. An angle error of \qty{0.39}{\degree} (the shared-parameter bound at
+\qty{1}{pm}) would alone correspond to about \qty{280}{pm} in a rib resonance. The fitted angle, width and thickness
+errors are correlated, however, so the combination that sets a resonance is far better determined: in the ideal case of
+shared process parameters, the two-width set predicts a strip ring to \qty{0.46}{pm} and a rib ring to \qty{0.77}{pm}
+at a \qty{1}{pm} readout (Section~\ref{sec:prediction}). Local variation changes this. With offsets of \qty{0.3}{nm}, \qty{0.3}{\degree} and
 \qty{0.1}{nm}, 34 copies pin the local process mean to \qty{56.5}{pm} for a strip ring, but a new ring still differs
 from that mean by its own offsets, \qty{735}{pm}. The extraction then measures the process, not each device.
 
@@ -27,16 +27,16 @@ offsets are plausible, and their size is the first thing a test chip should meas
 
 \subsection{What it would take}
 
-A test chip aimed at the shared-parameter bound of \qty{0.39}{\degree} at \qty{1}{pm} would carry the two-width set: strip TE rings at five widths
-from 400 to \qty{600}{nm} and rib rings \qty{300}{nm} and \qty{500}{nm} wide on a \qty{50}{nm} slab. The rings would be
-read to \qty{1}{pm} against an absolute wavelength reference, such as an H$^{13}$C$^{14}$N gas cell~\cite{nist2519a},
+A test chip aimed at the shared-parameter bound of \qty{0.39}{\degree} at \qty{1}{pm} would carry the two-width set: strip TE waveguides at five widths
+from 400 to \qty{600}{nm} and ribs \qty{300}{nm} and \qty{500}{nm} wide on a \qty{50}{nm} slab, each read by a ring with
+an optional MZI. The rings would be read to \qty{1}{pm} against an absolute wavelength reference, such as an H$^{13}$C$^{14}$N gas cell~\cite{nist2519a},
 at a stable chip temperature. Each structure would be repeated about 34 times if the random local offsets are near
 \qty{0.3}{nm}, \qty{0.3}{\degree} and \qty{0.1}{nm} and independent, a few hundred rings in all, placed in interleaved
 or mirrored cells so that linear process gradients cancel; correlated offsets move this number in either direction
 (Table~\ref{tab:correlation}). The rib-to-strip width offset would have to be known independently to about
 \qty{1}{nm}, and the offset between the two rib widths to a few hundredths of a nanometer, from cross-sections or a
 separate measurement; we do not know whether a process or metrology step can supply the latter. Finally, the design
-needs a fabricated validation chip with ground truth, for example from a multi-project-wafer (MPW) run, whose dies are
+needs a fabricated validation chip with ground truth, for example from an MPW run, whose dies are
 cross-sectioned by SEM or profiled by AFM beside the optical structures. Copies of one design, different designs and
 separated blocks on that chip would measure how much of the local variation averages and how much follows the design.
 If the systematic part is larger than the limits above, the structures still report the angle, but only to the floors
@@ -68,7 +68,7 @@ an unknown length per ring was not.
 
 Every bound without local variation assumes shared process parameters, that is, co-located structures that see the
 same process. The local-variation levels, the angle spread in particular, and the correlation lengths are assumed;
-offsets were modeled as Gaussian, spatial correlation only as $\exp(-d/L)$ in two limiting forms, systematic offsets only
+offsets were modeled as Gaussian, spatial correlation only as $\exp(-r/\ell)$ in two limiting forms, systematic offsets only
 as width offsets, and per-structure offsets of the etch depth were not modeled. The two-width bound carries a numerical
 uncertainty of about \qty{5}{\percent}, the change when the domain is enlarged. The bound of the best set of eight
 depends on the accuracy of the \qty{300}{nm} rib derivatives, moving by \qty{-15.3}{\percent} with fixed-mesh

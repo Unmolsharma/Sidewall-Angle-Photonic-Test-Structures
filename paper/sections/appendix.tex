@@ -9,9 +9,9 @@ lowers the effective $\neff$ noise. For the sets of Table~\ref{tab:summary}, the
 of the ring alone with the combined $\neff$ noise to better than one part in $10^{12}$. For the two-width set, adding an
 MZI per structure lowers the bound from \qty{0.393}{\degree} (rings only) to \qty{0.389}{\degree}. If the MZI phase is
 three times noisier than our derived value, the bound is \qty{0.392}{\degree}; at ten times it is \qty{0.393}{\degree},
-the ring-only value. The MZI gain therefore depends on locating a broad fringe as precisely as a narrow resonance, an
-assumption we cannot support from the literature, and we base the proposal on rings. Several results were computed with
-the MZI included, and we label them as such.
+the ring-only value. The MZI gain thus depends on locating a broad fringe as precisely as a narrow resonance, an
+assumption we cannot support from the literature. The proposed set therefore reads each structure with a ring and,
+optionally, an MZI: rings alone give nearly the same bound, and results that include the MZI are labeled as such.
 
 \section{Measurement-Model Variants}
 \label{app:noise}
@@ -58,20 +58,20 @@ an unknown calibration offset raises it most.}
 The replication results of Section~\ref{sec:replication} assume that the offsets of different copies are independent.
 Real variation is spatially correlated: the wavelength mismatch between identical rings grows with their
 separation~\cite{chrostowski2014}, and layout-aware models simulate correlated variation on a spatial
-grid~\cite{lu2017}. We found no published correlation length, so we assumed lengths $L$ of 0.05 to \qty{5}{mm} and
-correlated the offsets as $\exp(-d/L)$, with the copies placed in cells of pitch $s$, each cell holding one copy of every
-design. Two limiting models bracket the result (Table~\ref{tab:correlation}). If one random field acts on all
+grid~\cite{lu2017}. We found no published correlation length, so we assumed lengths $\ell$ of 0.05 to \qty{5}{mm} and
+correlated the offsets of two structures a distance $r$ apart as $\exp(-r/\ell)$, with the copies placed in cells of
+pitch $a$, each cell holding one copy of every design. Two limiting models bracket the result (Table~\ref{tab:correlation}). If one random field acts on all
 structures, neighboring designs share most of their offset, the fit absorbs the shared part, and fewer copies are
-needed: 8 for twice the bound at $L=\qty{1}{mm}$ and $s=\qty{0.15}{mm}$, against 34 for independent offsets. If instead
-only copies of the same design are correlated, nearby copies repeat one another, and more copies are needed unless they
-are spread out: at $L=\qty{1}{mm}$, 99 copies at $s=\qty{0.5}{mm}$ and more than 256 at $s=\qty{0.15}{mm}$. The first
-model favors compact cells, the second favors copies spaced by more than $L$. Which one applies depends on how much of
+needed: 8 for twice the bound at $\ell=\qty{1}{mm}$ and $a=\qty{0.15}{mm}$, against 34 for independent offsets. If
+instead only copies of the same design are correlated, nearby copies repeat one another, and more copies are needed
+unless they are spread out: at $\ell=\qty{1}{mm}$, 99 copies at $a=\qty{0.5}{mm}$ and more than 256 at
+$a=\qty{0.15}{mm}$. The first model favors compact cells, the second favors copies spaced by more than $\ell$. Which one applies depends on how much of
 the local variation is common to different designs at one place, which is the quantity that
 Section~\ref{sec:systematic} shows to be critical.
 
 Larger arrays also span process gradients. In the joint fit a linear gradient acts through the mean position of each
-design, so placement sets its effect. We modeled three placements in a rectangular array of $n\sqrt{N}$ columns and
-$\sqrt{N}$ rows at an assumed \qty{50}{\micro m} pitch, with $n$ the number of designs and the gradient along the
+design, so placement sets its effect. We modeled three placements in a rectangular array of $M\sqrt{N}$ columns and
+$\sqrt{N}$ rows at an assumed \qty{50}{\micro m} pitch, with $M$ the number of designs and the gradient along the
 columns: blocked (all copies of a design together), interleaved (one of each design repeated) and mirrored (interleaved
 cells in alternating order). For the two-width set at $N=16$, with spreads of \qty{0.3}{nm}, \qty{0.3}{\degree} and
 \qty{0.1}{nm}, the angle bias is \qty{2.34}{\degree} per nm/mm of thickness gradient when blocked, \qty{0.584}{\degree}
@@ -120,7 +120,7 @@ rib widths the fit scatter matches the bound.}
 
 \textit{Surrogate data.} Fig.~\ref{fig:mc} compares the nonlinear fits on surrogate data with the bound. For the
 two-width set the fitted angles have a standard deviation of \qty{0.398}{\degree} (\qtyrange{0.385}{0.410}{\degree},
-95\% bootstrap interval), 1.02 times the CRLB, with a bias of \qty{-0.015 \pm 0.0089}{\degree}; none of the 2000 fits
+\qty{95}{\percent} bootstrap interval), 1.02 times the CRLB, with a bias of \qty{-0.015 \pm 0.0089}{\degree}; none of the 2000 fits
 failed, ended ambiguous or reached the box edge. For the best set the spread is \qty{0.132}{\degree}
 (\qtyrange{0.125}{0.140}{\degree}), 0.95 times the CRLB, with a bias of \qty{0.0075 \pm 0.003}{\degree}; 4 fits ended at
 the box edge and none failed. The spread is slightly below the femwell CRLB because the surrogate's own bound at nominal
