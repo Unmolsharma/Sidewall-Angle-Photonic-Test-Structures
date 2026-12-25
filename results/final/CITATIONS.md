@@ -114,7 +114,7 @@ Every literature value used, with the exact quoted sentence or table row and its
 
 | Item | Where | Status |
 |---|---|---|
-| published strip n_eff ~2.44-2.45 (500 x 220 nm, TE) | src/fullvector_sensitivity.py, src/validate_*.py, archive/notes/progress.md | UNVERIFIED: no source is named anywhere in the repo; not used for any headline number |
+| published strip n_eff ~2.44-2.45 (500 x 220 nm, TE) | src/fullvector_sensitivity.py, src/validate_*.py, notes/progress.md | UNVERIFIED: no source is named anywhere in the repo; not used for any headline number |
 | Baehr-Jones et al., Opt. Express 19, 11529 (2011) and "Low-loss silicon slot waveguides and couplers ..." Opt. Express 19, 26275 (2011): slot/strip loss ratio | src/noise_sourcing.py | UNVERIFIED (not fetched); only used for slot results, which are dropped |
 | "Record low-loss hybrid rib/wire waveguides for silicon photonic circuits" (rib/strip loss ratio 0.2x) | src/noise_sourcing.py | UNVERIFIED (no full citation in the repo; not fetched); the 0.2x optimistic rib noise factor is therefore treated as an ASSUMPTION |
 | Dwivedi et al., J. Lightwave Technol. 33(21), 4471 (2015), DOI 10.1109/JLT.2015.2476603 | searched 2026-10-29 | UNVERIFIED (full text not readable: HTTP 403); no value taken |

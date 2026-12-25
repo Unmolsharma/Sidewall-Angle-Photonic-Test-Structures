@@ -62,12 +62,18 @@ def load(k):
 
 
 def commit(path):
-    # last commit that added or changed the file, following renames (a pure move does not count)
     dirty = subprocess.run(['git', 'status', '--porcelain', '--', path], cwd=REPO, capture_output=True, text=True).stdout.strip()
     if dirty:
         return 'uncommitted'
-    h = subprocess.run(['git', 'log', '-1', '--follow', '--diff-filter=AM', '--format=%h', '--', path], cwd=REPO, capture_output=True, text=True).stdout.strip()
-    return h or 'uncommitted'
+    # last commit that created or changed the file, following renames and copies; a pure move (R100) does not count
+    log = subprocess.run(['git', 'log', '--follow', '--format=%x00%h', '--name-status', '--', path], cwd=REPO,
+                         capture_output=True, text=True).stdout
+    for block in log.split('\x00')[1:]:
+        lines = [x for x in block.splitlines() if x.strip()]
+        status = lines[1].split('\t')[0] if len(lines) > 1 else ''
+        if status != 'R100':
+            return lines[0].strip()
+    return 'uncommitted'
 
 
 def fmt(v, sig=4):
