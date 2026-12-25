@@ -7,494 +7,494 @@ Companion of `results/final/HEADLINE_NUMBERS.md` (left unchanged). Same noise, p
 
 | Value | Key | Category | Source | Commit |
 |---|---|---|---|---|
-| 4.823 | `small_angle : 1 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.196 | `small_angle : 1 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.241 | `small_angle : 1 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.491 | `small_angle : 1 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 4.855 | `small_angle : 2 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.203 | `small_angle : 2 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2539 | `small_angle : 2 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5039 | `small_angle : 2 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 4.844 | `small_angle : 3 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.201 | `small_angle : 3 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2685 | `small_angle : 3 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5182 | `small_angle : 3 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 4.75 | `small_angle : 5 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.179 | `small_angle : 5 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2951 | `small_angle : 5 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5433 | `small_angle : 5 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 4.57 | `small_angle : 8 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.138 | `small_angle : 8 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3213 | `small_angle : 8 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5668 | `small_angle : 8 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1 | `variants : 0 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1 | `variants : 0 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1 | `variants : 0 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1 | `variants : 0 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.001 | `variants : 0 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.001 | `variants : 0 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1 | `variants : 0 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9999 | `variants : 0 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9999 | `variants : 0 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9999 | `variants : 0 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.001 | `variants : 0 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.001 | `variants : 0 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.001 | `variants : 0 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.002 | `variants : 0 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.009 | `variants : 0 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 28.8 | `variants : 0 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 20.44 | `variants : 0 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 3.23 | `variants : 0 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.406 | `variants : 0 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.914 | `variants : 0 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.066 | `variants : 0 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 33.66 | `variants : 0 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 24.31 | `variants : 0 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 21.95 | `variants : 0 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 16.35 | `variants : 0 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 16.12 | `variants : 0 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 11.61 | `variants : 0 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 36.73 | `variants : 0 : h/2 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 26.34 | `variants : 0 : h/2 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 25.51 | `variants : 0 : h/2 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 18.91 | `variants : 0 : h/2 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 17.53 | `variants : 0 : h/2 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 12.63 | `variants : 0 : h/2 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 39.3 | `variants : 0 : h/2 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 28.8 | `variants : 0 : h/2 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 81.12 | `variants : 0 : h/2 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 61.6 | `variants : 0 : h/2 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 24.56 | `variants : 0 : h/2 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 17.96 | `variants : 0 : h/2 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 13.88 | `variants : 0 : 2h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 10.03 | `variants : 0 : 2h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.7036 | `variants : 0 : 2h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5244 | `variants : 0 : 2h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.6349 | `variants : 0 : 2h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4501 | `variants : 0 : 2h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 19.81 | `variants : 0 : 2h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 14.32 | `variants : 0 : 2h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 4.338 | `variants : 0 : 2h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 3.206 | `variants : 0 : 2h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 4.088 | `variants : 0 : 2h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.903 | `variants : 0 : 2h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.648 | `variants : 0 : remeshed h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.168 | `variants : 0 : remeshed h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8904 | `variants : 0 : remeshed h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.6337 | `variants : 0 : remeshed h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.7691 | `variants : 0 : remeshed h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5439 | `variants : 0 : remeshed h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.555 | `variants : 0 : remeshed h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.941 | `variants : 0 : remeshed h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9458 | `variants : 0 : remeshed h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.6877 | `variants : 0 : remeshed h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.7995 | `variants : 0 : remeshed h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5655 | `variants : 0 : remeshed h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.296 | `variants : 0 : remeshed h/2 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9416 | `variants : 0 : remeshed h/2 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4903 | `variants : 0 : remeshed h/2 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3559 | `variants : 0 : remeshed h/2 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4245 | `variants : 0 : remeshed h/2 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3002 | `variants : 0 : remeshed h/2 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.822 | `variants : 0 : remeshed h/2 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.532 | `variants : 0 : remeshed h/2 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5001 | `variants : 0 : remeshed h/2 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3702 | `variants : 0 : remeshed h/2 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4246 | `variants : 0 : remeshed h/2 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3003 | `variants : 0 : remeshed h/2 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 4.705 | `variants : 0 : remeshed 2h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 3.971 | `variants : 0 : remeshed 2h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5685 | `variants : 0 : remeshed 2h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4069 | `variants : 0 : remeshed 2h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5336 | `variants : 0 : remeshed 2h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3785 | `variants : 0 : remeshed 2h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 4.991 | `variants : 0 : remeshed 2h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 4.703 | `variants : 0 : remeshed 2h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.325 | `variants : 0 : remeshed 2h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.965 | `variants : 0 : remeshed 2h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.151 | `variants : 0 : remeshed 2h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8139 | `variants : 0 : remeshed 2h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 55.81 | `variants : 0 : mesh r8 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 42.62 | `variants : 0 : mesh r8 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 3.195 | `variants : 0 : mesh r8 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.375 | `variants : 0 : mesh r8 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.907 | `variants : 0 : mesh r8 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.062 | `variants : 0 : mesh r8 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 86.18 | `variants : 0 : mesh r8 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 65.56 | `variants : 0 : mesh r8 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 25.68 | `variants : 0 : mesh r8 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 19.08 | `variants : 0 : mesh r8 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 23.76 | `variants : 0 : mesh r8 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 17.41 | `variants : 0 : mesh r8 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9989 | `variants : 1 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9997 | `variants : 1 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1 | `variants : 1 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.001 | `variants : 1 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.001 | `variants : 1 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.006 | `variants : 1 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.003 | `variants : 1 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9993 | `variants : 1 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9923 | `variants : 1 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9752 | `variants : 1 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9841 | `variants : 1 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.991 | `variants : 1 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9934 | `variants : 1 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9947 | `variants : 1 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9956 | `variants : 1 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.008 | `variants : 1 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.004 | `variants : 1 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9969 | `variants : 1 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9794 | `variants : 1 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9071 | `variants : 1 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.412 | `variants : 1 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.295 | `variants : 1 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1709 | `variants : 1 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1284 | `variants : 1 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1205 | `variants : 1 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.08775 | `variants : 1 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.733 | `variants : 1 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.576 | `variants : 1 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.6745 | `variants : 1 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4995 | `variants : 1 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2992 | `variants : 1 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2344 | `variants : 1 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.377 | `variants : 1 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.226 | `variants : 1 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1804 | `variants : 1 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1356 | `variants : 1 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1253 | `variants : 1 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0914 | `variants : 1 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.752 | `variants : 1 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.565 | `variants : 1 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.6952 | `variants : 1 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5147 | `variants : 1 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3026 | `variants : 1 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2378 | `variants : 1 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.431 | `variants : 1 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.34 | `variants : 1 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1624 | `variants : 1 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.122 | `variants : 1 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1161 | `variants : 1 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.08437 | `variants : 1 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.696 | `variants : 1 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 2.559 | `variants : 1 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.6549 | `variants : 1 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4851 | `variants : 1 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2957 | `variants : 1 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.231 | `variants : 1 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9983 | `variants : 2 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1 | `variants : 2 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.001 | `variants : 2 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.002 | `variants : 2 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.003 | `variants : 2 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.013 | `variants : 2 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.008 | `variants : 2 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9999 | `variants : 2 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9864 | `variants : 2 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9546 | `variants : 2 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9653 | `variants : 2 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9821 | `variants : 2 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9873 | `variants : 2 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.99 | `variants : 2 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9918 | `variants : 2 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.015 | `variants : 2 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.008 | `variants : 2 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9946 | `variants : 2 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9618 | `variants : 2 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8339 | `variants : 2 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.214 | `variants : 2 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.158 | `variants : 2 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.09197 | `variants : 2 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06909 | `variants : 2 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06347 | `variants : 2 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04625 | `variants : 2 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.374 | `variants : 2 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.303 | `variants : 2 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3598 | `variants : 2 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.267 | `variants : 2 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1515 | `variants : 2 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1186 | `variants : 2 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.206 | `variants : 2 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.142 | `variants : 2 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.09464 | `variants : 2 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.07111 | `variants : 2 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06476 | `variants : 2 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04724 | `variants : 2 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.38 | `variants : 2 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.303 | `variants : 2 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3656 | `variants : 2 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2713 | `variants : 2 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1524 | `variants : 2 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1194 | `variants : 2 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.22 | `variants : 2 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.171 | `variants : 2 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.08944 | `variants : 2 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06718 | `variants : 2 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06222 | `variants : 2 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04531 | `variants : 2 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.365 | `variants : 2 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.3 | `variants : 2 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3541 | `variants : 2 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2628 | `variants : 2 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1506 | `variants : 2 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1177 | `variants : 2 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9981 | `variants : 3 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.001 | `variants : 3 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.003 | `variants : 3 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.004 | `variants : 3 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.006 | `variants : 3 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.021 | `variants : 3 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.013 | `variants : 3 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.002 | `variants : 3 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9826 | `variants : 3 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9386 | `variants : 3 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9431 | `variants : 3 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.973 | `variants : 3 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9814 | `variants : 3 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9857 | `variants : 3 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9884 | `variants : 3 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.024 | `variants : 3 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.014 | `variants : 3 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9944 | `variants : 3 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9488 | `variants : 3 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.783 | `variants : 3 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8074 | `variants : 3 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.7686 | `variants : 3 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06655 | `variants : 3 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04996 | `variants : 3 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04475 | `variants : 3 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03266 | `variants : 3 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9148 | `variants : 3 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8699 | `variants : 3 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2562 | `variants : 3 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1905 | `variants : 3 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1018 | `variants : 3 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.07954 | `variants : 3 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8034 | `variants : 3 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.7609 | `variants : 3 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06794 | `variants : 3 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.05101 | `variants : 3 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04538 | `variants : 3 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03314 | `variants : 3 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9169 | `variants : 3 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8689 | `variants : 3 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2591 | `variants : 3 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1927 | `variants : 3 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1022 | `variants : 3 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.07993 | `variants : 3 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8108 | `variants : 3 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.7756 | `variants : 3 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06522 | `variants : 3 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04895 | `variants : 3 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04413 | `variants : 3 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03219 | `variants : 3 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9122 | `variants : 3 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8699 | `variants : 3 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2533 | `variants : 3 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1884 | `variants : 3 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1014 | `variants : 3 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.07914 | `variants : 3 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9992 | `variants : 5 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.004 | `variants : 5 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.008 | `variants : 5 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.01 | `variants : 5 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.012 | `variants : 5 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.04 | `variants : 5 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.028 | `variants : 5 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.01 | `variants : 5 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9804 | `variants : 5 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9182 | `variants : 5 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8793 | `variants : 5 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9542 | `variants : 5 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9703 | `variants : 5 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9782 | `variants : 5 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9831 | `variants : 5 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.044 | `variants : 5 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.028 | `variants : 5 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9996 | `variants : 5 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9347 | `variants : 5 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.7276 | `variants : 5 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.475 | `variants : 5 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4536 | `variants : 5 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04675 | `variants : 5 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03502 | `variants : 5 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02951 | `variants : 5 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02159 | `variants : 5 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5327 | `variants : 5 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5101 | `variants : 5 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1749 | `variants : 5 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1306 | `variants : 5 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06089 | `variants : 5 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04731 | `variants : 5 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4763 | `variants : 5 : h/2 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4555 | `variants : 5 : h/2 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04666 | `variants : 5 : h/2 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03496 | `variants : 5 : h/2 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02949 | `variants : 5 : h/2 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02157 | `variants : 5 : h/2 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5327 | `variants : 5 : h/2 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5105 | `variants : 5 : h/2 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1744 | `variants : 5 : h/2 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1303 | `variants : 5 : h/2 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0609 | `variants : 5 : h/2 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04731 | `variants : 5 : h/2 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4696 | `variants : 5 : 2h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4456 | `variants : 5 : 2h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04713 | `variants : 5 : 2h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03529 | `variants : 5 : 2h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02963 | `variants : 5 : 2h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02168 | `variants : 5 : 2h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5324 | `variants : 5 : 2h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5086 | `variants : 5 : 2h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1768 | `variants : 5 : 2h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.132 | `variants : 5 : 2h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06086 | `variants : 5 : 2h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04734 | `variants : 5 : 2h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.492 | `variants : 5 : remeshed h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4671 | `variants : 5 : remeshed h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04801 | `variants : 5 : remeshed h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03607 | `variants : 5 : remeshed h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02998 | `variants : 5 : remeshed h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02193 | `variants : 5 : remeshed h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.565 | `variants : 5 : remeshed h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5431 | `variants : 5 : remeshed h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1908 | `variants : 5 : remeshed h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1438 | `variants : 5 : remeshed h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0625 | `variants : 5 : remeshed h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04869 | `variants : 5 : remeshed h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5771 | `variants : 5 : remeshed h/2 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.505 | `variants : 5 : remeshed h/2 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.05281 | `variants : 5 : remeshed h/2 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03926 | `variants : 5 : remeshed h/2 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03255 | `variants : 5 : remeshed h/2 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.024 | `variants : 5 : remeshed h/2 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8341 | `variants : 5 : remeshed h/2 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.8061 | `variants : 5 : remeshed h/2 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3177 | `variants : 5 : remeshed h/2 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2336 | `variants : 5 : remeshed h/2 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.07085 | `variants : 5 : remeshed h/2 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0576 | `variants : 5 : remeshed h/2 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4628 | `variants : 5 : remeshed 2h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4249 | `variants : 5 : remeshed 2h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.047 | `variants : 5 : remeshed 2h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0351 | `variants : 5 : remeshed 2h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02987 | `variants : 5 : remeshed 2h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02186 | `variants : 5 : remeshed 2h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5646 | `variants : 5 : remeshed 2h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5349 | `variants : 5 : remeshed 2h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1951 | `variants : 5 : remeshed 2h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.145 | `variants : 5 : remeshed 2h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06354 | `variants : 5 : remeshed 2h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04976 | `variants : 5 : remeshed 2h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4735 | `variants : 5 : mesh r8 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4528 | `variants : 5 : mesh r8 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04676 | `variants : 5 : mesh r8 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03503 | `variants : 5 : mesh r8 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0295 | `variants : 5 : mesh r8 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02158 | `variants : 5 : mesh r8 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5294 | `variants : 5 : mesh r8 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5073 | `variants : 5 : mesh r8 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1741 | `variants : 5 : mesh r8 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1301 | `variants : 5 : mesh r8 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06077 | `variants : 5 : mesh r8 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0472 | `variants : 5 : mesh r8 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4775 | `variants : 5 : domain x1.5 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4558 | `variants : 5 : domain x1.5 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04716 | `variants : 5 : domain x1.5 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03538 | `variants : 5 : domain x1.5 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02957 | `variants : 5 : domain x1.5 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02163 | `variants : 5 : domain x1.5 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5351 | `variants : 5 : domain x1.5 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5122 | `variants : 5 : domain x1.5 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1762 | `variants : 5 : domain x1.5 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1318 | `variants : 5 : domain x1.5 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06094 | `variants : 5 : domain x1.5 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04734 | `variants : 5 : domain x1.5 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4735 | `variants : 5 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4508 | `variants : 5 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04744 | `variants : 5 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03554 | `variants : 5 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02978 | `variants : 5 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02179 | `variants : 5 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5331 | `variants : 5 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5096 | `variants : 5 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1762 | `variants : 5 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1316 | `variants : 5 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06104 | `variants : 5 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04746 | `variants : 5 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4764 | `variants : 5 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.4562 | `variants : 5 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04609 | `variants : 5 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03452 | `variants : 5 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02925 | `variants : 5 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02139 | `variants : 5 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.532 | `variants : 5 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.5105 | `variants : 5 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1735 | `variants : 5 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1296 | `variants : 5 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.06075 | `variants : 5 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.04717 | `variants : 5 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.004 | `variants : 8 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.013 | `variants : 8 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.019 | `variants : 8 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.024 | `variants : 8 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.027 | `variants : 8 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.076 | `variants : 8 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.057 | `variants : 8 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.031 | `variants : 8 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9898 | `variants : 8 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9101 | `variants : 8 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.611 | `variants : 8 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9209 | `variants : 8 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9547 | `variants : 8 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9695 | `variants : 8 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9784 | `variants : 8 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.083 | `variants : 8 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.06 | `variants : 8 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 1.02 | `variants : 8 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.9373 | `variants : 8 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.7127 | `variants : 8 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2856 | `variants : 8 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2707 | `variants : 8 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03622 | `variants : 8 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0271 | `variants : 8 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02008 | `variants : 8 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0147 | `variants : 8 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3213 | `variants : 8 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3088 | `variants : 8 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1314 | `variants : 8 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.09886 | `variants : 8 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03647 | `variants : 8 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.028 | `variants : 8 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2849 | `variants : 8 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2694 | `variants : 8 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03664 | `variants : 8 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02741 | `variants : 8 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02019 | `variants : 8 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.01479 | `variants : 8 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3212 | `variants : 8 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3083 | `variants : 8 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1322 | `variants : 8 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.09943 | `variants : 8 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03652 | `variants : 8 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02805 | `variants : 8 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2863 | `variants : 8 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.2719 | `variants : 8 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03582 | `variants : 8 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.0268 | `variants : 8 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.01997 | `variants : 8 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.01462 | `variants : 8 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3213 | `variants : 8 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.3092 | `variants : 8 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.1307 | `variants : 8 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.09829 | `variants : 8 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.03642 | `variants : 8 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
-| 0.02795 | `variants : 8 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `uncommitted` |
+| 4.823 | `small_angle : 1 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.196 | `small_angle : 1 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.241 | `small_angle : 1 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.491 | `small_angle : 1 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 4.855 | `small_angle : 2 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.203 | `small_angle : 2 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2539 | `small_angle : 2 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5039 | `small_angle : 2 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 4.844 | `small_angle : 3 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.201 | `small_angle : 3 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2685 | `small_angle : 3 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5182 | `small_angle : 3 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 4.75 | `small_angle : 5 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.179 | `small_angle : 5 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2951 | `small_angle : 5 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5433 | `small_angle : 5 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 4.57 | `small_angle : 8 : TE : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.138 | `small_angle : 8 : TE : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3213 | `small_angle : 8 : TE+TM : sigma_a2_deg2` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5668 | `small_angle : 8 : TE+TM : detectable_tilt_deg` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9999 | `variants : 0 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1 | `variants : 0 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1 | `variants : 0 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1 | `variants : 0 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1 | `variants : 0 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.001 | `variants : 0 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.001 | `variants : 0 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1 | `variants : 0 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9999 | `variants : 0 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9999 | `variants : 0 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9999 | `variants : 0 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.001 | `variants : 0 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.001 | `variants : 0 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.001 | `variants : 0 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.002 | `variants : 0 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.009 | `variants : 0 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 28.8 | `variants : 0 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 20.44 | `variants : 0 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 3.23 | `variants : 0 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.406 | `variants : 0 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.914 | `variants : 0 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.066 | `variants : 0 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 33.66 | `variants : 0 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 24.31 | `variants : 0 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 21.95 | `variants : 0 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 16.35 | `variants : 0 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 16.12 | `variants : 0 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 11.61 | `variants : 0 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 36.73 | `variants : 0 : h/2 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 26.34 | `variants : 0 : h/2 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 25.51 | `variants : 0 : h/2 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 18.91 | `variants : 0 : h/2 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 17.53 | `variants : 0 : h/2 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 12.63 | `variants : 0 : h/2 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 39.3 | `variants : 0 : h/2 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 28.8 | `variants : 0 : h/2 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 81.12 | `variants : 0 : h/2 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 61.6 | `variants : 0 : h/2 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 24.56 | `variants : 0 : h/2 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 17.96 | `variants : 0 : h/2 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 13.88 | `variants : 0 : 2h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 10.03 | `variants : 0 : 2h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.7036 | `variants : 0 : 2h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5244 | `variants : 0 : 2h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.6349 | `variants : 0 : 2h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4501 | `variants : 0 : 2h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 19.81 | `variants : 0 : 2h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 14.32 | `variants : 0 : 2h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 4.338 | `variants : 0 : 2h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 3.206 | `variants : 0 : 2h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 4.088 | `variants : 0 : 2h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.903 | `variants : 0 : 2h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.648 | `variants : 0 : remeshed h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.168 | `variants : 0 : remeshed h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8904 | `variants : 0 : remeshed h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.6337 | `variants : 0 : remeshed h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.7691 | `variants : 0 : remeshed h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5439 | `variants : 0 : remeshed h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.555 | `variants : 0 : remeshed h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.941 | `variants : 0 : remeshed h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9458 | `variants : 0 : remeshed h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.6877 | `variants : 0 : remeshed h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.7995 | `variants : 0 : remeshed h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5655 | `variants : 0 : remeshed h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.296 | `variants : 0 : remeshed h/2 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9416 | `variants : 0 : remeshed h/2 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4903 | `variants : 0 : remeshed h/2 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3559 | `variants : 0 : remeshed h/2 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4245 | `variants : 0 : remeshed h/2 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3002 | `variants : 0 : remeshed h/2 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.822 | `variants : 0 : remeshed h/2 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.532 | `variants : 0 : remeshed h/2 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5001 | `variants : 0 : remeshed h/2 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3702 | `variants : 0 : remeshed h/2 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4246 | `variants : 0 : remeshed h/2 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3003 | `variants : 0 : remeshed h/2 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 4.705 | `variants : 0 : remeshed 2h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 3.971 | `variants : 0 : remeshed 2h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5685 | `variants : 0 : remeshed 2h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4069 | `variants : 0 : remeshed 2h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5336 | `variants : 0 : remeshed 2h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3785 | `variants : 0 : remeshed 2h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 4.991 | `variants : 0 : remeshed 2h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 4.703 | `variants : 0 : remeshed 2h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.325 | `variants : 0 : remeshed 2h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.965 | `variants : 0 : remeshed 2h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.151 | `variants : 0 : remeshed 2h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8139 | `variants : 0 : remeshed 2h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 55.81 | `variants : 0 : mesh r8 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 42.62 | `variants : 0 : mesh r8 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 3.195 | `variants : 0 : mesh r8 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.375 | `variants : 0 : mesh r8 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.907 | `variants : 0 : mesh r8 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.062 | `variants : 0 : mesh r8 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 86.18 | `variants : 0 : mesh r8 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 65.56 | `variants : 0 : mesh r8 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 25.68 | `variants : 0 : mesh r8 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 19.08 | `variants : 0 : mesh r8 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 23.76 | `variants : 0 : mesh r8 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 17.41 | `variants : 0 : mesh r8 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9989 | `variants : 1 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9997 | `variants : 1 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1 | `variants : 1 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.001 | `variants : 1 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.001 | `variants : 1 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.006 | `variants : 1 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.003 | `variants : 1 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9993 | `variants : 1 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9923 | `variants : 1 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9752 | `variants : 1 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9841 | `variants : 1 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.991 | `variants : 1 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9934 | `variants : 1 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9947 | `variants : 1 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9956 | `variants : 1 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.008 | `variants : 1 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.004 | `variants : 1 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9969 | `variants : 1 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9794 | `variants : 1 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9071 | `variants : 1 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.412 | `variants : 1 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.295 | `variants : 1 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1709 | `variants : 1 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1284 | `variants : 1 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1205 | `variants : 1 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.08775 | `variants : 1 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.733 | `variants : 1 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.576 | `variants : 1 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.6745 | `variants : 1 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4995 | `variants : 1 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2992 | `variants : 1 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2344 | `variants : 1 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.377 | `variants : 1 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.226 | `variants : 1 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1804 | `variants : 1 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1356 | `variants : 1 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1253 | `variants : 1 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0914 | `variants : 1 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.752 | `variants : 1 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.565 | `variants : 1 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.6952 | `variants : 1 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5147 | `variants : 1 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3026 | `variants : 1 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2378 | `variants : 1 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.431 | `variants : 1 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.34 | `variants : 1 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1624 | `variants : 1 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.122 | `variants : 1 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1161 | `variants : 1 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.08437 | `variants : 1 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.696 | `variants : 1 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 2.559 | `variants : 1 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.6549 | `variants : 1 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4851 | `variants : 1 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2957 | `variants : 1 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.231 | `variants : 1 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9983 | `variants : 2 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1 | `variants : 2 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.001 | `variants : 2 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.002 | `variants : 2 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.003 | `variants : 2 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.013 | `variants : 2 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.008 | `variants : 2 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9999 | `variants : 2 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9864 | `variants : 2 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9546 | `variants : 2 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9653 | `variants : 2 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9821 | `variants : 2 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9873 | `variants : 2 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.99 | `variants : 2 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9918 | `variants : 2 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.015 | `variants : 2 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.008 | `variants : 2 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9946 | `variants : 2 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9618 | `variants : 2 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8339 | `variants : 2 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.214 | `variants : 2 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.158 | `variants : 2 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.09197 | `variants : 2 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06909 | `variants : 2 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06347 | `variants : 2 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04625 | `variants : 2 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.374 | `variants : 2 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.303 | `variants : 2 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3598 | `variants : 2 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.267 | `variants : 2 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1515 | `variants : 2 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1186 | `variants : 2 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.206 | `variants : 2 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.142 | `variants : 2 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.09464 | `variants : 2 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.07111 | `variants : 2 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06476 | `variants : 2 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04724 | `variants : 2 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.38 | `variants : 2 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.303 | `variants : 2 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3656 | `variants : 2 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2713 | `variants : 2 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1524 | `variants : 2 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1194 | `variants : 2 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.22 | `variants : 2 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.171 | `variants : 2 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.08944 | `variants : 2 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06718 | `variants : 2 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06222 | `variants : 2 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04531 | `variants : 2 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.365 | `variants : 2 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.3 | `variants : 2 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3541 | `variants : 2 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2628 | `variants : 2 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1506 | `variants : 2 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1177 | `variants : 2 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9981 | `variants : 3 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.001 | `variants : 3 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.003 | `variants : 3 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.004 | `variants : 3 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.006 | `variants : 3 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.021 | `variants : 3 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.013 | `variants : 3 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.002 | `variants : 3 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9826 | `variants : 3 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9386 | `variants : 3 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9431 | `variants : 3 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.973 | `variants : 3 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9814 | `variants : 3 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9857 | `variants : 3 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9884 | `variants : 3 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.024 | `variants : 3 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.014 | `variants : 3 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9944 | `variants : 3 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9488 | `variants : 3 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.783 | `variants : 3 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8074 | `variants : 3 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.7686 | `variants : 3 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06655 | `variants : 3 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04996 | `variants : 3 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04475 | `variants : 3 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03266 | `variants : 3 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9148 | `variants : 3 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8699 | `variants : 3 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2562 | `variants : 3 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1905 | `variants : 3 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1018 | `variants : 3 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.07954 | `variants : 3 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8034 | `variants : 3 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.7609 | `variants : 3 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06794 | `variants : 3 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.05101 | `variants : 3 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04538 | `variants : 3 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03314 | `variants : 3 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9169 | `variants : 3 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8689 | `variants : 3 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2591 | `variants : 3 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1927 | `variants : 3 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1022 | `variants : 3 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.07993 | `variants : 3 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8108 | `variants : 3 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.7756 | `variants : 3 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06522 | `variants : 3 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04895 | `variants : 3 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04413 | `variants : 3 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03219 | `variants : 3 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9122 | `variants : 3 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8699 | `variants : 3 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2533 | `variants : 3 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1884 | `variants : 3 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1014 | `variants : 3 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.07914 | `variants : 3 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9992 | `variants : 5 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.004 | `variants : 5 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.008 | `variants : 5 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.01 | `variants : 5 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.012 | `variants : 5 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.04 | `variants : 5 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.028 | `variants : 5 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.01 | `variants : 5 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9804 | `variants : 5 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9182 | `variants : 5 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8793 | `variants : 5 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9542 | `variants : 5 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9703 | `variants : 5 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9782 | `variants : 5 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9831 | `variants : 5 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.044 | `variants : 5 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.028 | `variants : 5 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9996 | `variants : 5 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9347 | `variants : 5 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.7276 | `variants : 5 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.475 | `variants : 5 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4536 | `variants : 5 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04675 | `variants : 5 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03502 | `variants : 5 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02951 | `variants : 5 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02159 | `variants : 5 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5327 | `variants : 5 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5101 | `variants : 5 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1749 | `variants : 5 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1306 | `variants : 5 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06089 | `variants : 5 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04731 | `variants : 5 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4763 | `variants : 5 : h/2 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4555 | `variants : 5 : h/2 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04666 | `variants : 5 : h/2 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03496 | `variants : 5 : h/2 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02949 | `variants : 5 : h/2 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02157 | `variants : 5 : h/2 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5327 | `variants : 5 : h/2 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5105 | `variants : 5 : h/2 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1744 | `variants : 5 : h/2 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1303 | `variants : 5 : h/2 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0609 | `variants : 5 : h/2 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04731 | `variants : 5 : h/2 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4696 | `variants : 5 : 2h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4456 | `variants : 5 : 2h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04713 | `variants : 5 : 2h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03529 | `variants : 5 : 2h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02963 | `variants : 5 : 2h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02168 | `variants : 5 : 2h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5324 | `variants : 5 : 2h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5086 | `variants : 5 : 2h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1768 | `variants : 5 : 2h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.132 | `variants : 5 : 2h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06086 | `variants : 5 : 2h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04734 | `variants : 5 : 2h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.492 | `variants : 5 : remeshed h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4671 | `variants : 5 : remeshed h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04801 | `variants : 5 : remeshed h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03607 | `variants : 5 : remeshed h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02998 | `variants : 5 : remeshed h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02193 | `variants : 5 : remeshed h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.565 | `variants : 5 : remeshed h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5431 | `variants : 5 : remeshed h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1908 | `variants : 5 : remeshed h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1438 | `variants : 5 : remeshed h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0625 | `variants : 5 : remeshed h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04869 | `variants : 5 : remeshed h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5771 | `variants : 5 : remeshed h/2 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.505 | `variants : 5 : remeshed h/2 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.05281 | `variants : 5 : remeshed h/2 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03926 | `variants : 5 : remeshed h/2 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03255 | `variants : 5 : remeshed h/2 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.024 | `variants : 5 : remeshed h/2 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8341 | `variants : 5 : remeshed h/2 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.8061 | `variants : 5 : remeshed h/2 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3177 | `variants : 5 : remeshed h/2 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2336 | `variants : 5 : remeshed h/2 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.07085 | `variants : 5 : remeshed h/2 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0576 | `variants : 5 : remeshed h/2 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4628 | `variants : 5 : remeshed 2h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4249 | `variants : 5 : remeshed 2h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.047 | `variants : 5 : remeshed 2h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0351 | `variants : 5 : remeshed 2h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02987 | `variants : 5 : remeshed 2h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02186 | `variants : 5 : remeshed 2h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5646 | `variants : 5 : remeshed 2h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5349 | `variants : 5 : remeshed 2h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1951 | `variants : 5 : remeshed 2h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.145 | `variants : 5 : remeshed 2h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06354 | `variants : 5 : remeshed 2h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04976 | `variants : 5 : remeshed 2h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4735 | `variants : 5 : mesh r8 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4528 | `variants : 5 : mesh r8 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04676 | `variants : 5 : mesh r8 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03503 | `variants : 5 : mesh r8 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0295 | `variants : 5 : mesh r8 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02158 | `variants : 5 : mesh r8 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5294 | `variants : 5 : mesh r8 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5073 | `variants : 5 : mesh r8 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1741 | `variants : 5 : mesh r8 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1301 | `variants : 5 : mesh r8 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06077 | `variants : 5 : mesh r8 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0472 | `variants : 5 : mesh r8 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4775 | `variants : 5 : domain x1.5 : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4558 | `variants : 5 : domain x1.5 : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04716 | `variants : 5 : domain x1.5 : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03538 | `variants : 5 : domain x1.5 : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02957 | `variants : 5 : domain x1.5 : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02163 | `variants : 5 : domain x1.5 : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5351 | `variants : 5 : domain x1.5 : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5122 | `variants : 5 : domain x1.5 : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1762 | `variants : 5 : domain x1.5 : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1318 | `variants : 5 : domain x1.5 : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06094 | `variants : 5 : domain x1.5 : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04734 | `variants : 5 : domain x1.5 : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4735 | `variants : 5 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4508 | `variants : 5 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04744 | `variants : 5 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03554 | `variants : 5 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02978 | `variants : 5 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02179 | `variants : 5 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5331 | `variants : 5 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5096 | `variants : 5 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1762 | `variants : 5 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1316 | `variants : 5 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06104 | `variants : 5 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04746 | `variants : 5 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4764 | `variants : 5 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.4562 | `variants : 5 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04609 | `variants : 5 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03452 | `variants : 5 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02925 | `variants : 5 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02139 | `variants : 5 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.532 | `variants : 5 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.5105 | `variants : 5 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1735 | `variants : 5 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1296 | `variants : 5 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.06075 | `variants : 5 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.04717 | `variants : 5 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.004 | `variants : 8 : h : ratio_neff : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.013 | `variants : 8 : h : ratio_neff : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.019 | `variants : 8 : h : ratio_neff : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.024 | `variants : 8 : h : ratio_neff : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.027 | `variants : 8 : h : ratio_neff : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.076 | `variants : 8 : h : ratio_neff : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.057 | `variants : 8 : h : ratio_neff : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.031 | `variants : 8 : h : ratio_neff : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9898 | `variants : 8 : h : ratio_neff : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9101 | `variants : 8 : h : ratio_neff : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.611 | `variants : 8 : h : ratio_ng : strip_TE_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9209 | `variants : 8 : h : ratio_ng : strip_TE_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9547 | `variants : 8 : h : ratio_ng : strip_TE_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9695 | `variants : 8 : h : ratio_ng : strip_TE_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9784 | `variants : 8 : h : ratio_ng : strip_TE_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.083 | `variants : 8 : h : ratio_ng : strip_TM_400` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.06 | `variants : 8 : h : ratio_ng : strip_TM_450` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 1.02 | `variants : 8 : h : ratio_ng : strip_TM_500` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.9373 | `variants : 8 : h : ratio_ng : strip_TM_550` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.7127 | `variants : 8 : h : ratio_ng : strip_TM_600` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2856 | `variants : 8 : h : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2707 | `variants : 8 : h : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03622 | `variants : 8 : h : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0271 | `variants : 8 : h : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02008 | `variants : 8 : h : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0147 | `variants : 8 : h : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3213 | `variants : 8 : h : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3088 | `variants : 8 : h : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1314 | `variants : 8 : h : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.09886 | `variants : 8 : h : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03647 | `variants : 8 : h : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.028 | `variants : 8 : h : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2849 | `variants : 8 : a0=0 residual plus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2694 | `variants : 8 : a0=0 residual plus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03664 | `variants : 8 : a0=0 residual plus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02741 | `variants : 8 : a0=0 residual plus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02019 | `variants : 8 : a0=0 residual plus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.01479 | `variants : 8 : a0=0 residual plus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3212 | `variants : 8 : a0=0 residual plus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3083 | `variants : 8 : a0=0 residual plus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1322 | `variants : 8 : a0=0 residual plus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.09943 | `variants : 8 : a0=0 residual plus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03652 | `variants : 8 : a0=0 residual plus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02805 | `variants : 8 : a0=0 residual plus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2863 | `variants : 8 : a0=0 residual minus : bounds : TE : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.2719 | `variants : 8 : a0=0 residual minus : bounds : TE : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03582 | `variants : 8 : a0=0 residual minus : bounds : TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.0268 | `variants : 8 : a0=0 residual minus : bounds : TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.01997 | `variants : 8 : a0=0 residual minus : bounds : TE+TM : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.01462 | `variants : 8 : a0=0 residual minus : bounds : TE+TM : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3213 | `variants : 8 : a0=0 residual minus : bounds : TE no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.3092 | `variants : 8 : a0=0 residual minus : bounds : TE no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.1307 | `variants : 8 : a0=0 residual minus : bounds : TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.09829 | `variants : 8 : a0=0 residual minus : bounds : TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.03642 | `variants : 8 : a0=0 residual minus : bounds : TE+TM no 600 : ring` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
+| 0.02795 | `variants : 8 : a0=0 residual minus : bounds : TE+TM no 600 : ring_mzi` | COMPUTED | `src/nominal_tilt_strips.py` → `results/nominal_tilt/data/strips.json` | `ddebf2b` |
 
 ## B. Angle column beyond the width column (n_eff per deg, per deg^2)
 
@@ -695,426 +695,426 @@ Companion of `results/final/HEADLINE_NUMBERS.md` (left unchanged). Same noise, p
 
 | Value | Key | Category | Source | Commit |
 |---|---|---|---|---|
-| 0.8318 | `0 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8403 | `0 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8572 | `0 : h : R : rib_TE_400_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7824 | `0 : h : R : rib_TE_400_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8681 | `0 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9314 | `0 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8738 | `0 : h : R : rib_TE_600_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9288 | `0 : h : R : rib_TE_600_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7859 | `0 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7842 | `0 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8258 | `0 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9843 | `0 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.752 | `0 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7389 | `0 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7769 | `0 : h : R : rib_TE_400_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7178 | `0 : h : R : rib_TE_400_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7905 | `0 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.744 | `0 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7985 | `0 : h : R : rib_TE_600_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9527 | `0 : h : R : rib_TE_600_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 141.8 | `0 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 141.8 | `0 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 106.5 | `0 : h : one_rib : rib_TE_400_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 106.5 | `0 : h : one_rib : rib_TE_400_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 29.85 | `0 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 29.85 | `0 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 19.39 | `0 : h : one_rib : rib_TE_600_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 19.39 | `0 : h : one_rib : rib_TE_600_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 749.3 | `0 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 749.3 | `0 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 25.02 | `0 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 25.02 | `0 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 113.7 | `0 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 113.7 | `0 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 46.72 | `0 : h : one_rib : rib_TE_400_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 46.72 | `0 : h : one_rib : rib_TE_400_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 24.31 | `0 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 24.31 | `0 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 17.1 | `0 : h : one_rib : rib_TE_600_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 17.1 | `0 : h : one_rib : rib_TE_600_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3997 | `0 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3955 | `0 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4653 | `0 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.462 | `0 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.6194 | `0 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.6165 | `0 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4006 | `0 : h : two_width_relation_not_imposed : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3963 | `0 : h : two_width_relation_not_imposed : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4662 | `0 : h : two_width_relation_not_imposed : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4628 | `0 : h : two_width_relation_not_imposed : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.6206 | `0 : h : two_width_relation_not_imposed : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.6176 | `0 : h : two_width_relation_not_imposed : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8316 | `0 : h/2 : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8404 | `0 : h/2 : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8681 | `0 : h/2 : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9312 | `0 : h/2 : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7519 | `0 : h/2 : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7388 | `0 : h/2 : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7905 | `0 : h/2 : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.738 | `0 : h/2 : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 137.7 | `0 : h/2 : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 137.7 | `0 : h/2 : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 29.96 | `0 : h/2 : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 29.96 | `0 : h/2 : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 114.2 | `0 : h/2 : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 114.2 | `0 : h/2 : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 24.38 | `0 : h/2 : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 24.38 | `0 : h/2 : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3985 | `0 : h/2 : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3943 | `0 : h/2 : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.6179 | `0 : h/2 : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.615 | `0 : h/2 : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8325 | `0 : 2h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.84 | `0 : 2h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8681 | `0 : 2h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9325 | `0 : 2h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7527 | `0 : 2h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7393 | `0 : 2h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7906 | `0 : 2h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.771 | `0 : 2h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 161.2 | `0 : 2h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 161.2 | `0 : 2h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 29.41 | `0 : 2h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 29.41 | `0 : 2h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 111.7 | `0 : 2h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 111.7 | `0 : 2h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 24.03 | `0 : 2h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 24.03 | `0 : 2h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4046 | `0 : 2h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4003 | `0 : 2h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.6256 | `0 : 2h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.6227 | `0 : 2h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8236 | `2 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.839 | `2 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.868 | `2 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9064 | `2 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7785 | `2 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7831 | `2 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8247 | `2 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.949 | `2 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7449 | `2 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7376 | `2 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7883 | `2 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.905 | `2 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.214 | `2 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.158 | `2 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.211 | `2 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.156 | `2 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.214 | `2 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.158 | `2 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.211 | `2 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.155 | `2 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.213 | `2 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.158 | `2 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.211 | `2 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 1.155 | `2 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3119 | `2 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.306 | `2 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3714 | `2 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3651 | `2 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4811 | `2 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4725 | `2 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3547 | `2 : h : two_width_if_relation_wrongly_kept : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3515 | `2 : h : two_width_if_relation_wrongly_kept : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4326 | `2 : h : two_width_if_relation_wrongly_kept : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.43 | `2 : h : two_width_if_relation_wrongly_kept : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.5918 | `2 : h : two_width_if_relation_wrongly_kept : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.5895 | `2 : h : two_width_if_relation_wrongly_kept : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.82 | `3 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8385 | `3 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8687 | `3 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8939 | `3 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7753 | `3 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7829 | `3 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.825 | `3 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9303 | `3 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7421 | `3 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7374 | `3 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7879 | `3 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 2.07 | `3 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8073 | `3 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7686 | `3 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8064 | `3 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7677 | `3 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8073 | `3 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7686 | `3 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8062 | `3 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7676 | `3 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8072 | `3 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7685 | `3 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8061 | `3 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7675 | `3 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2758 | `3 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2698 | `3 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3291 | `3 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3222 | `3 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4168 | `3 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4069 | `3 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3357 | `3 : h : two_width_if_relation_wrongly_kept : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3329 | `3 : h : two_width_if_relation_wrongly_kept : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4178 | `3 : h : two_width_if_relation_wrongly_kept : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4155 | `3 : h : two_width_if_relation_wrongly_kept : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.579 | `3 : h : two_width_if_relation_wrongly_kept : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.5769 | `3 : h : two_width_if_relation_wrongly_kept : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8142 | `5 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8379 | `5 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8539 | `5 : h : R : rib_TE_400_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9368 | `5 : h : R : rib_TE_400_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8718 | `5 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8681 | `5 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8813 | `5 : h : R : rib_TE_600_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8978 | `5 : h : R : rib_TE_600_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7704 | `5 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7833 | `5 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8271 | `5 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8897 | `5 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7377 | `5 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.738 | `5 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7707 | `5 : h : R : rib_TE_400_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.757 | `5 : h : R : rib_TE_400_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7889 | `5 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 3.279 | `5 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7999 | `5 : h : R : rib_TE_600_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.9037 | `5 : h : R : rib_TE_600_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.475 | `5 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4536 | `5 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4749 | `5 : h : one_rib : rib_TE_400_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4535 | `5 : h : one_rib : rib_TE_400_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4747 | `5 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4533 | `5 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4742 | `5 : h : one_rib : rib_TE_600_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4528 | `5 : h : one_rib : rib_TE_600_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.475 | `5 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4535 | `5 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4746 | `5 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4532 | `5 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.475 | `5 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4535 | `5 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4749 | `5 : h : one_rib : rib_TE_400_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4535 | `5 : h : one_rib : rib_TE_400_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4746 | `5 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4532 | `5 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4741 | `5 : h : one_rib : rib_TE_600_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4528 | `5 : h : one_rib : rib_TE_600_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_400_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_400_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_600_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_600_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_400_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_400_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_600_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_600_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2185 | `5 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2132 | `5 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2601 | `5 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2535 | `5 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3159 | `5 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3068 | `5 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3032 | `5 : h : two_width_if_relation_wrongly_kept : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3011 | `5 : h : two_width_if_relation_wrongly_kept : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3911 | `5 : h : two_width_if_relation_wrongly_kept : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3893 | `5 : h : two_width_if_relation_wrongly_kept : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.5538 | `5 : h : two_width_if_relation_wrongly_kept : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.5522 | `5 : h : two_width_if_relation_wrongly_kept : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.814 | `5 : h/2 : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8378 | `5 : h/2 : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8718 | `5 : h/2 : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8678 | `5 : h/2 : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7375 | `5 : h/2 : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7379 | `5 : h/2 : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7889 | `5 : h/2 : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 3.214 | `5 : h/2 : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4763 | `5 : h/2 : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4555 | `5 : h/2 : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.476 | `5 : h/2 : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4552 | `5 : h/2 : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4763 | `5 : h/2 : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4555 | `5 : h/2 : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.476 | `5 : h/2 : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4552 | `5 : h/2 : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02949 | `5 : h/2 : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02157 | `5 : h/2 : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02949 | `5 : h/2 : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02157 | `5 : h/2 : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02949 | `5 : h/2 : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02157 | `5 : h/2 : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02949 | `5 : h/2 : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02157 | `5 : h/2 : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.218 | `5 : h/2 : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2128 | `5 : h/2 : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3158 | `5 : h/2 : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3069 | `5 : h/2 : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.815 | `5 : 2h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8383 | `5 : 2h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8719 | `5 : 2h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8692 | `5 : 2h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7383 | `5 : 2h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7386 | `5 : 2h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7891 | `5 : 2h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 3.565 | `5 : 2h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4695 | `5 : 2h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4456 | `5 : 2h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4693 | `5 : 2h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4453 | `5 : 2h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4695 | `5 : 2h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4456 | `5 : 2h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4692 | `5 : 2h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4453 | `5 : 2h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02963 | `5 : 2h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02168 | `5 : 2h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02963 | `5 : 2h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02168 | `5 : 2h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02963 | `5 : 2h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02168 | `5 : 2h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02963 | `5 : 2h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02168 | `5 : 2h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2206 | `5 : 2h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2148 | `5 : 2h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3163 | `5 : 2h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3061 | `5 : 2h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8143 | `5 : remeshed h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8379 | `5 : remeshed h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8723 | `5 : remeshed h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8695 | `5 : remeshed h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7365 | `5 : remeshed h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7372 | `5 : remeshed h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7887 | `5 : remeshed h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 3.302 | `5 : remeshed h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.492 | `5 : remeshed h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4671 | `5 : remeshed h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4917 | `5 : remeshed h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4668 | `5 : remeshed h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.492 | `5 : remeshed h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4671 | `5 : remeshed h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4916 | `5 : remeshed h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4667 | `5 : remeshed h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02998 | `5 : remeshed h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02193 | `5 : remeshed h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02998 | `5 : remeshed h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02193 | `5 : remeshed h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02998 | `5 : remeshed h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02193 | `5 : remeshed h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02998 | `5 : remeshed h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02193 | `5 : remeshed h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2209 | `5 : remeshed h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2154 | `5 : remeshed h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3213 | `5 : remeshed h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3114 | `5 : remeshed h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8141 | `5 : mesh r8 : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8378 | `5 : mesh r8 : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8717 | `5 : mesh r8 : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8679 | `5 : mesh r8 : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4735 | `5 : mesh r8 : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4527 | `5 : mesh r8 : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4732 | `5 : mesh r8 : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4525 | `5 : mesh r8 : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.0295 | `5 : mesh r8 : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02158 | `5 : mesh r8 : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.0295 | `5 : mesh r8 : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02158 | `5 : mesh r8 : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2181 | `5 : mesh r8 : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2128 | `5 : mesh r8 : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8142 | `5 : domain x1.5 : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8379 | `5 : domain x1.5 : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8718 | `5 : domain x1.5 : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8681 | `5 : domain x1.5 : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4775 | `5 : domain x1.5 : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4558 | `5 : domain x1.5 : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4772 | `5 : domain x1.5 : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.4555 | `5 : domain x1.5 : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02957 | `5 : domain x1.5 : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02163 | `5 : domain x1.5 : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02957 | `5 : domain x1.5 : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02163 | `5 : domain x1.5 : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2189 | `5 : domain x1.5 : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2135 | `5 : domain x1.5 : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8081 | `8 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8384 | `8 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8806 | `8 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8255 | `8 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7661 | `8 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7861 | `8 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8343 | `8 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.8129 | `8 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7348 | `8 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7419 | `8 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.7944 | `8 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.08427 | `8 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2856 | `8 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2707 | `8 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2855 | `8 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2706 | `8 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2856 | `8 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2707 | `8 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2855 | `8 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2706 | `8 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2856 | `8 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2707 | `8 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2855 | `8 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2706 | `8 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.1618 | `8 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.1572 | `8 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.1911 | `8 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.1849 | `8 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2227 | `8 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2141 | `8 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.265 | `8 : h : two_width_if_relation_wrongly_kept : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.2636 | `8 : h : two_width_if_relation_wrongly_kept : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3573 | `8 : h : two_width_if_relation_wrongly_kept : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.3561 | `8 : h : two_width_if_relation_wrongly_kept : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.5221 | `8 : h : two_width_if_relation_wrongly_kept : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
-| 0.521 | `8 : h : two_width_if_relation_wrongly_kept : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `uncommitted` |
+| 0.8318 | `0 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8403 | `0 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8572 | `0 : h : R : rib_TE_400_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7824 | `0 : h : R : rib_TE_400_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8681 | `0 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9314 | `0 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8738 | `0 : h : R : rib_TE_600_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9288 | `0 : h : R : rib_TE_600_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7859 | `0 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7842 | `0 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8258 | `0 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9843 | `0 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.752 | `0 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7389 | `0 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7769 | `0 : h : R : rib_TE_400_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7178 | `0 : h : R : rib_TE_400_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7905 | `0 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.744 | `0 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7985 | `0 : h : R : rib_TE_600_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9527 | `0 : h : R : rib_TE_600_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 141.8 | `0 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 141.8 | `0 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 106.5 | `0 : h : one_rib : rib_TE_400_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 106.5 | `0 : h : one_rib : rib_TE_400_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 29.85 | `0 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 29.85 | `0 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 19.39 | `0 : h : one_rib : rib_TE_600_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 19.39 | `0 : h : one_rib : rib_TE_600_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 749.3 | `0 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 749.3 | `0 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 25.02 | `0 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 25.02 | `0 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 113.7 | `0 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 113.7 | `0 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 46.72 | `0 : h : one_rib : rib_TE_400_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 46.72 | `0 : h : one_rib : rib_TE_400_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 24.31 | `0 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 24.31 | `0 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 17.1 | `0 : h : one_rib : rib_TE_600_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 17.1 | `0 : h : one_rib : rib_TE_600_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3997 | `0 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3955 | `0 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4653 | `0 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.462 | `0 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.6194 | `0 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.6165 | `0 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4006 | `0 : h : two_width_relation_not_imposed : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3963 | `0 : h : two_width_relation_not_imposed : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4662 | `0 : h : two_width_relation_not_imposed : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4628 | `0 : h : two_width_relation_not_imposed : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.6206 | `0 : h : two_width_relation_not_imposed : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.6176 | `0 : h : two_width_relation_not_imposed : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8316 | `0 : h/2 : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8404 | `0 : h/2 : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8681 | `0 : h/2 : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9312 | `0 : h/2 : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7519 | `0 : h/2 : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7388 | `0 : h/2 : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7905 | `0 : h/2 : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.738 | `0 : h/2 : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 137.7 | `0 : h/2 : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 137.7 | `0 : h/2 : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 29.96 | `0 : h/2 : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 29.96 | `0 : h/2 : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 114.2 | `0 : h/2 : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 114.2 | `0 : h/2 : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 24.38 | `0 : h/2 : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 24.38 | `0 : h/2 : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3985 | `0 : h/2 : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3943 | `0 : h/2 : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.6179 | `0 : h/2 : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.615 | `0 : h/2 : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8325 | `0 : 2h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.84 | `0 : 2h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8681 | `0 : 2h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9325 | `0 : 2h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7527 | `0 : 2h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7393 | `0 : 2h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7906 | `0 : 2h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.771 | `0 : 2h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 161.2 | `0 : 2h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 161.2 | `0 : 2h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 29.41 | `0 : 2h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 29.41 | `0 : 2h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 111.7 | `0 : 2h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 111.7 | `0 : 2h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 24.03 | `0 : 2h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 24.03 | `0 : 2h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4046 | `0 : 2h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4003 | `0 : 2h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.6256 | `0 : 2h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.6227 | `0 : 2h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8236 | `2 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.839 | `2 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.868 | `2 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9064 | `2 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7785 | `2 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7831 | `2 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8247 | `2 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.949 | `2 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7449 | `2 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7376 | `2 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7883 | `2 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.905 | `2 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.214 | `2 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.158 | `2 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.211 | `2 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.156 | `2 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.214 | `2 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.158 | `2 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.211 | `2 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.155 | `2 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.213 | `2 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.158 | `2 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.211 | `2 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 1.155 | `2 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.06347 | `2 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04625 | `2 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3119 | `2 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.306 | `2 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3714 | `2 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3651 | `2 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4811 | `2 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4725 | `2 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3547 | `2 : h : two_width_if_relation_wrongly_kept : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3515 | `2 : h : two_width_if_relation_wrongly_kept : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4326 | `2 : h : two_width_if_relation_wrongly_kept : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.43 | `2 : h : two_width_if_relation_wrongly_kept : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.5918 | `2 : h : two_width_if_relation_wrongly_kept : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.5895 | `2 : h : two_width_if_relation_wrongly_kept : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.82 | `3 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8385 | `3 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8687 | `3 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8939 | `3 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7753 | `3 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7829 | `3 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.825 | `3 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9303 | `3 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7421 | `3 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7374 | `3 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7879 | `3 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 2.07 | `3 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8073 | `3 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7686 | `3 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8064 | `3 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7677 | `3 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8073 | `3 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7686 | `3 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8062 | `3 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7676 | `3 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8072 | `3 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7685 | `3 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8061 | `3 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7675 | `3 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.04475 | `3 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.03266 | `3 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2758 | `3 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2698 | `3 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3291 | `3 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3222 | `3 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4168 | `3 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4069 | `3 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3357 | `3 : h : two_width_if_relation_wrongly_kept : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3329 | `3 : h : two_width_if_relation_wrongly_kept : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4178 | `3 : h : two_width_if_relation_wrongly_kept : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4155 | `3 : h : two_width_if_relation_wrongly_kept : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.579 | `3 : h : two_width_if_relation_wrongly_kept : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.5769 | `3 : h : two_width_if_relation_wrongly_kept : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8142 | `5 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8379 | `5 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8539 | `5 : h : R : rib_TE_400_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9368 | `5 : h : R : rib_TE_400_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8718 | `5 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8681 | `5 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8813 | `5 : h : R : rib_TE_600_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8978 | `5 : h : R : rib_TE_600_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7704 | `5 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7833 | `5 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8271 | `5 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8897 | `5 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7377 | `5 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.738 | `5 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7707 | `5 : h : R : rib_TE_400_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.757 | `5 : h : R : rib_TE_400_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7889 | `5 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 3.279 | `5 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7999 | `5 : h : R : rib_TE_600_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.9037 | `5 : h : R : rib_TE_600_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.475 | `5 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4536 | `5 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4749 | `5 : h : one_rib : rib_TE_400_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4535 | `5 : h : one_rib : rib_TE_400_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4747 | `5 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4533 | `5 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4742 | `5 : h : one_rib : rib_TE_600_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4528 | `5 : h : one_rib : rib_TE_600_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.475 | `5 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4535 | `5 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4746 | `5 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4532 | `5 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.475 | `5 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4535 | `5 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4749 | `5 : h : one_rib : rib_TE_400_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4535 | `5 : h : one_rib : rib_TE_400_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4746 | `5 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4532 | `5 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4741 | `5 : h : one_rib : rib_TE_600_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4528 | `5 : h : one_rib : rib_TE_600_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_400_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_400_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_600_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_600_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_400_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_400_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02951 | `5 : h : one_rib_TE_TM : rib_TE_600_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02159 | `5 : h : one_rib_TE_TM : rib_TE_600_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2185 | `5 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2132 | `5 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2601 | `5 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2535 | `5 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3159 | `5 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3068 | `5 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3032 | `5 : h : two_width_if_relation_wrongly_kept : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3011 | `5 : h : two_width_if_relation_wrongly_kept : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3911 | `5 : h : two_width_if_relation_wrongly_kept : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3893 | `5 : h : two_width_if_relation_wrongly_kept : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.5538 | `5 : h : two_width_if_relation_wrongly_kept : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.5522 | `5 : h : two_width_if_relation_wrongly_kept : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.814 | `5 : h/2 : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8378 | `5 : h/2 : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8718 | `5 : h/2 : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8678 | `5 : h/2 : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7375 | `5 : h/2 : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7379 | `5 : h/2 : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7889 | `5 : h/2 : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 3.214 | `5 : h/2 : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4763 | `5 : h/2 : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4555 | `5 : h/2 : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.476 | `5 : h/2 : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4552 | `5 : h/2 : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4763 | `5 : h/2 : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4555 | `5 : h/2 : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.476 | `5 : h/2 : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4552 | `5 : h/2 : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02949 | `5 : h/2 : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02157 | `5 : h/2 : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02949 | `5 : h/2 : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02157 | `5 : h/2 : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02949 | `5 : h/2 : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02157 | `5 : h/2 : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02949 | `5 : h/2 : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02157 | `5 : h/2 : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.218 | `5 : h/2 : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2128 | `5 : h/2 : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3158 | `5 : h/2 : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3069 | `5 : h/2 : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.815 | `5 : 2h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8383 | `5 : 2h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8719 | `5 : 2h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8692 | `5 : 2h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7383 | `5 : 2h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7386 | `5 : 2h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7891 | `5 : 2h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 3.565 | `5 : 2h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4695 | `5 : 2h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4456 | `5 : 2h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4693 | `5 : 2h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4453 | `5 : 2h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4695 | `5 : 2h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4456 | `5 : 2h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4692 | `5 : 2h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4453 | `5 : 2h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02963 | `5 : 2h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02168 | `5 : 2h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02963 | `5 : 2h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02168 | `5 : 2h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02963 | `5 : 2h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02168 | `5 : 2h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02963 | `5 : 2h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02168 | `5 : 2h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2206 | `5 : 2h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2148 | `5 : 2h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3163 | `5 : 2h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3061 | `5 : 2h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8143 | `5 : remeshed h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8379 | `5 : remeshed h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8723 | `5 : remeshed h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8695 | `5 : remeshed h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7365 | `5 : remeshed h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7372 | `5 : remeshed h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7887 | `5 : remeshed h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 3.302 | `5 : remeshed h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.492 | `5 : remeshed h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4671 | `5 : remeshed h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4917 | `5 : remeshed h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4668 | `5 : remeshed h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.492 | `5 : remeshed h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4671 | `5 : remeshed h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4916 | `5 : remeshed h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4667 | `5 : remeshed h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02998 | `5 : remeshed h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02193 | `5 : remeshed h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02998 | `5 : remeshed h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02193 | `5 : remeshed h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02998 | `5 : remeshed h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02193 | `5 : remeshed h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02998 | `5 : remeshed h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02193 | `5 : remeshed h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2209 | `5 : remeshed h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2154 | `5 : remeshed h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3213 | `5 : remeshed h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3114 | `5 : remeshed h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8141 | `5 : mesh r8 : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8378 | `5 : mesh r8 : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8717 | `5 : mesh r8 : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8679 | `5 : mesh r8 : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4735 | `5 : mesh r8 : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4527 | `5 : mesh r8 : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4732 | `5 : mesh r8 : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4525 | `5 : mesh r8 : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.0295 | `5 : mesh r8 : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02158 | `5 : mesh r8 : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.0295 | `5 : mesh r8 : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02158 | `5 : mesh r8 : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2181 | `5 : mesh r8 : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2128 | `5 : mesh r8 : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8142 | `5 : domain x1.5 : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8379 | `5 : domain x1.5 : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8718 | `5 : domain x1.5 : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8681 | `5 : domain x1.5 : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4775 | `5 : domain x1.5 : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4558 | `5 : domain x1.5 : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4772 | `5 : domain x1.5 : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.4555 | `5 : domain x1.5 : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02957 | `5 : domain x1.5 : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02163 | `5 : domain x1.5 : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02957 | `5 : domain x1.5 : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02163 | `5 : domain x1.5 : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2189 | `5 : domain x1.5 : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2135 | `5 : domain x1.5 : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8081 | `8 : h : R : rib_TE_300_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8384 | `8 : h : R : rib_TE_300_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8806 | `8 : h : R : rib_TE_500_slab50 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8255 | `8 : h : R : rib_TE_500_slab50 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7661 | `8 : h : R : rib_TE_300_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7861 | `8 : h : R : rib_TE_300_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8343 | `8 : h : R : rib_TE_500_slab70 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.8129 | `8 : h : R : rib_TE_500_slab70 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7348 | `8 : h : R : rib_TE_300_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7419 | `8 : h : R : rib_TE_300_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.7944 | `8 : h : R : rib_TE_500_slab90 : 0` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.08427 | `8 : h : R : rib_TE_500_slab90 : 1` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2856 | `8 : h : one_rib : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2707 | `8 : h : one_rib : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2855 | `8 : h : one_rib : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2706 | `8 : h : one_rib : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2856 | `8 : h : one_rib : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2707 | `8 : h : one_rib : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2855 | `8 : h : one_rib : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2706 | `8 : h : one_rib : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2856 | `8 : h : one_rib : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2707 | `8 : h : one_rib : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2855 | `8 : h : one_rib : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2706 | `8 : h : one_rib : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_300_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_500_slab50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_300_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_500_slab70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_300_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.02008 | `8 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.0147 | `8 : h : one_rib_TE_TM : rib_TE_500_slab90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.1618 | `8 : h : two_width : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.1572 | `8 : h : two_width : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.1911 | `8 : h : two_width : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.1849 | `8 : h : two_width : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2227 | `8 : h : two_width : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2141 | `8 : h : two_width : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.265 | `8 : h : two_width_if_relation_wrongly_kept : 50 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.2636 | `8 : h : two_width_if_relation_wrongly_kept : 50 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3573 | `8 : h : two_width_if_relation_wrongly_kept : 70 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.3561 | `8 : h : two_width_if_relation_wrongly_kept : 70 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.5221 | `8 : h : two_width_if_relation_wrongly_kept : 90 : ring` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
+| 0.521 | `8 : h : two_width_if_relation_wrongly_kept : 90 : ring_mzi` | COMPUTED | `src/nominal_tilt_sets.py ribs` → `results/nominal_tilt/data/ribs.json` | `ddebf2b` |
 
 ## D. Exhaustive search (deg)
 
@@ -2538,196 +2538,196 @@ Companion of `results/final/HEADLINE_NUMBERS.md` (left unchanged). Same noise, p
 
 | Value | Key | Category | Source | Commit |
 |---|---|---|---|---|
-| 0.03025 | `cases : strips : bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 2000 | `cases : strips : moved : n` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.02977 | `cases : strips : moved : rms_error` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.0297 | `cases : strips : moved : std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| -0.002122 | `cases : strips : moved : mean` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : strips : moved : failed` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : strips : moved : at_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : strips : moved : ambiguous` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.9842 | `cases : strips : moved : rms_over_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.09709 | `cases : strips : moved : model_error_rms_sigma` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.02873 | `cases : strips : moved : rms_ci95_truth_bootstrap : 0` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.03085 | `cases : strips : moved : rms_ci95_truth_bootstrap : 1` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.00335 | `cases : strips : moved : per_truth_bias_std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 2000 | `cases : strips : remesh : n` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.03002 | `cases : strips : remesh : rms_error` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.02991 | `cases : strips : remesh : std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| -0.002575 | `cases : strips : remesh : mean` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : strips : remesh : failed` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : strips : remesh : at_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : strips : remesh : ambiguous` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.9923 | `cases : strips : remesh : rms_over_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.1269 | `cases : strips : remesh : model_error_rms_sigma` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.02899 | `cases : strips : remesh : rms_ci95_truth_bootstrap : 0` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.03102 | `cases : strips : remesh : rms_ci95_truth_bootstrap : 1` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.004963 | `cases : strips : remesh : per_truth_bias_std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.2185 | `cases : two : bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 2000 | `cases : two : moved : n` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.2173 | `cases : two : moved : rms_error` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.216 | `cases : two : moved : std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| -0.02478 | `cases : two : moved : mean` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : two : moved : failed` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : two : moved : at_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 1 | `cases : two : moved : ambiguous` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.9945 | `cases : two : moved : rms_over_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.192 | `cases : two : moved : model_error_rms_sigma` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.2108 | `cases : two : moved : rms_ci95_truth_bootstrap : 0` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.224 | `cases : two : moved : rms_ci95_truth_bootstrap : 1` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.02544 | `cases : two : moved : per_truth_bias_std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 2000 | `cases : two : remesh : n` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.217 | `cases : two : remesh : rms_error` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.2159 | `cases : two : remesh : std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| -0.02263 | `cases : two : remesh : mean` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : two : remesh : failed` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : two : remesh : at_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0 | `cases : two : remesh : ambiguous` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.9932 | `cases : two : remesh : rms_over_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.4002 | `cases : two : remesh : model_error_rms_sigma` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.2107 | `cases : two : remesh : rms_ci95_truth_bootstrap : 0` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.2236 | `cases : two : remesh : rms_ci95_truth_bootstrap : 1` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
-| 0.02708 | `cases : two : remesh : per_truth_bias_std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `uncommitted` |
+| 0.03025 | `cases : strips : bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 2000 | `cases : strips : moved : n` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.02977 | `cases : strips : moved : rms_error` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.0297 | `cases : strips : moved : std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| -0.002122 | `cases : strips : moved : mean` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : strips : moved : failed` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : strips : moved : at_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : strips : moved : ambiguous` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.9842 | `cases : strips : moved : rms_over_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.09709 | `cases : strips : moved : model_error_rms_sigma` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.02873 | `cases : strips : moved : rms_ci95_truth_bootstrap : 0` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.03085 | `cases : strips : moved : rms_ci95_truth_bootstrap : 1` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.00335 | `cases : strips : moved : per_truth_bias_std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 2000 | `cases : strips : remesh : n` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.03002 | `cases : strips : remesh : rms_error` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.02991 | `cases : strips : remesh : std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| -0.002575 | `cases : strips : remesh : mean` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : strips : remesh : failed` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : strips : remesh : at_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : strips : remesh : ambiguous` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.9923 | `cases : strips : remesh : rms_over_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.1269 | `cases : strips : remesh : model_error_rms_sigma` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.02899 | `cases : strips : remesh : rms_ci95_truth_bootstrap : 0` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.03102 | `cases : strips : remesh : rms_ci95_truth_bootstrap : 1` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.004963 | `cases : strips : remesh : per_truth_bias_std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.2185 | `cases : two : bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 2000 | `cases : two : moved : n` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.2173 | `cases : two : moved : rms_error` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.216 | `cases : two : moved : std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| -0.02478 | `cases : two : moved : mean` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : two : moved : failed` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : two : moved : at_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 1 | `cases : two : moved : ambiguous` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.9945 | `cases : two : moved : rms_over_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.192 | `cases : two : moved : model_error_rms_sigma` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.2108 | `cases : two : moved : rms_ci95_truth_bootstrap : 0` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.224 | `cases : two : moved : rms_ci95_truth_bootstrap : 1` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.02544 | `cases : two : moved : per_truth_bias_std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 2000 | `cases : two : remesh : n` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.217 | `cases : two : remesh : rms_error` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.2159 | `cases : two : remesh : std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| -0.02263 | `cases : two : remesh : mean` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : two : remesh : failed` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : two : remesh : at_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0 | `cases : two : remesh : ambiguous` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.9932 | `cases : two : remesh : rms_over_bound` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.4002 | `cases : two : remesh : model_error_rms_sigma` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.2107 | `cases : two : remesh : rms_ci95_truth_bootstrap : 0` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.2236 | `cases : two : remesh : rms_ci95_truth_bootstrap : 1` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
+| 0.02708 | `cases : two : remesh : per_truth_bias_std` | COMPUTED | `src/nominal_tilt_mc.py fit` → `results/nominal_tilt/data/mc.json` | `ddebf2b` |
 
 ## G. Broadband readout (deg)
 
 | Value | Key | Category | Source | Commit |
 |---|---|---|---|---|
-| 3.432 | `0 : one rib 500, slab 50 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.918 | `0 : one rib 500, slab 50 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.918 | `0 : one rib 500, slab 50 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.918 | `0 : one rib 500, slab 50 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.34 | `0 : one rib 500, slab 50 : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.912 | `0 : one rib 500, slab 50 : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.917 | `0 : one rib 500, slab 50 : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.92 | `0 : one rib 500, slab 50 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.924 | `0 : one rib 500, slab 50 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.936 | `0 : one rib 500, slab 50 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 4.278 | `0 : one rib 500, slab 50 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.998 | `0 : one rib 500, slab 90 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 4.446 | `0 : one rib 500, slab 90 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 4.447 | `0 : one rib 500, slab 90 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 4.447 | `0 : one rib 500, slab 90 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 3.66 | `0 : one rib 500, slab 90 : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 4.449 | `0 : one rib 500, slab 90 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 4.451 | `0 : one rib 500, slab 90 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 4.456 | `0 : one rib 500, slab 90 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 4.614 | `0 : one rib 500, slab 90 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.01605 | `0 : two-width, slab 50 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02572 | `0 : two-width, slab 50 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02572 | `0 : two-width, slab 50 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02572 | `0 : two-width, slab 50 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02579 | `0 : two-width, slab 50 : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02564 | `0 : two-width, slab 50 : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02574 | `0 : two-width, slab 50 : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.0477 | `0 : two-width, slab 50 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.09692 | `0 : two-width, slab 50 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.1205 | `0 : two-width, slab 50 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.3355 | `0 : two-width, slab 50 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02266 | `0 : two-width, slab 90 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02723 | `0 : two-width, slab 90 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02723 | `0 : two-width, slab 90 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02723 | `0 : two-width, slab 90 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.0273 | `0 : two-width, slab 90 : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.03796 | `0 : two-width, slab 90 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.07805 | `0 : two-width, slab 90 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.1049 | `0 : two-width, slab 90 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.3083 | `0 : two-width, slab 90 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 6.354 | `0 : strips TE : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.5992 | `0 : strips TE+TM : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.5998 | `0 : best strips-only set : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.05755 | `5 : one rib 500, slab 50 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2654 | `5 : one rib 500, slab 50 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2656 | `5 : one rib 500, slab 50 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2656 | `5 : one rib 500, slab 50 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.272 | `5 : one rib 500, slab 50 : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2675 | `5 : one rib 500, slab 50 : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.3577 | `5 : one rib 500, slab 50 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.7872 | `5 : one rib 500, slab 50 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 1.149 | `5 : one rib 500, slab 50 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 1.554 | `5 : one rib 500, slab 50 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.05756 | `5 : one rib 500, slab 90 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2655 | `5 : one rib 500, slab 90 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2657 | `5 : one rib 500, slab 90 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2657 | `5 : one rib 500, slab 90 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.358 | `5 : one rib 500, slab 90 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.7891 | `5 : one rib 500, slab 90 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 1.154 | `5 : one rib 500, slab 90 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 1.559 | `5 : one rib 500, slab 90 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.01074 | `5 : two-width, slab 50 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02111 | `5 : two-width, slab 50 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02111 | `5 : two-width, slab 50 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02111 | `5 : two-width, slab 50 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02096 | `5 : two-width, slab 50 : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02114 | `5 : two-width, slab 50 : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.03555 | `5 : two-width, slab 50 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.07201 | `5 : two-width, slab 50 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.09551 | `5 : two-width, slab 50 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2775 | `5 : two-width, slab 50 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.01818 | `5 : two-width, slab 90 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02613 | `5 : two-width, slab 90 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02613 | `5 : two-width, slab 90 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02613 | `5 : two-width, slab 90 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.03249 | `5 : two-width, slab 90 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.06577 | `5 : two-width, slab 90 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.09252 | `5 : two-width, slab 90 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2822 | `5 : two-width, slab 90 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.05756 | `5 : strips TE : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2658 | `5 : strips TE : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.266 | `5 : strips TE : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.266 | `5 : strips TE : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2724 | `5 : strips TE : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.2679 | `5 : strips TE : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.359 | `5 : strips TE : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.8053 | `5 : strips TE : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 1.209 | `5 : strips TE : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 1.689 | `5 : strips TE : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.003358 | `5 : strips TE+TM : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.006808 | `5 : strips TE+TM : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.006808 | `5 : strips TE+TM : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.006808 | `5 : strips TE+TM : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.0068 | `5 : strips TE+TM : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.006805 | `5 : strips TE+TM : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.01825 | `5 : strips TE+TM : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02417 | `5 : strips TE+TM : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02578 | `5 : strips TE+TM : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.04101 | `5 : strips TE+TM : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.003385 | `5 : best strips-only set : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.006973 | `5 : best strips-only set : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.006973 | `5 : best strips-only set : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.006973 | `5 : best strips-only set : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.006964 | `5 : best strips-only set : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.00697 | `5 : best strips-only set : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.01849 | `5 : best strips-only set : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02447 | `5 : best strips-only set : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.02621 | `5 : best strips-only set : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
-| 0.04214 | `5 : best strips-only set : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `uncommitted` |
+| 3.432 | `0 : one rib 500, slab 50 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.918 | `0 : one rib 500, slab 50 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.918 | `0 : one rib 500, slab 50 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.918 | `0 : one rib 500, slab 50 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.34 | `0 : one rib 500, slab 50 : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.912 | `0 : one rib 500, slab 50 : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.917 | `0 : one rib 500, slab 50 : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.92 | `0 : one rib 500, slab 50 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.924 | `0 : one rib 500, slab 50 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.936 | `0 : one rib 500, slab 50 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 4.278 | `0 : one rib 500, slab 50 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.998 | `0 : one rib 500, slab 90 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 4.446 | `0 : one rib 500, slab 90 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 4.447 | `0 : one rib 500, slab 90 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 4.447 | `0 : one rib 500, slab 90 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 3.66 | `0 : one rib 500, slab 90 : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 4.449 | `0 : one rib 500, slab 90 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 4.451 | `0 : one rib 500, slab 90 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 4.456 | `0 : one rib 500, slab 90 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 4.614 | `0 : one rib 500, slab 90 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.01605 | `0 : two-width, slab 50 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02572 | `0 : two-width, slab 50 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02572 | `0 : two-width, slab 50 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02572 | `0 : two-width, slab 50 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02579 | `0 : two-width, slab 50 : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02564 | `0 : two-width, slab 50 : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02574 | `0 : two-width, slab 50 : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.0477 | `0 : two-width, slab 50 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.09692 | `0 : two-width, slab 50 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.1205 | `0 : two-width, slab 50 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.3355 | `0 : two-width, slab 50 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02266 | `0 : two-width, slab 90 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02723 | `0 : two-width, slab 90 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02723 | `0 : two-width, slab 90 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02723 | `0 : two-width, slab 90 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.0273 | `0 : two-width, slab 90 : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.03796 | `0 : two-width, slab 90 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.07805 | `0 : two-width, slab 90 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.1049 | `0 : two-width, slab 90 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.3083 | `0 : two-width, slab 90 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 6.354 | `0 : strips TE : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.5992 | `0 : strips TE+TM : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.5998 | `0 : best strips-only set : free, strip relation not imposed (numerical floor)` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.05755 | `5 : one rib 500, slab 50 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2654 | `5 : one rib 500, slab 50 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2656 | `5 : one rib 500, slab 50 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2656 | `5 : one rib 500, slab 50 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.272 | `5 : one rib 500, slab 50 : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2675 | `5 : one rib 500, slab 50 : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.3577 | `5 : one rib 500, slab 50 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.7872 | `5 : one rib 500, slab 50 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 1.149 | `5 : one rib 500, slab 50 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 1.554 | `5 : one rib 500, slab 50 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.05756 | `5 : one rib 500, slab 90 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2655 | `5 : one rib 500, slab 90 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2657 | `5 : one rib 500, slab 90 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2657 | `5 : one rib 500, slab 90 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.358 | `5 : one rib 500, slab 90 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.7891 | `5 : one rib 500, slab 90 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 1.154 | `5 : one rib 500, slab 90 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 1.559 | `5 : one rib 500, slab 90 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.01074 | `5 : two-width, slab 50 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02111 | `5 : two-width, slab 50 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02111 | `5 : two-width, slab 50 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02111 | `5 : two-width, slab 50 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02096 | `5 : two-width, slab 50 : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02114 | `5 : two-width, slab 50 : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.03555 | `5 : two-width, slab 50 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.07201 | `5 : two-width, slab 50 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.09551 | `5 : two-width, slab 50 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2775 | `5 : two-width, slab 50 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.01818 | `5 : two-width, slab 90 : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02613 | `5 : two-width, slab 90 : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02613 | `5 : two-width, slab 90 : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02613 | `5 : two-width, slab 90 : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.03249 | `5 : two-width, slab 90 : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.06577 | `5 : two-width, slab 90 : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.09252 | `5 : two-width, slab 90 : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2822 | `5 : two-width, slab 90 : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.05756 | `5 : strips TE : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2658 | `5 : strips TE : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.266 | `5 : strips TE : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.266 | `5 : strips TE : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2724 | `5 : strips TE : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.2679 | `5 : strips TE : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.359 | `5 : strips TE : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.8053 | `5 : strips TE : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 1.209 | `5 : strips TE : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 1.689 | `5 : strips TE : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.003358 | `5 : strips TE+TM : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.006808 | `5 : strips TE+TM : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.006808 | `5 : strips TE+TM : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.006808 | `5 : strips TE+TM : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.0068 | `5 : strips TE+TM : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.006805 | `5 : strips TE+TM : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.01825 | `5 : strips TE+TM : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02417 | `5 : strips TE+TM : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02578 | `5 : strips TE+TM : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.04101 | `5 : strips TE+TM : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.003385 | `5 : best strips-only set : known` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.006973 | `5 : best strips-only set : prior` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.006973 | `5 : best strips-only set : free` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.006973 | `5 : best strips-only set : free, polynomial degree 4` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.006964 | `5 : best strips-only set : free, h/2` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.00697 | `5 : best strips-only set : free, mesh r8` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.01849 | `5 : best strips-only set : free, ring error 1 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02447 | `5 : best strips-only set : free, ring error 5 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.02621 | `5 : best strips-only set : free, ring error 10 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
+| 0.04214 | `5 : best strips-only set : free, ring error 50 pm` | COMPUTED | `src/nominal_tilt_broadband.py` → `results/nominal_tilt/data/broadband.json` | `ddebf2b` |
 
 ## H. Resonance error from unmodelled tilt (pm per deg)
 
@@ -2848,159 +2848,159 @@ Companion of `results/final/HEADLINE_NUMBERS.md` (left unchanged). Same noise, p
 
 | Value | Key | Category | Source | Commit |
 |---|---|---|---|---|
-| ∞ | `0 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 25.01 | `0 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| ∞ | `0 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 25.02 | `0 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.3903 | `0 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.3901 | `0 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.4208 | `0 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.3997 | `0 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.347 | `2 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.347 | `2 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 3.19 | `2 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 1.214 | `2 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.0252 | `2 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.0252 | `2 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.06479 | `2 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.06347 | `2 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.02558 | `2 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.02558 | `2 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.0657 | `2 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.06438 | `2 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.347 | `2 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.347 | `2 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 3.19 | `2 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 1.211 | `2 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2567 | `2 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2566 | `2 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.3516 | `2 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.3119 | `2 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2192 | `3 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2192 | `3 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 2.013 | `3 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.8074 | `3 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.0172 | `3 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.0172 | `3 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.04573 | `3 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.04475 | `3 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.01747 | `3 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.01747 | `3 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.04651 | `3 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.04552 | `3 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2192 | `3 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2192 | `3 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 2.013 | `3 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.8062 | `3 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.1895 | `3 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.1895 | `3 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.322 | `3 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2758 | `3 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.1157 | `5 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.1157 | `5 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 1.121 | `5 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.475 | `5 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.01072 | `5 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.01072 | `5 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.03022 | `5 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.02951 | `5 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.0109 | `5 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.0109 | `5 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.03097 | `5 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.03025 | `5 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.1157 | `5 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.1157 | `5 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 1.121 | `5 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.4746 | `5 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.1104 | `5 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.1104 | `5 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.271 | `5 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2185 | `5 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.05952 | `8 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.05952 | `8 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.5847 | `8 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2856 | `8 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.006883 | `8 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.006883 | `8 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.02059 | `8 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.02008 | `8 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.007023 | `8 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.007023 | `8 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.02143 | `8 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.02089 | `8 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.05952 | `8 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.05952 | `8 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.5847 | `8 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2855 | `8 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.05874 | `8 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.05874 | `8 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.2107 | `8 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
-| 0.1618 | `8 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `uncommitted` |
+| ∞ | `0 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 25.01 | `0 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| ∞ | `0 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 25.02 | `0 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.3903 | `0 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.3901 | `0 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.4208 | `0 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.3997 | `0 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.347 | `2 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.347 | `2 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 3.19 | `2 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 1.214 | `2 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.0252 | `2 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.0252 | `2 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.06479 | `2 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.06347 | `2 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.02558 | `2 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.02558 | `2 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.0657 | `2 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.06438 | `2 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.347 | `2 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.347 | `2 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 3.19 | `2 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 1.211 | `2 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2567 | `2 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2566 | `2 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.3516 | `2 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.3119 | `2 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2192 | `3 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2192 | `3 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 2.013 | `3 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.8074 | `3 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.0172 | `3 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.0172 | `3 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.04573 | `3 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.04475 | `3 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.01747 | `3 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.01747 | `3 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.04651 | `3 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.04552 | `3 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2192 | `3 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2192 | `3 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 2.013 | `3 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.8062 | `3 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.1895 | `3 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.1895 | `3 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.322 | `3 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2758 | `3 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.1157 | `5 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.1157 | `5 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 1.121 | `5 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.475 | `5 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.01072 | `5 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.01072 | `5 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.03022 | `5 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.02951 | `5 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.0109 | `5 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.0109 | `5 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.03097 | `5 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.03025 | `5 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.1157 | `5 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.1157 | `5 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 1.121 | `5 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.4746 | `5 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.1104 | `5 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.1104 | `5 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.271 | `5 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2185 | `5 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.05952 | `8 : strips TE : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.05952 | `8 : strips TE : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.5847 | `8 : strips TE : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2856 | `8 : strips TE : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.006883 | `8 : strips TE+TM : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.006883 | `8 : strips TE+TM : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.02059 | `8 : strips TE+TM : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.02008 | `8 : strips TE+TM : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.007023 | `8 : best strips-only set : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.007023 | `8 : best strips-only set : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.02143 | `8 : best strips-only set : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.02089 | `8 : best strips-only set : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.05952 | `8 : one rib 500, slab 70 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.05952 | `8 : one rib 500, slab 70 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.5847 | `8 : one rib 500, slab 70 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2855 | `8 : one rib 500, slab 70 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.05874 | `8 : two-width, slab 50 : C, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.05874 | `8 : two-width, slab 50 : C, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.2107 | `8 : two-width, slab 50 : D, no priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
+| 0.1618 | `8 : two-width, slab 50 : D, realistic priors` | COMPUTED | `src/nominal_tilt_sets.py stages` → `results/nominal_tilt/data/stages.json` | `ddebf2b` |
 
 ## K. Separate buried-oxide and cladding indices, ring only (deg)
 
 | Value | Key | Category | Source | Commit |
 |---|---|---|---|---|
-| ∞ | `0 : strips TE : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : strips TE : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : strips TE : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : strips TE : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : strips TE+TM : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| ∞ | `0 : best strips-only set : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.3997 | `0 : two-width, slab 50 : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.4017 | `0 : two-width, slab 50 : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.5171 | `0 : two-width, slab 50 : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.5735 | `0 : two-width, slab 50 : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 1.214 | `2 : strips TE : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 1.114 | `2 : strips TE : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 2.645 | `2 : strips TE : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 5.264 | `2 : strips TE : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.06347 | `2 : strips TE+TM : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.06346 | `2 : strips TE+TM : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.06352 | `2 : strips TE+TM : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.06352 | `2 : strips TE+TM : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.06438 | `2 : best strips-only set : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.06441 | `2 : best strips-only set : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.06449 | `2 : best strips-only set : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.06449 | `2 : best strips-only set : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.3119 | `2 : two-width, slab 50 : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.3182 | `2 : two-width, slab 50 : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.4757 | `2 : two-width, slab 50 : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.5791 | `2 : two-width, slab 50 : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.475 | `5 : strips TE : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.4375 | `5 : strips TE : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.9878 | `5 : strips TE : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 1.98 | `5 : strips TE : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.02951 | `5 : strips TE+TM : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.02967 | `5 : strips TE+TM : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.02972 | `5 : strips TE+TM : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.02972 | `5 : strips TE+TM : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.03025 | `5 : best strips-only set : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.03087 | `5 : best strips-only set : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.03106 | `5 : best strips-only set : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.03106 | `5 : best strips-only set : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.2185 | `5 : two-width, slab 50 : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.2226 | `5 : two-width, slab 50 : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.4095 | `5 : two-width, slab 50 : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
-| 0.5987 | `5 : two-width, slab 50 : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `uncommitted` |
+| ∞ | `0 : strips TE : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : strips TE : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : strips TE+TM : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| ∞ | `0 : best strips-only set : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.3997 | `0 : two-width, slab 50 : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.4017 | `0 : two-width, slab 50 : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.5171 | `0 : two-width, slab 50 : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.5735 | `0 : two-width, slab 50 : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 1.214 | `2 : strips TE : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 1.114 | `2 : strips TE : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 2.645 | `2 : strips TE : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 5.264 | `2 : strips TE : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.06347 | `2 : strips TE+TM : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.06346 | `2 : strips TE+TM : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.06352 | `2 : strips TE+TM : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.06352 | `2 : strips TE+TM : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.06438 | `2 : best strips-only set : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.06441 | `2 : best strips-only set : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.06449 | `2 : best strips-only set : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.06449 | `2 : best strips-only set : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.3119 | `2 : two-width, slab 50 : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.3182 | `2 : two-width, slab 50 : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.4757 | `2 : two-width, slab 50 : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.5791 | `2 : two-width, slab 50 : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.475 | `5 : strips TE : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.4375 | `5 : strips TE : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.9878 | `5 : strips TE : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 1.98 | `5 : strips TE : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.02951 | `5 : strips TE+TM : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.02967 | `5 : strips TE+TM : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.02972 | `5 : strips TE+TM : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.02972 | `5 : strips TE+TM : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.03025 | `5 : best strips-only set : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.03087 | `5 : best strips-only set : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.03106 | `5 : best strips-only set : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.03106 | `5 : best strips-only set : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.2185 | `5 : two-width, slab 50 : one oxide index` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.2226 | `5 : two-width, slab 50 : separate, prior 1e-3 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.4095 | `5 : two-width, slab 50 : separate, prior 1e-2 each` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
+| 0.5987 | `5 : two-width, slab 50 : separate, no prior` | COMPUTED | `src/nominal_tilt_sets.py cladding` → `results/nominal_tilt/data/cladding.json` | `ddebf2b` |
 
 ## I. Slab sweep at 5 deg (deg)
 

@@ -3,10 +3,8 @@
 
 Tracing rules of `src/provenance_audit.py`: a number is traced if a value in the cited data files rounds to it.
 
-## REPORT.md: 447 numbers, 445 traced, **2 untraced** (chance-match rate 54%)
+## REPORT.md: 447 numbers, 447 traced, **0 untraced** (chance-match rate 54%)
 
-- line 306: 5.2e-6 | - **The sign is invisible.** A strip leaning in and its upside-down twin leaning out have the same index (checked with direct solves at +5 a
-- line 325: 3e-13 | - The eigenvalue problem uses femwell's own matrices with a faster factorization. It reproduces the paper's cached n_eff to 3e-13.
 
 ## HEADLINE_NUMBERS.md: 2791 numbers, 2791 traced, **0 untraced** (chance-match rate 24%)
 

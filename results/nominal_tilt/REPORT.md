@@ -6,7 +6,7 @@ Results only; nothing in `paper/` was changed. Tables with every variant: `TABLE
 ## 1. Plain-language summary
 
 **The strip result does not hold at realistic wall angles.** "Strips are blind to the sidewall angle" is true only for walls that are nominally vertical.
-At a nominal tilt of 2-10 deg, a set of strip rings alone measures the angle, and does it better than the rib set the paper proposes.
+At every nominal tilt tested from 2 to 8 deg, a set of strip rings alone measures the angle, and does it better than the rib set the paper proposes.
 
 - At 5 deg, ring readout, 1 pm: ten strips (TE and TM) bound the angle to **0.0295 deg**, five TE strips to 0.475 deg, the paper's two-width rib set to 0.219 deg.
 - The independent solver's numbers are **confirmed**. Every bound agrees to within 2%, every n_eff ratio to within 0.002.
@@ -164,7 +164,7 @@ Data: `data/search.json`. Pool: ten strips and ribs of 300, 400, 500 and 600 nm 
 | 7 | 0.0313 | TE 400 + TE 450 + TM 400 + TM 450 + TM 500 + TM 550 + TM 600 | 0.033 | 0.0621 | - |
 | 8 | 0.0302 | TE 400 + TE 450 + TE 600 + TM 400 + TM 450 + TM 500 + TM 550 + TM 600 | 0.0313 | 0.0609 | - |
 
-From size 4 up, the best set with a rib equals the best strips-only set with one structure fewer: the rib adds nothing. Three TM strips (400, 550 and 600 nm) already beat the two-width rib set by a factor of four.
+From size 3 up, the best set with a rib equals the best strips-only set with one structure fewer: the rib adds nothing. Three TM strips (400, 550 and 600 nm) already beat the two-width rib set by a factor of four.
 
 ## 7. Robustness (f, h)
 
@@ -191,7 +191,7 @@ Data: `data/robust.json`, `data/mc.json`. "Strips" is the best strips-only set o
 | Independent error 50 pm per ring | 0.97 | 0.733 | 0.377 |
 
 - **Fabrication consistency is still the limit.** With realistic local variation, one copy of the strip set gives 1.13 deg at 5 deg: better than 2.48 deg for the two-width set, but 37 times worse than its
-  ideal bound. At 2 deg it is 2.57 against 3.78 deg.
+  ideal bound. At 2 deg it is 2.57 against 3.79 deg.
 - **Systematic width offsets.** The strip set tolerates smooth width-dependent offsets and a free TM-to-TE offset. It needs no rib-to-strip offset at all. A free offset per structure still ruins it (0.948 deg).
 - **Two-width set.** The free rib-to-strip offset that made the angle unidentifiable at 0 deg now costs a factor of about two (0.473 deg), because the strips carry angle information themselves.
 - **Calibration offset.** An unknown common offset costs the strip set nothing and roughly doubles the two-width bound.
@@ -303,7 +303,7 @@ Limits that belong next to it:
 
 - **Close to vertical it fails.** Strips measure the square of the angle, so TE+TM strips cannot tell a tilt below about 0.5 deg from zero at one sigma (TE only: about 2.2 deg). The two-width rib set is still the
   structure to use there. These thresholds are derived from the linear bounds (`data/strips.json`, `small_angle`), not from fits.
-- **The sign is invisible.** A strip leaning in and its upside-down twin leaning out have the same index (checked with direct solves at +5 and -5 deg: n_eff agrees to 5.2e-6 or better, `data/mc.json`).
+- **The sign is invisible.** A strip leaning in and its upside-down twin leaning out have the same index (checked with direct solves at +5 and -5 deg: n_eff agrees to 5.2e-6 or better, `data/validation.json`).
   Prior knowledge that etched walls narrow upward settles this.
 - **TM rings are needed.** TE strips alone are a factor of 16 worse at 5 deg.
 
