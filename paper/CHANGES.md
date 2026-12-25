@@ -14,10 +14,13 @@ ring; appendix paragraph and Table IV on false angle information from derivative
 - At vertical walls strips fail; two rib widths give a finite bound but several degrees in the realistic case.
 
 **Wording and references.** "Other work extracted", "data used by Zhang et al."; Janz et al. cited as published (Opt. Express 32, 551);
-capitals protected in `refs.bib`; added Wang et al. 2026 and Simsek et al. 2026; Butt et al. assume vertical walls.
+capitals protected in `refs.bib`; added Wang et al. 2026, Simsek et al. 2026 and Shahwar et al. 2024 (sidewall angles above 85 degrees
+generally required; design advice); Butt et al. assume vertical walls.
 
 **Shortened.** Related work, Nonlinear fits, Appendices C and D (the rib table became text), Conclusion. Fig. 5 is one column wide.
 Dropped: the comparison with the trimming range of Jayatilleka et al. and the sentence that the mismatch affects most circuits.
+
+**Code guide.** `CODE_GUIDE.md` explains each script behind a figure, table or main number and how to check it.
 
 # Rewrite of 2026-12-25: tilted walls
 

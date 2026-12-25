@@ -14,7 +14,10 @@
    Comments field: "10 pages, 6 figures".
 8. **License.** Choose one on arXiv that still allows the journal you may submit to later.
 9. **Endorsement.** A first submission in a category may need an endorser. Check this early.
-10. **Repository.** The paper links to the GitHub repository. The code for this version is on `tilt-rewrite`; merge it or tag it before
-    posting, so that readers find it.
-11. **Shahwar et al. 2024** (npj Nanophotonics 1, 35) could not be opened and is not cited. If you read it and it says that angles above
-    85 degrees are generally required, it can support the sentence on good processes in the design advice.
+10. **Repository.** The code for this version is on `main`, tag `arxiv-v1`. If you change the paper before posting, move on to a new tag. The repository opens
+    without a login (checked 2026-12-25).
+11. **Shahwar et al. 2024** is now cited in the design advice. The sentence it supports is in its section on geometry-induced birefringence:
+    a sidewall angle above 85° "is generally required for less demanding fabrication requirements". Check that you agree with our use of it.
+12. **−711 pm** (introduction and discussion) is the earlier value −710.8; the newer solves give −710.5, which rounds to −710. Harmless, but
+    decide if you want to change it.
+13. **Check the numbers.** `CODE_GUIDE.md` explains each script and gives a check for it, some with a calculator only.

@@ -17,7 +17,7 @@ for ten (100 rings; four measurements need 40, or 20 if TE and TM share a ring).
 
 | Folder | Contents |
 |---|---|
-| `paper/` | The manuscript: `main.tex`, `sections/`, `figures/`, `refs.bib`; `scripts/` regenerates every figure and table from the data. `CHANGES.md` and `FINAL_CHECKLIST.md` track the editing passes; `archive/v5` is the version before the rewrite about tilted walls. |
+| `paper/` | The manuscript: `main.tex`, `sections/`, `figures/`, `refs.bib`; `scripts/` regenerates every figure and table from the data. `CODE_GUIDE.md` explains each script in plain language and how to check it; `CHANGES.md` and `FINAL_CHECKLIST.md` track the editing passes; `archive/v5` is the version before the rewrite about tilted walls. |
 | `src/` | Simulation and analysis code: femwell solves, finite-difference derivatives, Fisher/CRLB analysis, structure search, Monte Carlo fits, robustness checks, the provenance audit and the clean-reproduction driver. |
 | `results/nominal_tilt/`, `results/wall_shape/`, `results/final_checks/` | The studies behind the present paper: tilted walls; wall shape, dispersion and trends; Monte Carlo, ring errors, rougher variation, large tilts, one rib cross-section. Each has a `REPORT.md`. `results/final_checks/PAPER_NUMBERS.md` gives the source of every number in the paper. |
 | `results/why_it_matters/` | Prediction of other devices with the angle fitted or fixed, handbook value as a prior, wafer map, TE and TM from one ring (`REPORT.md`); false angle bound from derivative errors (`SOLVER.md`). |

@@ -33,6 +33,10 @@ MANUAL = {
     'simsek2026': dict(type='preprint', authors=['Ergun Simsek', 'Shao-Chien Ou', 'Gregory Moille', 'Kartik Srinivasan'],
                        title='Microring Resonator Dispersion Metrology with Neural Networks', venue='arXiv:2601.19669', year=2026,
                        doi='10.48550/arXiv.2601.19669', status='VERIFIED (full text read, v1)', topic='extraction'),
+    'shahwar2024': dict(type='journal-article', authors=['Dura Shahwar', 'Hoon Hahn Yoon', 'Suvi-Tuuli Akkanen', 'Diao Li', 'Sidra tul Muntaha', 'Matteo Cherchi',
+                                                         'Timo Aalto', 'Zhipei Sun'],
+                        title='Polarization management in silicon photonics', venue='npj Nanophotonics', volume='1', issue='1', page='35', year=2024,
+                        doi='10.1038/s44310-024-00033-6', status='VERIFIED (Crossref record; publisher version read at the VTT research portal)', topic='sidewall'),
     'leviton2008': dict(type='preprint', authors=['Douglas B. Leviton', 'Bradley J. Frey'],
                         title='Temperature-dependent absolute refractive index measurements of synthetic fused silica',
                         venue='arXiv:0805.0091', year=2008, doi='10.48550/arXiv.0805.0091',
@@ -106,6 +110,9 @@ A = {
                  'named as an extension.', 'width error per degree of tilt', 'Same trade between width and angle as our 3.84 nm per degree; the angle itself is left open.'),
     'simsek2026': ('Neural networks that predict ring width and height and the material model from the simulated integrated dispersion of silicon '
                    'nitride microrings; errors below 1 nm without noise.', 'ring metrology from many resonances', 'Width and height only.'),
+    'shahwar2024': ('Review of polarization management in silicon photonics. In the part on geometry-induced birefringence it says that small changes of '
+                    'sidewall angle or etch depth change the birefringence and that a sidewall angle above 85 degrees is generally required.',
+                    'typical sidewall angle asked of a process', 'Supports the remark that good processes may have tilts below 5 degrees.'),
     'dwivedi2015': ('Measures n_eff and its thermo-optic coefficient over the C-band with three MZIs, accounting for fabrication variability, '
                     'with wafer-scale maps for 450, 600 and 800 nm wide waveguides.',
                     'MZI-based index and dispersion extraction',
