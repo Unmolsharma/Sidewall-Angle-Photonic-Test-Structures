@@ -9,6 +9,7 @@ Run from src/ (main environment):  python make_literature.py
 import html
 import json
 import os
+import re
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = os.path.join(REPO, 'results', 'review', 'data', 'literature_records.json')
@@ -19,10 +20,19 @@ MANUAL = {
     'kay1993': dict(type='book', authors=['Steven M. Kay'], title='Fundamentals of Statistical Signal Processing, Volume I: Estimation Theory',
                     venue='Prentice Hall, Upper Saddle River, NJ', year=1993, doi=None, isbn='0133457117',
                     status='VERIFIED (library catalogue and publisher listing, ISBN 0133457117)', topic='design'),
-    'janz2023': dict(type='preprint', authors=['S. Janz', 'S. Dedyulin', 'D.-X. Xu', 'M. Vachon', 'S. Wang', 'R. Cheriton', 'J. Weber'],
-                     title='Measurement Accuracy in Silicon Photonic Ring Resonator Thermometers: Identifying and Mitigating Intrinsic Impairments',
-                     venue='arXiv:2306.15643', year=2023, doi='10.48550/arXiv.2306.15643',
-                     status='VERIFIED (full text read; quotes in results/final/CITATIONS.md)', topic='noise'),
+    # Publisher's version (Opt. Express layout, p. 551) read in the NRC Publications Archive on 2026-12-25; its introduction says
+    # "Wavelength changes down to 1 pm or less can be routinely measured using calibrated tunable lasers".
+    'janz2023': dict(type='journal-article', authors=['S. Janz', 'S. Dedyulin', 'D.-X. Xu', 'M. Vachon', 'S. Wang', 'R. Cheriton', 'J. Weber'],
+                     title='Measurement accuracy in silicon photonic ring resonator thermometers: identifying and mitigating intrinsic impairments',
+                     venue='Optics Express', volume='32', issue='1', page='551-575', year=2024, doi='10.1364/OE.499055',
+                     status='VERIFIED (published version read; 1 pm statement in its introduction)', topic='noise'),
+    'wang2026': dict(type='journal-article', authors=['Fuling Wang', 'Hao You', 'Xiao Xu', 'Liuge Du', 'Chonglei Sun', 'Jia Zhao'],
+                     title='DNN-assisted waveguide width extraction via optical measurement of a single low-order Mach-Zehnder interferometer',
+                     venue='Scientific Reports', volume='16', issue='1', page='12260', year=2026, doi='10.1038/s41598-026-41085-2',
+                     status='VERIFIED (Crossref record; full text read at Europe PMC, PMC13079818)', topic='extraction'),
+    'simsek2026': dict(type='preprint', authors=['Ergun Simsek', 'Shao-Chien Ou', 'Gregory Moille', 'Kartik Srinivasan'],
+                       title='Microring Resonator Dispersion Metrology with Neural Networks', venue='arXiv:2601.19669', year=2026,
+                       doi='10.48550/arXiv.2601.19669', status='VERIFIED (full text read, v1)', topic='extraction'),
     'leviton2008': dict(type='preprint', authors=['Douglas B. Leviton', 'Bradley J. Frey'],
                         title='Temperature-dependent absolute refractive index measurements of synthetic fused silica',
                         venue='arXiv:0805.0091', year=2008, doi='10.48550/arXiv.0805.0091',
@@ -70,8 +80,6 @@ BIBFIX = {
     'frey2006': dict(venue='Proc. SPIE, Optomechanical Technologies for Astronomy'),
     'femwell': dict(year=2025),                                               # PyPI: femwell 0.1.12 uploaded 2025-01-06
     'empy': dict(authors=['Lorenzo Bolla'], year=2026),                       # PyPI: ElectroMagneticPython 2.2.3, author L. Bolla, uploaded 2026-01-31
-    # Crossref: the preprint appeared as Opt. Express 32(1), 551 (issued 2023-12-19). The quoted values were read in arXiv v1.
-    'janz2023': dict(note='Published in Optics Express, vol. 32, no. 1, pp. 551, 2024, doi:10.1364/OE.499055'),
 }
 
 # (summary, cite for, relation to our work)
@@ -90,9 +98,14 @@ A = {
                 'Again width and thickness; motivates our question of which readouts add independent information (we find the MZI phase is parallel to the ring n_eff).'),
     'butt2024': ('Extracts core thickness, width offset and core and cladding indices of silicon nitride waveguides with unbalanced MZIs '
                  'across a 300 mm wafer, with relative standard deviations of 0.3% (2.6 nm) for the width offset and 0.5% (1.1 nm) for the '
-                 'thickness, and verifies the maps by predicting other devices.',
+                 'thickness, and verifies the maps by predicting other devices. Assumes perfectly vertical sidewalls (publisher page read).',
                  'wafer-scale multi-parameter extraction and its use for prediction',
                  'Closest in spirit to our parameter set (geometry plus indices); four parameters, no sidewall angle, SiN rather than SOI.'),
+    'wang2026': ('Extracts the width of SOI strips from one low-order MZI with a neural network trained on simulations with vertical walls and '
+                 '220 nm height. One degree less sidewall angle makes the extracted width about 3.8 nm too small; extraction of height and angle is '
+                 'named as an extension.', 'width error per degree of tilt', 'Same trade between width and angle as our 3.84 nm per degree; the angle itself is left open.'),
+    'simsek2026': ('Neural networks that predict ring width and height and the material model from the simulated integrated dispersion of silicon '
+                   'nitride microrings; errors below 1 nm without noise.', 'ring metrology from many resonances', 'Width and height only.'),
     'dwivedi2015': ('Measures n_eff and its thermo-optic coefficient over the C-band with three MZIs, accounting for fabrication variability, '
                     'with wafer-scale maps for 450, 600 and 800 nm wide waveguides.',
                     'MZI-based index and dispersion extraction',
@@ -245,10 +258,21 @@ def tex(s):
     return s
 
 
+# IEEEtran lowers the case of article titles, so names, acronyms and formulas are put in braces.
+PROTECT = {'3-D', 'Mach', 'Zehnder', 'Python', 'Gmsh', 'Fisher', 'Maxwell', 'I'}
+
+
+def protect(t):
+    def f(m):
+        w = m.group(0)
+        return '{' + w + '}' if w in PROTECT or sum(ch.isupper() for ch in w) > 1 else w
+    return t if '{' in t else re.sub(r'\b[A-Za-z0-9]+(?:-D)?\b', f, t.replace('AIM Photonics', 'AIM~Photonics').replace('3\u2010D', '3-D')).replace('{AIM}~Photonics', '{AIM Photonics}')
+
+
 def bib(key, r):
     au = ' and '.join(tex(x) for x in (r.get('authors') or []))
     t = r.get('type') or ''
-    f = dict(author=au, title='{' + tex(r.get('title')) + '}', year=r.get('year'))
+    f = dict(author=au, title='{' + protect(tex(r.get('title'))) + '}', year=r.get('year'))
     if t in ('journal-article',):
         kind = 'article'
         f.update(journal=tex(r.get('venue')), volume=r.get('volume'), number=r.get('issue'), pages=(r.get('page') or '').replace('-', '--'))
