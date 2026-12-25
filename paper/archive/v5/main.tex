@@ -1,0 +1,60 @@
+\documentclass[journal]{IEEEtran}
+
+% ---------------------------------------------------------------- packages
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{siunitx}
+\sisetup{range-phrase=--, range-units=single, separate-uncertainty=true, group-digits=integer}
+\usepackage[hidelinks]{hyperref}
+\usepackage{cite}
+
+\graphicspath{{figures/}}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\neff}{n_\mathrm{eff}}
+\newcommand{\ngr}{n_\mathrm{g}}
+\newcommand{\nsi}{n_\mathrm{Si}}
+\newcommand{\nox}{n_\mathrm{ox}}
+\newcommand{\sth}{\sigma_\theta}
+
+\begin{document}
+
+\title{Identifiability of the Waveguide Sidewall Angle in Silicon Photonic Test Structures}
+
+\author{Unmol~Sharma and David~Hyde%
+\thanks{Preprint, December 2026. (Corresponding author: Unmol Sharma.)}%
+\thanks{U.~Sharma is with the Department of Electrical and Computer Engineering, Vanderbilt University, Nashville, TN 37235
+USA (e-mail: unmol.sharma@vanderbilt.edu).}%
+\thanks{D.~Hyde is with the Department of Computer Science, Vanderbilt University, Nashville, TN 37235 USA (e-mail:
+david.hyde.1@vanderbilt.edu).}}
+
+\maketitle
+
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/theory}
+\input{sections/structures}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\section*{Acknowledgment}
+The authors thank the members of the SOL Lab at Vanderbilt University for helpful discussions, and the developers of
+femwell~\cite{femwell}, scikit-fem~\cite{gustafsson2020}, NumPy and SciPy, on which the simulations in this work are
+built.
+
+\section*{Data and Code Availability}
+The simulation and analysis code and the generated data are available at
+\url{https://github.com/Unmolsharma/Sidewall-Angle-Photonic-Test-Structures}.
+
+\bibliographystyle{IEEEtran}
+\bibliography{refs}
+
+\appendices
+\input{sections/appendix}
+
+\end{document}

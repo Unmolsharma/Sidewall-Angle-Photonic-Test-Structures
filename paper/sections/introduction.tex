@@ -12,34 +12,33 @@ to predict, trim and model their circuits~\cite{bogaerts2018,jayatilleka2021}.
 Foundries track this with optical test structures: rings and interferometers placed beside the product circuits and
 measured after fabrication. From the measured effective and group indices of a few such devices, one can work backward
 to the width and thickness of the waveguides~\cite{xing2018,zortman2010,lu2017}. These methods are fast,
-non-destructive and can map variation across a whole wafer. However, they do not report the third dimension of the
+non-destructive and can map variation across a whole wafer. However, they rarely report the third dimension of the
 cross-section, the sidewall angle. Dry etching rarely produces vertical walls, and the tilt of a wall changes how the
-mode is confined and affects polarization coupling in tapers and rotators~\cite{dai2015,dai2011}. It is measured today
-only by slower physical methods such as cross-sectional electron microscopy or atomic force microscopy (AFM) at
-sampled sites~\cite{orji2018}. In optical extraction the angle is fixed instead: Xing \textit{et~al.}\ took the
+mode is confined and affects polarization coupling in tapers and rotators~\cite{dai2015,dai2011}. It is usually measured
+by slower physical methods such as cross-sectional electron microscopy or atomic force microscopy (AFM) at
+sampled sites~\cite{orji2018}. In optical extraction the angle is often fixed instead: Xing \textit{et~al.}\ took the
 \qty{85}{\degree} given in the foundry handbook and noted that the error from the unknown wall shape is very hard to
-compensate~\cite{xing2018}.
+compensate~\cite{xing2018}. Fabrication data compiled by Zhang \textit{et~al.}\ give sidewall angles of 75 to
+\qty{85}{\degree}~\cite{zhang2024}, that is, tilts of 5 to \qty{15}{\degree} from vertical.
 
-This assumption has a real cost. In our simulations, if the walls of a strip waveguide tilt by \qty{1}{\degree} but the
-monitor rings are fitted with vertical walls, the fit absorbs the tilt as a width change of \qty{-3.84}{nm} and reports
-nothing wrong. A rib ring on the same chip, predicted from that width, then misses its true resonance by about
-\qty{711}{pm}. That is comparable to the entire within-die resonance spread of \qty{105}{GHz} (\qty{841}{pm} at
-\qty{1550}{nm}) reported by Zortman \textit{et~al.}~\cite{zortman2010}, and more than twenty times the
-\qty{\pm 32}{pm} to which post-fabrication trimming can set a ring~\cite{jayatilleka2021}. Because modulators and
-grating couplers are usually rib devices while routing uses strips, this mismatch affects most practical photonic
-circuits.
+This assumption has a real cost. In our simulations, if the strip and rib walls of a chip both tilt by
+\qty{1}{\degree} from vertical but the strip monitor rings are fitted with vertical walls, the fit absorbs the tilt as a
+width change of \qty{-3.84}{nm} and reports nothing wrong. A rib ring on the same chip, predicted from that width, then
+misses its true resonance by about \qty{-711}{pm} (predicted minus true). If only the strip walls tilt, the error is \qty{-1333}{pm}. These
+errors are comparable to the entire within-die resonance spread of \qty{105}{GHz} (\qty{841}{pm} at \qty{1550}{nm})
+reported by Zortman \textit{et~al.}~\cite{zortman2010}, and more than twenty times the \qty{\pm 32}{pm} to which
+post-fabrication trimming can set a ring~\cite{jayatilleka2021}. Because modulators and grating couplers are usually rib
+devices while routing uses strips, this mismatch affects most practical photonic circuits.
 
 In this paper, we ask which optical test structures can measure the sidewall angle, and how precisely. The answer
-starts from a geometric observation. A strip with glass above and below is mirror-symmetric about its mid-height, so
-the guided mode weights the top and bottom of each wall equally. Tilting the wall then has the same first-order effect
-as moving the whole wall by its mid-height displacement, which is exactly a width change. Thus, to first order, no
-number of strips, widths, polarizations or readouts can tell the two apart. We then determine which additional
-structures break this degeneracy, how precisely they can measure the angle under a measurement model built from
-published ring metrology~\cite{janz2023}, and what limits that precision in a real process. Like all multi-device
-extraction, the method assumes the structures share one set of process parameters, and much of the paper concerns what
-happens when they do not. This is a computational study of test-structure design and identifiability: all results come
-from full-vector finite-element mode solutions, Fisher information and nonlinear fits of simulated data, and no device
-was fabricated.
+starts from a geometric observation. A strip with the same glass above and below can be turned upside down without
+changing its modes, and turning it over reverses the tilt of its walls. The mode index is therefore an even function of
+the angle at fixed mid-height width. At vertical walls its slope with angle is zero, and a small tilt cannot be told from
+a width change by any number of strips. Away from vertical the slope is not zero, and it grows in proportion to the tilt.
+Real walls are tilted, so real strips are not blind. We determine how large this signal is, which strips to measure, and
+what limits the result once the wall shape, the material dispersion and local variation are unknown too. This is a
+computational study of test-structure design and identifiability: all results come from full-vector finite-element mode
+solutions, Fisher information and nonlinear fits of simulated data, and no device was fabricated.
 
 \subsection{Related work}
 
@@ -49,11 +48,18 @@ model, and reached total errors of \qty{0.37}{nm} and \qty{0.26}{nm} on a multi-
 die~\cite{xing2018}. Later work extracted the same two dimensions from a single high-order MZI~\cite{liu2025},
 racetracks feeding a layout-aware variability model~\cite{lu2017}, rings and microdisks read in transverse-electric
 (TE) and transverse-magnetic (TM) polarization~\cite{atsumi2012,zortman2010}, and wafer-scale MZI sets in
-silicon~\cite{dwivedi2015} and silicon nitride~\cite{butt2024}; for ribs, two racetracks of different perimeter gave a
-cross-section estimate checked against scanning transmission electron microscopy~\cite{zhang2024}. A recent patent application, which instead uses many
+silicon~\cite{dwivedi2015} and silicon nitride~\cite{butt2024}. A recent patent application, which instead uses many
 resonances of one ring, notes that multi-device methods must assume the devices share the same width and thickness
-variations, a condition ``recognized as often not satisfied''~\cite{nrc2026}. None of these works extracts the
-sidewall angle.
+variations, a condition ``recognized as often not satisfied''~\cite{nrc2026}; it takes the sidewall angle as an input.
+
+\textit{Optical estimates of the angle.} Zhang \textit{et~al.}\ estimated the width, height, slab thickness and sidewall
+angle of one silicon-on-insulator rib from two racetracks of about 406 and \qty{506}{\micro m} length in the
+C-band~\cite{zhang2024}. They found \qty{75.6}{\degree}, within \qty{0.8}{\degree} of scanning transmission electron
+microscopy (STEM), and gave no uncertainty for the angle. The angle has thus been estimated optically before; we return
+to this result in Section~\ref{sec:prior}. Tian \textit{et~al.}\ compared the difference between the TE and TM free
+spectral ranges of silicon nitride rings with simulations against sidewall angle, to find the difference in mode order;
+their angle came from electron microscopy~\cite{tian2021}. Mittal and Balram inferred shapes of foundry-patterned
+structures from electrical resistance and found it only weakly sensitive to the angle~\cite{mittal2022}.
 
 \textit{Fabrication variability.} Width and thickness vary with layout and position. Hierarchical models separate
 layout-dependent from random contributions~\cite{xing2023}, layout-aware models simulate spatially correlated variation
@@ -64,7 +70,7 @@ mdpi2025,aim2023} show how such variation spreads device performance.
 
 \textit{Sidewall angle and physical metrology.} Angled sidewalls break the vertical symmetry of a waveguide and cause
 TM-to-TE hybridization and conversion in tapers~\cite{dai2015,mdpi2021}, the mechanism behind some polarization
-rotators~\cite{dai2011}. Physical metrology measures the profile directly but slowly: cross-sectional transmission
+rotators~\cite{dai2011}. This coupling is known; we use it here for metrology. Physical metrology measures the profile directly but slowly: cross-sectional transmission
 electron microscopy is destructive, AFM and scanning electron microscopy (SEM) are local~\cite{orji2018}, and 3D-AFM
 resolves vertical and undercut sidewalls with die-level
 reproducibility better than \qty{2}{\percent}~\cite{yoo2022}. Scatterometry is fast but model-based, and its inverse
@@ -82,26 +88,11 @@ it~\cite{henn2012}. These studies choose how to measure a given structure, not w
 
 \subsection{Contribution}
 
-Previous optical extraction leaves the sidewall angle out. Previous identifiability-driven metrology design chooses how
-to measure one fixed structure. Here we choose which waveguides to measure, and we show that the choice decides
-whether the angle is identifiable at all. Specifically:
 \begin{itemize}
-\item \textit{Strips are blind.} To first order, oxide-clad strips cannot separate the sidewall angle from the width:
-their mirror symmetry centers the wall-perturbation weight at mid-height, so a tilt acts exactly as a width change.
-Mode solutions confirm this.
-\item \textit{One rib is insufficient.} A rib from a separate etch leaves the angle unidentifiable (stage~C of
-Section~\ref{sec:theory}, \qty{1}{pm}, \qty{70}{nm} slab). Priors help only partly: \qty{25.2}{\degree} with realistic priors, \qty{5.0}{\degree} with the
-etch depth known to \qty{0.01}{nm} and \qty{1.25}{\degree} with the rib and strip angles tied to within
-\qty{1}{\degree}.
-\item \textit{Two widths restore identifiability.} Five strip and two rib structures with ring (and optional MZI)
-readout bound the angle at \qty{0.39}{\degree} with shared process parameters and \qty{1}{pm} resonance precision, and nonlinear fits of data from direct
-femwell solves reach 1.04 times the bound.
-\item \textit{Fabrication consistency is the practical limit.} Under local offsets of \qty{0.3}{nm}, \qty{0.3}{\degree}
-and \qty{0.1}{nm}, one copy of the set gives \qty{4.4}{\degree}, and 34 or 61 copies per structure return the bound to
-twice or 1.5 times its ideal value. Replication averages only random offsets. Smooth width-dependent offsets shared by
-strips and ribs can be fitted; offsets of the ribs relative to the strips and between the two rib widths must be known
-independently. We also give the placement and wavelength reference the set needs.
+\item We show why oxide-clad strips are blind to the sidewall angle at vertical walls, and how the angle signal grows
+with the tilt.
+\item We show that at real tilts, strip rings of several widths read in TE and TM determine the angle without a rib
+etch. Near vertical walls a set with two rib widths is needed instead.
+\item We give realistic limits, with wall shape, material dispersion, width-dependent trends and local variation all
+unknown, and turn them into design advice: which rings, how many copies, and which readout precision matters.
 \end{itemize}
-
-An exhaustive search also finds larger sets with lower CRLBs. We report the best set of eight as a bound, beside its
-result on femwell data, and do not build the proposal on it.

@@ -1,0 +1,19 @@
+[2026-12-25 13:35:00] free RAM 10.7 GB, ~0.4 GB per worker -> 9 workers
+[2026-12-25 13:35:00] 144 tasks, 0 cached, 144 to run, 9 workers
+[2026-12-25 13:37:12] 25 solved, 115 queued, 4 in flight, 2.2 min elapsed, ~10 min left, free RAM 9.9 GB
+[2026-12-25 13:37:33] 50 solved, 88 queued, 6 in flight, 2.5 min elapsed, ~4 min left, free RAM 8.7 GB
+[2026-12-25 13:37:50] FAILED r12|rib|TE|300|50|a0=10|foot20|+2.0000: MemoryError()
+[2026-12-25 13:37:50] FAILED r12|rib|TE|300|50|a0=10|round20|+2.0000: RuntimeError('SUPERLU_MALLOC fails for buf in intCalloc() at line 173 in file ../scipy/sparse/linalg/_dsolve/SuperLU/SRC/memory.c\n')
+[2026-12-25 13:37:50] FAILED r12|rib|TE|500|50|a0=10|bow|+2.0000: MemoryError()
+[2026-12-25 13:37:50] FAILED r12|rib|TE|500|50|a0=10|bow|-2.0000: MemoryError()
+[2026-12-25 13:38:04] 75 solved, 58 queued, 7 in flight, 3.1 min elapsed, ~2 min left, free RAM 12.5 GB
+[2026-12-25 13:38:21] 100 solved, 32 queued, 8 in flight, 3.3 min elapsed, ~1 min left, free RAM 11.8 GB
+[2026-12-25 13:38:38] 125 solved, 8 queued, 7 in flight, 3.6 min elapsed, ~0 min left, free RAM 10.9 GB
+[2026-12-25 13:39:02] finished: 140 solved this run, 4 failed
+[2026-12-25 13:42:36] free RAM 10.3 GB, ~0.4 GB per worker -> 2 workers
+[2026-12-25 13:42:36] 144 tasks, 140 cached, 4 to run, 2 workers
+[2026-12-25 13:46:54] free RAM 11.4 GB, ~0.4 GB per worker -> 2 workers
+[2026-12-25 13:46:54] 144 tasks, 140 cached, 4 to run, 2 workers
+[2026-12-25 13:49:40] free RAM 15.5 GB, ~0.4 GB per worker -> 8 workers
+[2026-12-25 13:49:40] 144 tasks, 142 cached, 2 to run, 8 workers
+[2026-12-25 13:50:38] finished: 2 solved this run, 0 failed

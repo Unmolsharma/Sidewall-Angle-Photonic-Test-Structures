@@ -1,0 +1,30 @@
+{
+ "10": {
+  "standard": {
+   "shape known": 0.016315454119417,
+   "shape prior 2 nm": 0.31321212137078375,
+   "realistic, 1 copy": 0.8694491861003986,
+   "realistic, 10 copies": 0.4240298681743411
+  },
+  "half step": {
+   "shape known": 0.016327078828535346,
+   "shape prior 2 nm": 0.31294225961412847,
+   "realistic, 1 copy": 0.8683492123115948,
+   "realistic, 10 copies": 0.42349249796534805
+  }
+ },
+ "15": {
+  "standard": {
+   "shape known": 0.0098505406436659,
+   "shape prior 2 nm": 0.28943303428927686,
+   "realistic, 1 copy": 0.611770814917276,
+   "realistic, 10 copies": 0.3727313341753511
+  },
+  "half step": {
+   "shape known": 0.009860149616641438,
+   "shape prior 2 nm": 0.2887008163274555,
+   "realistic, 1 copy": 0.611540868806582,
+   "realistic, 10 copies": 0.37232924833919745
+  }
+ }
+}

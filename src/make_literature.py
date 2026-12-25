@@ -27,6 +27,13 @@ MANUAL = {
                         title='Temperature-dependent absolute refractive index measurements of synthetic fused silica',
                         venue='arXiv:0805.0091', year=2008, doi='10.48550/arXiv.0805.0091',
                         status='VERIFIED (full text read; quotes in results/final/CITATIONS.md)', topic='noise'),
+    'tian2021': dict(type='journal-article', authors=['Hao Tian', 'Junqiu Liu', 'Anat Siddharth', 'Rui Ning Wang', 'Terence Blésin', 'Jijun He', 'Tobias J. Kippenberg', 'Sunil A. Bhave'],
+                     title='Magnetic-free silicon nitride integrated optical isolator', venue='Nature Photonics', volume='15', issue='11', page='828-836', year=2021,
+                     doi='10.1038/s41566-021-00882-z', status='VERIFIED (Crossref record; arXiv:2104.01158 read for the sidewall-angle passage)', topic='sidewall'),
+    'mittal2022': dict(type='journal-article', authors=['Vinita Mittal', 'Krishna C. Balram'],
+                       title='Using electrical resistance asymmetries to infer the geometric shapes of foundry patterned nanophotonic structures',
+                       venue='Optics Express', volume='30', issue='18', page='33288', year=2022, doi='10.1364/oe.460803',
+                       status='VERIFIED (Crossref record; arXiv:2204.03591 read)', topic='sidewall'),
     # The DOI 10.6028/NIST.SP.260-137 resolves to the 1998 SP for the original SRM 2519 (1530-1560 nm), not to SRM 2519a, so
     # the 2519a certificate itself (the source of every value we quote) is cited instead (checked 2026-11-16).
     'nist2519a': dict(type='report', authors=['{{National Institute of Standards and Technology}}'],
@@ -99,19 +106,19 @@ A = {
                     'wafer- and die-scale resonance spread; TE/TM extraction of width and thickness',
                     'Gives the scale against which a 711 pm/deg angle error can be compared; extraction again without the angle.'),
     'zhang2024': ('Extracts n_eff and n_g of SOI rib waveguides (450 x 200 nm, 70 nm slab) from two racetrack rings of different perimeter, '
-                  'with ~1e-3 uncertainty, and estimates the cross-section, which agrees with STEM.',
+                  'with ~1e-3 uncertainty, and estimates width, height, slab and sidewall angle of one design (75.6 deg, within 0.8 deg of STEM). Fab data in the paper: 75-85 deg.',
                   'rib-waveguide index extraction with two racetracks; cross-section check against STEM',
-                  'A rib with a slab, as in our proposal, but the angle is not extracted.'),
+                  'Estimates the angle of a rib optically, without an uncertainty for it. We ask when the data alone determine the angle, and with strips only.'),
     'lu2017': ('Extracts waveguide width and height with sub-nanometre accuracy from racetrack resonators, maps their wafer statistics, and '
                'feeds spatially correlated variations into a layout-aware Monte Carlo circuit simulation.',
                'racetrack-based width/height extraction; correlated variability models',
-               'One of the closest: extraction from resonators assuming the structures share the extracted parameters. We show the angle is invisible to such strips and quantify how the shared-parameter assumption limits an angle extraction.'),
+               'One of the closest: extraction from resonators assuming the structures share the extracted parameters. We show when such strips can see the angle and quantify how the shared-parameter assumption limits an angle extraction.'),
     'nrc2026': ('Patent application: determines waveguide geometry from multiple consecutive resonances of one ring of known cavity length by '
                 'constrained regression. Its background states that methods using several devices must assume they share the same width '
                 'and thickness variations, which "is recognized as often not satisfied", and it treats a non-negligible sidewall angle as '
                 'an input to the index model.',
                 'single-ring geometry extraction; the shared-variation assumption stated as a known weakness',
-                'Closest to our finding on local variation: it avoids multi-device fitting for the same reason our variation analysis exposes. It does not extract the angle.'),
+                'Closest to our finding on local variation: it avoids multi-device fitting for the same reason our variation analysis exposes. It takes the angle as an input.'),
     'xing2023': ('Extracts a granular map of line width and thickness on a silicon photonics wafer and separates layout- and '
                  'location-dependent systematic variation from random variation with a hierarchical model; systematic contributions dominate '
                  'and die-scale line-width variation correlates with pattern density.',
@@ -149,7 +156,13 @@ A = {
     'dai2015': ('Analyses mode hybridization in tapered SOI nanowires with angled sidewalls: the TM fundamental mode converts to '
                 'higher-order TE modes along a taper, with a conversion ratio that can approach 100% for an adiabatic taper.',
                 'the optical effect of a non-vertical sidewall (vertical asymmetry, mode hybridization)',
-                'Shows that the angle acts through the vertical asymmetry it creates; a symmetric strip has none, which is why strips cannot see it to first order.'),
+                'Shows that the angle acts through the vertical asymmetry it creates; a strip with vertical walls has none, which is why strips are blind there and not at a tilt.'),
+    'tian2021': ('Silicon nitride isolator driven by acoustic waves between TE and TM ring modes. Compares the TE/TM difference in free '
+                 'spectral range with simulations against sidewall angle; the angle itself comes from SEM.',
+                 'TE/TM mode spectra related to sidewall angle in rings',
+                 'Closest use of TE/TM ring spectra together with the sidewall angle; the angle is an input there, not a result.'),
+    'mittal2022': ('Infers shapes of foundry-patterned silicon structures from electrical resistance, checked against cross-sections; little sensitivity to the angle.',
+                   'non-optical estimate of etch depth and sidewall angle', 'Alternative route to the profile.'),
     'yoo2022': ('Measures sidewall roughness of vertical and undercut structures with 3D-AFM, with die-level reproducibility better than 2% '
                 'relative standard deviation over 13 dies.',
                 'physical sidewall metrology (3D-AFM) and its throughput',
@@ -299,9 +312,8 @@ def main():
     for k in CLOSEST:
         if k in ok:
             L.append(f'- **{k}**: {cite(ok[k])}. *How ours differs:* {A[k][2]}')
-    L += ['', 'All five extract width, thickness (and, in Butt et al., material indices) from rings or interferometers and hold the '
-          'sidewall angle at an assumed value or leave it out. None asks whether the angle is identifiable, which structures make it '
-          'identifiable, or how the shared-parameter assumption limits it; those are the questions of this paper.', '']
+    L += ['', 'All five extract width and thickness (Butt et al. also material indices) from rings or interferometers. Zhang et al. also estimate the '
+          'sidewall angle of one rib; the others hold it at an assumed value or leave it out.', '']
     for t, title in TOPICS:
         L += [f'## {title}', '']
         for k, v in ok.items():

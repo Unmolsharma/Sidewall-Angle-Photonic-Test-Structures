@@ -1,0 +1,422 @@
+{
+ "5": {
+  "1": {
+   "3": {
+    "bound": 2.14818975368516,
+    "set": [
+     "strip_TE_400",
+     "strip_TM_400",
+     "strip_TM_600"
+    ]
+   },
+   "4": {
+    "bound": 1.7274617383228879,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_600"
+    ]
+   },
+   "5": {
+    "bound": 1.6362072535125483,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "6": {
+    "bound": 1.5931368409642286,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "7": {
+    "bound": 1.5663200644283366,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "8": {
+    "bound": 1.5503918349139012,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_600"
+    ]
+   },
+   "9": {
+    "bound": 1.537321236058579,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_550",
+     "strip_TM_600"
+    ]
+   },
+   "10": {
+    "bound": 1.5270126165080862,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_500",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_550",
+     "strip_TM_600"
+    ]
+   }
+  },
+  "10": {
+   "3": {
+    "bound": 0.9645584368193915,
+    "set": [
+     "strip_TE_400",
+     "strip_TM_400",
+     "strip_TM_600"
+    ]
+   },
+   "4": {
+    "bound": 0.6374348098850128,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_600"
+    ]
+   },
+   "5": {
+    "bound": 0.6109948911952235,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "6": {
+    "bound": 0.5994450862933586,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "7": {
+    "bound": 0.5928311217150656,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "8": {
+    "bound": 0.588656056261676,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_550",
+     "strip_TM_600"
+    ]
+   },
+   "9": {
+    "bound": 0.5846301333715177,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_550",
+     "strip_TM_600"
+    ]
+   },
+   "10": {
+    "bound": 0.5818106559062103,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_500",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_550",
+     "strip_TM_600"
+    ]
+   }
+  },
+  "ten strips + two ribs": {
+   "1": 1.405754824948277,
+   "10": 0.5550856787025159,
+   "30": 0.41759951265591155
+  },
+  "TM only": {
+   "1": 3.513225135908,
+   "10": 1.193063644786126,
+   "30": 0.7828350855083085
+  },
+  "no 600 nm strips": {
+   "1": 2.5075442950774995,
+   "10": 0.9030973300740602,
+   "30": 0.6050134208103614
+  },
+  "no TM 400": {
+   "1": 1.6842521057926927,
+   "10": 0.642589486960152,
+   "30": 0.4671008129680973
+  }
+ },
+ "2": {
+  "1": {
+   "3": {
+    "bound": 4.310542176317023,
+    "set": [
+     "strip_TE_400",
+     "strip_TM_400",
+     "strip_TM_600"
+    ]
+   },
+   "4": {
+    "bound": 3.624644196385239,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_600"
+    ]
+   },
+   "5": {
+    "bound": 3.388308096313641,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "6": {
+    "bound": 3.301349788945583,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "7": {
+    "bound": 3.2515504847701227,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "8": {
+    "bound": 3.2093937399994656,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_600"
+    ]
+   },
+   "9": {
+    "bound": 3.189328171350111,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_500",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_600"
+    ]
+   },
+   "10": {
+    "bound": 3.179759234501747,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_500",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_550",
+     "strip_TM_600"
+    ]
+   }
+  },
+  "10": {
+   "3": {
+    "bound": 1.719242853282128,
+    "set": [
+     "strip_TE_600",
+     "strip_TM_500",
+     "strip_TM_600"
+    ]
+   },
+   "4": {
+    "bound": 1.2066336335301988,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_600"
+    ]
+   },
+   "5": {
+    "bound": 1.133017280718535,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "6": {
+    "bound": 1.1016835860000906,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "7": {
+    "bound": 1.0865157658491817,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_600"
+    ]
+   },
+   "8": {
+    "bound": 1.073958401320554,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_600"
+    ]
+   },
+   "9": {
+    "bound": 1.067386417552558,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_500",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_600"
+    ]
+   },
+   "10": {
+    "bound": 1.0646635517156005,
+    "set": [
+     "strip_TE_400",
+     "strip_TE_450",
+     "strip_TE_500",
+     "strip_TE_550",
+     "strip_TE_600",
+     "strip_TM_400",
+     "strip_TM_450",
+     "strip_TM_500",
+     "strip_TM_550",
+     "strip_TM_600"
+    ]
+   }
+  },
+  "ten strips + two ribs": {
+   "1": 2.6011783016027175,
+   "10": 0.9367936699229088,
+   "30": 0.616558740743596
+  },
+  "TM only": {
+   "1": 6.1763936604973155,
+   "10": 2.046583329088988,
+   "30": 1.276810484303444
+  },
+  "no 600 nm strips": {
+   "1": 6.491784553800959,
+   "10": 2.129388128593542,
+   "30": 1.2756207661025079
+  },
+  "no TM 400": {
+   "1": 3.485925434008883,
+   "10": 1.1712797187081414,
+   "30": 0.7417294799455326
+  }
+ }
+}

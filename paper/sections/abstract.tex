@@ -1,17 +1,15 @@
 \begin{abstract}
 Silicon photonic devices work by interference, so nanometer-scale errors in the waveguide cross-section shift their
-behavior. Foundries monitor waveguide width and thickness with optical test structures such as ring resonators, but
-assume the sidewall angle rather than measure it. We show that in an oxide-clad strip, mirror symmetry makes a wall
-tilt equivalent, to first order, to a width change, so no set of strip structures can determine the angle. An
-unmeasured \qty{1}{\degree} tilt is absorbed silently into the fitted width, yet shifts the predicted resonance of a
-rib device on the same chip by about \qty{711}{pm}. A partially etched rib breaks the symmetry, but a single rib cannot
-recover the angle, because its separate etch introduces its own depth and angle; two widths of the same rib can. Using
-finite-element mode solutions, Fisher information and nonlinear fits, we find that strip rings plus two rib widths
-bound the angle to \qty{0.39}{\degree} at \qty{1}{pm} resonance precision when all structures share process
-parameters. Fabrication consistency is the practical limit: under realistic local variation (\qty{0.3}{nm},
-\qty{0.3}{\degree} and \qty{0.1}{nm} in width, angle and thickness), one copy gives \qty{4.4}{\degree}, and 34 or 61
-copies per structure return the bound to twice or 1.5 times its ideal value. Offsets between structure types must be
-known independently.
+behavior. Foundries monitor width and thickness with optical test structures such as ring resonators, but usually assume the
+sidewall angle. We ask when ordinary strip rings can measure it. The angle is hidden from oxide-clad
+strips only when the walls are vertical. Mirror symmetry makes the mode index an even function of the angle, so the
+angle signal grows with the tilt. At the tilts that real etches
+leave, strip rings of several widths, read in both polarizations, determine the angle without a rib etch. Finite-element
+simulations and Fisher information give an ideal straight-wall bound of
+\qty{0.03}{\degree} at a \qty{5}{\degree} tilt. With unknown wall shape, material dispersion and local variation, the
+realistic fitted error is \qty{1.9}{\degree} for one copy and \qty{0.6}{\degree} for ten. Near \qty{2}{\degree} one copy is not
+useful, and near vertical walls two rib widths are needed instead. The practical limits are local variation, wall shape
+and the precision of the group index. All results are simulations.
 \end{abstract}
 
 \begin{IEEEkeywords}

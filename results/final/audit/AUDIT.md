@@ -29,6 +29,7 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 | 10.1016/0025-5564(70 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1017/CBO9781316084168 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1021/acsphotonics.2c01194 | UNVERIFIED | src/literature_verify.py |  |
+| 10.1038/s41566-021-00882-z | UNVERIFIED | src/make_literature.py |  |
 | 10.1038/s41928-018-0150-9 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1063/1.2062993 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1063/5.0173914 | UNVERIFIED | src/literature_verify.py |  |
@@ -59,6 +60,7 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 | 10.1364/PRJ.6.001008 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, src/citations_extract.py | xing2018: VERIFIED (full text read, all 13 pages; page numbers are PDF pages, journal page = PDF page + 1007) |
 | 10.1364/oe.18.023598 | UNVERIFIED | results/final/HEADLINE_NUMBERS.md |  |
 | 10.1364/oe.25.009712 | UNVERIFIED | results/final/HEADLINE_NUMBERS.md |  |
+| 10.1364/oe.460803 | UNVERIFIED | src/make_literature.py |  |
 | 10.1364/ofc.2014.th2a.37 | UNVERIFIED | results/final/HEADLINE_NUMBERS.md |  |
 | 10.1515/nanoph-2013-0013 | UNVERIFIED | src/literature_verify.py |  |
 | 10.21105/joss.02369 | UNVERIFIED | src/literature_verify.py |  |
@@ -71,7 +73,8 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 | 10.5772/intechopen.1011647 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, src/citations_extract.py | jiao_pikus2025: VERIFIED (HTML page read by a fetch agent, Section 2.3 quoted verbatim); values are the authors' own EIM |
 | 10.6028/NIST.SP.260-137 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, src/citations_extract.py | nist2519a: VERIFIED (NIST certificate and SP 260-137 read; page numbers are certificate pages) |
 | arXiv:0805.0091 | VERIFIED | results/etchdepth_femwell/SUMMARY.md, results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md | leviton2008: VERIFIED (full text read; page numbers are PDF pages) |
-| arXiv:2204.03591 | UNVERIFIED | src/literature_verify.py |  |
+| arXiv:2104.01158 | UNVERIFIED | src/make_literature.py |  |
+| arXiv:2204.03591 | UNVERIFIED | src/literature_verify.py, src/make_literature.py |  |
 | arXiv:2306.15643 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, results/montecarlo/HEADLINE_NUMBERS.md | janz2023: VERIFIED (full text read) |
 | arXiv:2504.12133 | UNVERIFIED | src/literature_verify.py |  |
 | arXiv:physics/0606168 | VERIFIED | results/etchdepth_femwell/SUMMARY.md, results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md | frey2006: VERIFIED (full text read; page numbers are PDF pages) |
@@ -110,6 +113,49 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 - `results/final/HEADLINE_NUMBERS.md`: | 0.4, 1.5 | Largest location-dependent thickness difference on the two dies (nm) | CITED | Yufei Xing et al., "Accurate extraction of fabricated geom
 - `results/final/HEADLINE_NUMBERS.md`: | qualitative | chrostowski2014: spatially correlated variation, no correlation length quoted | CITED | L. Chrostowski et al., "Impact of Fabrication 
 - `results/final/HEADLINE_NUMBERS.md`: | qualitative | lu2017: spatially correlated variation, no correlation length quoted | CITED | Zeqin Lu et al., "Performance prediction for silicon ph
+- `results/final_checks/PAPER_NUMBERS.md`: | 10.0322 | rib of Zhang et al., TE, angle +5 deg: width_nm | `results/final_checks/data/zhang.json` | `0 : hide : +5 : width_nm` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.0770431 | rib of Zhang et al., TE, angle +5 deg: height_nm | `results/final_checks/data/zhang.json` | `0 : hide : +5 : height_nm` |
+- `results/final_checks/PAPER_NUMBERS.md`: | -0.138504 | rib of Zhang et al., TE, angle +5 deg: slab_nm | `results/final_checks/data/zhang.json` | `0 : hide : +5 : slab_nm` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 4.2439e-08 | rib of Zhang et al., TE, angle +5 deg: max_dn | `results/final_checks/data/zhang.json` | `0 : hide : +5 : max_dn` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.0128353 | rib of Zhang et al., TE, angle +5 deg: max_dn_if_not_refitted | `results/final_checks/data/zhang.json` | `0 : hide : +5 : max_dn_if_not_
+- `results/final_checks/PAPER_NUMBERS.md`: | -9.75553 | rib of Zhang et al., TE, angle -5 deg: width_nm | `results/final_checks/data/zhang.json` | `0 : hide : -5 : width_nm` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.0228001 | rib of Zhang et al., TE, angle -5 deg: height_nm | `results/final_checks/data/zhang.json` | `0 : hide : -5 : height_nm` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.109492 | rib of Zhang et al., TE, angle -5 deg: slab_nm | `results/final_checks/data/zhang.json` | `0 : hide : -5 : slab_nm` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 4.69986e-08 | rib of Zhang et al., TE, angle -5 deg: max_dn | `results/final_checks/data/zhang.json` | `0 : hide : -5 : max_dn` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.0119377 | rib of Zhang et al., TE, angle -5 deg: max_dn_if_not_refitted | `results/final_checks/data/zhang.json` | `0 : hide : -5 : max_dn_if_not_
+- `results/final_checks/PAPER_NUMBERS.md`: | 1.97749 | rib of Zhang et al., TE, angle +1 deg: width_nm | `results/final_checks/data/zhang.json` | `0 : hide : +1 : width_nm` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.00683374 | rib of Zhang et al., TE, angle +1 deg: height_nm | `results/final_checks/data/zhang.json` | `0 : hide : +1 : height_nm` |
+- `results/final_checks/PAPER_NUMBERS.md`: | -0.0252859 | rib of Zhang et al., TE, angle +1 deg: slab_nm | `results/final_checks/data/zhang.json` | `0 : hide : +1 : slab_nm` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 5.8332e-08 | rib of Zhang et al., TE, angle +1 deg: max_dn | `results/final_checks/data/zhang.json` | `0 : hide : +1 : max_dn` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.00248578 | rib of Zhang et al., TE, angle +1 deg: max_dn_if_not_refitted | `results/final_checks/data/zhang.json` | `0 : hide : +1 : max_dn_if_not
+- `results/final_checks/PAPER_NUMBERS.md`: | 2.38542 | rib of Zhang et al., TE: n_eff of TE at 1550 nm | `results/final_checks/data/zhang.json` | `0 : n_1550 : TE` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 9393.15 | rib of Zhang et al., TE: angle error (deg) for an n_eff error of 2.75e-06 | `results/final_checks/data/zhang.json` | `0 : sigma_a_deg : 2.
+- `results/final_checks/PAPER_NUMBERS.md`: | 37572.6 | rib of Zhang et al., TE: angle error (deg) for an n_eff error of 1.1e-05 | `results/final_checks/data/zhang.json` | `0 : sigma_a_deg : 1.1
+- `results/final_checks/PAPER_NUMBERS.md`: | 4.78197e+06 | rib of Zhang et al., TE: angle error (deg) for an n_eff error of 0.0014 | `results/final_checks/data/zhang.json` | `0 : sigma_a_deg : 
+- `results/final_checks/PAPER_NUMBERS.md`: | 10.0099 | rib of Zhang et al., TE, material dispersion, angle +5 deg: width_nm | `results/final_checks/data/zhang.json` | `1 : hide : +5 : width_nm`
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.0784418 | rib of Zhang et al., TE, material dispersion, angle +5 deg: height_nm | `results/final_checks/data/zhang.json` | `1 : hide : +5 : height
+- `results/final_checks/PAPER_NUMBERS.md`: | -0.130928 | rib of Zhang et al., TE, material dispersion, angle +5 deg: slab_nm | `results/final_checks/data/zhang.json` | `1 : hide : +5 : slab_nm`
+- `results/final_checks/PAPER_NUMBERS.md`: | 4.1653e-08 | rib of Zhang et al., TE, material dispersion, angle +5 deg: max_dn | `results/final_checks/data/zhang.json` | `1 : hide : +5 : max_dn` 
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.0128309 | rib of Zhang et al., TE, material dispersion, angle +5 deg: max_dn_if_not_refitted | `results/final_checks/data/zhang.json` | `1 : hide 
+- `results/final_checks/PAPER_NUMBERS.md`: | -9.73224 | rib of Zhang et al., TE, material dispersion, angle -5 deg: width_nm | `results/final_checks/data/zhang.json` | `1 : hide : -5 : width_nm
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.0208911 | rib of Zhang et al., TE, material dispersion, angle -5 deg: height_nm | `results/final_checks/data/zhang.json` | `1 : hide : -5 : height
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.101434 | rib of Zhang et al., TE, material dispersion, angle -5 deg: slab_nm | `results/final_checks/data/zhang.json` | `1 : hide : -5 : slab_nm` 
+- `results/final_checks/PAPER_NUMBERS.md`: | 4.64686e-08 | rib of Zhang et al., TE, material dispersion, angle -5 deg: max_dn | `results/final_checks/data/zhang.json` | `1 : hide : -5 : max_dn`
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.0119342 | rib of Zhang et al., TE, material dispersion, angle -5 deg: max_dn_if_not_refitted | `results/final_checks/data/zhang.json` | `1 : hide 
+- `results/final_checks/PAPER_NUMBERS.md`: | 1.97296 | rib of Zhang et al., TE, material dispersion, angle +1 deg: width_nm | `results/final_checks/data/zhang.json` | `1 : hide : +1 : width_nm`
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.007152 | rib of Zhang et al., TE, material dispersion, angle +1 deg: height_nm | `results/final_checks/data/zhang.json` | `1 : hide : +1 : height_
+- `results/final_checks/PAPER_NUMBERS.md`: | -0.0237349 | rib of Zhang et al., TE, material dispersion, angle +1 deg: slab_nm | `results/final_checks/data/zhang.json` | `1 : hide : +1 : slab_nm
+- `results/final_checks/PAPER_NUMBERS.md`: | 5.85426e-08 | rib of Zhang et al., TE, material dispersion, angle +1 deg: max_dn | `results/final_checks/data/zhang.json` | `1 : hide : +1 : max_dn`
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.00248498 | rib of Zhang et al., TE, material dispersion, angle +1 deg: max_dn_if_not_refitted | `results/final_checks/data/zhang.json` | `1 : hide
+- `results/final_checks/PAPER_NUMBERS.md`: | 2.38542 | rib of Zhang et al., TE, material dispersion: n_eff of TE at 1550 nm | `results/final_checks/data/zhang.json` | `1 : n_1550 : TE` |
+- `results/final_checks/PAPER_NUMBERS.md`: | 8474.3 | rib of Zhang et al., TE, material dispersion: angle error (deg) for an n_eff error of 2.75e-06 | `results/final_checks/data/zhang.json` | `
+- `results/final_checks/PAPER_NUMBERS.md`: | 33897.2 | rib of Zhang et al., TE, material dispersion: angle error (deg) for an n_eff error of 1.1e-05 | `results/final_checks/data/zhang.json` | `
+- `results/final_checks/PAPER_NUMBERS.md`: | 4.31419e+06 | rib of Zhang et al., TE, material dispersion: angle error (deg) for an n_eff error of 0.0014 | `results/final_checks/data/zhang.json` 
+- `results/final_checks/PAPER_NUMBERS.md`: | 1.1e-5 1.0e-3 | fitting errors of Xing et al. 2018 | results/final/CITATIONS.md |
+- `results/final_checks/PAPER_NUMBERS.md`: | 1.4e-3 | n_eff error of Zhang et al. 2024 | full text read by U. Sharma |
+- `results/final_checks/PAPER_NUMBERS.md`: | 75.6 0.8 14.4 197.4 68.2 | rib and angle result of Zhang et al. 2024 (14.4 = 90 - 75.6) | full text read by U. Sharma |
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.37 0.26 0.5 | Xing et al. 2018: total errors, local thickness variation (nm) | results/final/CITATIONS.md |
+- `results/final_checks/PAPER_NUMBERS.md`: | 0.6 | Selvaraja et al. 2010: linewidth control (nm) | results/final/CITATIONS.md |
 - `results/montecarlo/HEADLINE_NUMBERS.md`: then demand about 1 mK temperature stability (Janz et al. quote ~80 pm/K) and derivatives accurate far
 - `results/montecarlo/SUMMARY.md`: - One verified source: Janz et al., arXiv:2306.15643, with 0.1 pm (laser repeatability) and 1 pm
 - `results/priors_search/SUMMARY.md`: | n_Si | 1e-3, 1e-4 | 1e-4 | **sourced for bulk crystalline Si:** absolute index uncertainty 8.67e-5 at 1.5 µm, 295 K (Frey, Leviton, Madison, Proc. S
@@ -117,6 +163,9 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 - `results/review/SUMMARY.md`: wafer = 8.014 nm; Jayatilleka et al. trimming to +-32 pm; Selvaraja et al. linewidth control 0.6 nm within chip,
 - `results/review/SUMMARY.md`: and not cited: the arXiv version of Klein et al. and an electrical sidewall-angle inference preprint (arXiv lookups
 - `results/review/SUMMARY.md`: Sources: width within-chip control better than 0.6 nm (Selvaraja et al., abstract); per-die std of width and thickness 1.26 and 0.30 nm and local maxi
+- `results/wall_shape/REPORT.md`: - **"None of these works extracts the sidewall angle" is probably wrong because of the paper's own reference zhang2024** (Opt. Express 32, 31375). Sea
+- `results/wall_shape/REPORT.md`: - **arXiv 2104.01158** (SiN isolator, Tian et al.) simulates the TE/TM FSR difference against sidewall angle and compares it with a measured 380 MHz, 
+- `results/wall_shape/REPORT.md`: - **Mittal and Balram** (Opt. Express 30, 33288, 2022) aim to infer etch depth and sidewall angle of silicon gratings from electrical resistance. They
 - `src/anisotropic_averaging.py`: What this module does (Farjadpour et al., Opt. Lett. 31, 2972 (2006);
 - `src/anisotropic_averaging.py`: Kottke et al., PRE 77, 036611 (2008); the Meep scheme):
 - `src/citations_extract.py`: venue='arXiv:physics/0606168 (to be published in Proc. SPIE 6273, per the arXiv comments)',
@@ -128,6 +177,7 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 - `src/citations_extract.py`: dict(item='Farjadpour et al., Opt. Lett. 31, 2972 (2006); Kottke et al., PRE 77, 036611 (2008); Fallahkhair & Li (2008)',
 - `src/crosscheck_fields.py`: weight along the wall. The weight is the standard boundary-perturbation integrand (Johnson et al., PRE 65,
 - `src/etchdepth_femwell_analysis.py`: DNDT_SI = 1.86e-4   # 1.87e-4 (1.5 um), 1.78e-4 (2.0 um): Frey, Leviton, Madison, Proc. SPIE 6273, 62732J (2006), Table 4
+- `src/final_checks_zhang.py`: Rib of Zhang et al. 2024 as given by the user: 461 nm wide at the slab top, 197.4 nm total height, 68.2 nm slab, walls
 - `src/make_headline_numbers.py`: f"{c['authors'].split(',')[0]} et al., \"{c['title']}\", {c['venue']}, DOI {c['doi']}, {where}: “{q['text']}” "
 - `src/make_headline_numbers.py`: f"{r['authors'][0]} et al., \"{r['title']}\", {r['venue']}, DOI {r['doi']}, abstract: “{pc['quote']}”{unit_note} "
 - `src/make_headline_numbers.py`: cited(sec, 'a few hundred microns', 'Separation below which Xing et al. call a variation local', 'xing2018', idx_of('definition of local variatio'))
@@ -137,12 +187,21 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 - `src/make_literature.py`: 'frey2006': dict(venue='Proc. SPIE, Optomechanical Technologies for Astronomy'),
 - `src/make_literature.py`: # Crossref: the preprint appeared as Opt. Express 32(1), 551 (issued 2023-12-19). The quoted values were read in arXiv v1.
 - `src/make_literature.py`: a = ', '.join(au[:6]) + (' et al.' if len(au) > 6 else '')
-- `src/make_literature.py`: L += ['', 'All five extract width, thickness (and, in Butt et al., material indices) from rings or interferometers and hold the '
+- `src/make_literature.py`: L += ['', 'All five extract width and thickness (Butt et al. also material indices) from rings or interferometers. Zhang et al. also estimate the '
 - `src/noise_sourced.py`: with lambda = 1.55 um, L = 100 um (the length already used for the MZI; also the ring length in Janz et al.)
 - `src/noise_sourcing.py`: 1. Baehr-Jones et al., "Reduced propagation loss in silicon strip and
 - `src/noise_sourcing.py`: slot waveguides coated by atomic layer deposition," Opt. Express 19,
 - `src/noise_sourcing.py`: with optical lithography and atomic layer deposition," Opt. Express
+- `src/paper_numbers.py`: d(f"rib of Zhang et al., {r['case']}, angle {a} deg: {k}", FC + 'zhang.json', i, 'hide', a, k)
+- `src/paper_numbers.py`: d(f"rib of Zhang et al., {r['case']}: n_eff of {p} at 1550 nm", FC + 'zhang.json', i, 'n_1550', p)
+- `src/paper_numbers.py`: d(f"rib of Zhang et al., {r['case']}: angle error (deg) for an n_eff error of {k}", FC + 'zhang.json', i, 'sigma_a_deg', k)
+- `src/paper_numbers.py`: ('1.1e-5 1.0e-3', 'fitting errors of Xing et al. 2018', 'results/final/CITATIONS.md'), ('1.4e-3', 'n_eff error of Zhang et al. 2024', 'full text read 
+- `src/paper_numbers.py`: ('75.6 0.8 14.4 197.4 68.2', 'rib and angle result of Zhang et al. 2024 (14.4 = 90 - 75.6)', 'full text read by U. Sharma'),
+- `src/paper_numbers.py`: ('0.37 0.26 0.5', 'Xing et al. 2018: total errors, local thickness variation (nm)', 'results/final/CITATIONS.md'), ('0.6', 'Selvaraja et al. 2010: lin
 - `src/perturbation_derivatives.py`: Formula (Johnson et al., PRE 65, 066611 (2002), moving dielectric boundaries in
 - `src/provenance_audit.py`: '10.48550/arXiv.2306.15643': 'Janz et al. 2023 (arXiv:2306.15643 v1): full text read on 2026-10-29; '
 - `src/provenance_audit.py`: ('n_Si prior 1e-4', 'realistic priors', 'ASSUMED; basis: bulk-Si uncertainty 8.67e-5 (Frey et al., '
 - `src/provenance_audit.py`: if re.search(r'et al\.|Opt\. Express|Proc\. SPIE|Photonics Research|J\. Lightwave', line):
+- `src/wall_shape_report.py`: - **"None of these works extracts the sidewall angle" is probably wrong because of the paper's own reference zhang2024** (Opt. Express 32, 31375). Sea
+- `src/wall_shape_report.py`: - **arXiv 2104.01158** (SiN isolator, Tian et al.) simulates the TE/TM FSR difference against sidewall angle and compares it with a measured 380 MHz, 
+- `src/wall_shape_report.py`: - **Mittal and Balram** (Opt. Express 30, 33288, 2022) aim to infer etch depth and sidewall angle of silicon gratings from electrical resistance. They
