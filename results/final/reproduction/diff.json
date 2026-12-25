@@ -7,7 +7,14 @@
   "results/corrected/data/sensitivity_db.json": "EMpy database of an earlier session (EMpy is not rerun); input of claims_checks.py",
   "results/corrected/data/step_check.csv": "EMpy step check of an earlier session; input of claims_checks.py",
   "results/femwell/data/sensitivity_db.json": "femwell database of an earlier session (femwell_postprocess.py also reads EMpy-era files); input of claims_checks.py",
-  "results/final/data/citations.json": "quotes extracted from the fetched PDFs, which are not in the repository (copyright)"
+  "results/final/data/citations.json": "quotes extracted from the fetched PDFs, which are not in the repository (copyright)",
+  "results/review/data/feasibility.json": "output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py",
+  "results/review/data/feasibility_ablation.json": "output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py",
+  "results/review/data/literature_records.json": "output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py",
+  "results/review/data/practical_context.json": "output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py",
+  "results/review/data/review_analyses.json": "output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py",
+  "results/review/data/surrogate_check.json": "output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py",
+  "results/review/data/systematic.json": "output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py"
  },
  "caches": [
   "results/femwell/cache/solves_r12.jsonl",
@@ -21,117 +28,112 @@
   {
    "cmd": "step_check_all.py",
    "exit": 0,
-   "seconds": 2.267022132873535
+   "seconds": 5.273646593093872
   },
   {
    "cmd": "SYM_SEARCH_SLABS=50,70,90,110,130,150 sym_search.py",
    "exit": 0,
-   "seconds": 123.73374915122986
+   "seconds": 183.9741702079773
   },
   {
    "cmd": "sym_search.py placeholder ../results/final/sym_search_placeholder/data",
    "exit": 0,
-   "seconds": 137.58093905448914
+   "seconds": 233.70018815994263
   },
   {
    "cmd": "sym_search.py 1pm ../results/final/sym_search_1pm/data",
    "exit": 0,
-   "seconds": 87.29323625564575
+   "seconds": 134.6420702934265
   },
   {
    "cmd": "strips_angle_info.py",
    "exit": 0,
-   "seconds": 16.8618483543396
+   "seconds": 73.32815909385681
   },
   {
    "cmd": "montecarlo.py plan",
    "exit": 0,
-   "seconds": 2.162273406982422
+   "seconds": 7.081932067871094
   },
   {
    "cmd": "montecarlo.py fit",
    "exit": 0,
-   "seconds": 2.1373467445373535
+   "seconds": 7.111643075942993
   },
   {
    "cmd": "montecarlo.py surrcheck",
    "exit": 0,
-   "seconds": 2.0589945316314697
+   "seconds": 6.362113952636719
   },
   {
    "cmd": "montecarlo.py mc",
    "exit": 0,
-   "seconds": 288.3213849067688
+   "seconds": 1277.1574482917786
   },
   {
    "cmd": "montecarlo.py mc1pm",
    "exit": 0,
-   "seconds": 1964.5169172286987
+   "seconds": 1098.7538120746613
   },
   {
    "cmd": "montecarlo.py valley",
    "exit": 0,
-   "seconds": 3.971473217010498
+   "seconds": 4.022533893585205
   },
   {
    "cmd": "montecarlo.py valley1pm",
    "exit": 0,
-   "seconds": 3.525728464126587
+   "seconds": 4.151444911956787
   },
   {
    "cmd": "robustness_rib300.py",
    "exit": 0,
-   "seconds": 117.58243083953857
+   "seconds": 67.86255669593811
   },
   {
    "cmd": "robustness_rib300.py 1pm",
    "exit": 0,
-   "seconds": 113.03215479850769
+   "seconds": 66.17570948600769
   },
   {
    "cmd": "noise_sourced.py",
    "exit": 0,
-   "seconds": 2.6417765617370605
+   "seconds": 3.2577006816864014
   },
   {
    "cmd": "crosscheck_fields.py",
    "exit": 0,
-   "seconds": 269.41428112983704
+   "seconds": 175.42100763320923
   },
   {
    "cmd": "crosschecks.py",
    "exit": 0,
-   "seconds": 2.661620616912842
+   "seconds": 2.446237087249756
   },
   {
    "cmd": "validation_checks.py",
    "exit": 0,
-   "seconds": 3.1129233837127686
+   "seconds": 3.856605291366577
   },
   {
    "cmd": "assumption_sensitivity.py",
    "exit": 0,
-   "seconds": 2.638463020324707
+   "seconds": 3.7099697589874268
   },
   {
    "cmd": "claims_checks.py",
    "exit": 0,
-   "seconds": 3.116508722305298
+   "seconds": 3.539741277694702
   },
   {
    "cmd": "record_environment.py",
    "exit": 0,
-   "seconds": 8.401484727859497
+   "seconds": 7.615537881851196
   },
   {
    "cmd": "make_headline_numbers.py",
-   "exit": 0,
-   "seconds": 2.3809738159179688
-  },
-  {
-   "cmd": "make_final_docs.py",
-   "exit": 0,
-   "seconds": 0.25832033157348633
+   "exit": 1,
+   "seconds": 0.3332552909851074
   }
  ],
  "files": [
@@ -372,13 +374,13 @@
   {
    "file": "results/final/data/crosscheck_fields.json",
    "n_numbers": 120,
-   "max_rel_diff": 1.5683852472568459e-13,
+   "max_rel_diff": 1.5973363784176584e-13,
    "result": "within tolerance"
   },
   {
    "file": "results/final/data/crosschecks.json",
    "n_numbers": 175,
-   "max_rel_diff": 4.1646564176113616e-11,
+   "max_rel_diff": 9.004063503741964e-12,
    "result": "within tolerance"
   },
   {
@@ -395,7 +397,7 @@
   },
   {
    "file": "results/final/HEADLINE_NUMBERS.md",
-   "n_numbers": 691,
+   "n_numbers": 7224,
    "max_rel_diff": 0.0,
    "result": "identical"
   },
@@ -2579,7 +2581,7 @@
  "n_within_tol": 2,
  "n_differ": 2,
  "n_missing": 0,
- "minutes": 52.8613335053126,
+ "minutes": 0.1250518004099528,
  "sampling_notes": [
   {
    "file": "results/montecarlo/data/strips_info.json",

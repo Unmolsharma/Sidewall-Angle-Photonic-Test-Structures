@@ -139,6 +139,10 @@ reference was added.
 - Paths updated in all code, docs and generated path labels; logs and raw data keep the paths current when they
   were written. `make_headline_numbers.py` now follows renames when it looks up each source file's commit, and
   `reproduce_all.py` and `record_environment.py` read the femwell interpreter from `FEMWELL_PYTHON`.
+- Full clean reproduction rerun on the new layout (`src/reproduce_all.py`, 56 min): 46 files compared, 42 identical,
+  2 within 1e-9, 2 differing (the same `strips_info` files as before), 0 missing. The run exposed an older gap: the
+  `results/review/data/*.json` inputs of `make_headline_numbers.py` were never copied into the clean tree. They are now
+  declared frozen inputs, and the last two steps were completed in the same tree (`results/final/reproduction/steps.log`).
 
 ---
 

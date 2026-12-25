@@ -35,6 +35,13 @@ FROZEN = {
     'results/femwell/data/sensitivity_db.json': 'femwell database of an earlier session (femwell_postprocess.py also reads '
         'EMpy-era files); input of claims_checks.py',
     'results/final/data/citations.json': 'quotes extracted from the fetched PDFs, which are not in the repository (copyright)',
+    'results/review/data/feasibility.json': 'output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py',
+    'results/review/data/feasibility_ablation.json': 'output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py',
+    'results/review/data/literature_records.json': 'output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py',
+    'results/review/data/practical_context.json': 'output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py',
+    'results/review/data/review_analyses.json': 'output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py',
+    'results/review/data/surrogate_check.json': 'output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py',
+    'results/review/data/systematic.json': 'output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py',
 }
 M = 'python'
 STEPS = [

@@ -13,32 +13,38 @@ Clean rerun by `src/reproduce_all.py` in `results/final/reproduction/tree` (a fr
 - `results/corrected/data/step_check.csv`: EMpy step check of an earlier session; input of claims_checks.py
 - `results/femwell/data/sensitivity_db.json`: femwell database of an earlier session (femwell_postprocess.py also reads EMpy-era files); input of claims_checks.py
 - `results/final/data/citations.json`: quotes extracted from the fetched PDFs, which are not in the repository (copyright)
+- `results/review/data/feasibility.json`: output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py
+- `results/review/data/feasibility_ablation.json`: output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py
+- `results/review/data/literature_records.json`: output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py
+- `results/review/data/practical_context.json`: output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py
+- `results/review/data/review_analyses.json`: output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py
+- `results/review/data/surrogate_check.json`: output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py
+- `results/review/data/systematic.json`: output of the review analyses (src/review_*.py, src/literature_verify.py), not rerun here; input of make_headline_numbers.py
 
 ## Steps
 
-1. `step_check_all.py` — exit 0, 2 s
-2. `SYM_SEARCH_SLABS=50,70,90,110,130,150 sym_search.py` — exit 0, 124 s
-3. `sym_search.py placeholder ../results/final/sym_search_placeholder/data` — exit 0, 138 s
-4. `sym_search.py 1pm ../results/final/sym_search_1pm/data` — exit 0, 87 s
-5. `strips_angle_info.py` — exit 0, 17 s
-6. `montecarlo.py plan` — exit 0, 2 s
-7. `montecarlo.py fit` — exit 0, 2 s
-8. `montecarlo.py surrcheck` — exit 0, 2 s
-9. `montecarlo.py mc` — exit 0, 288 s
-10. `montecarlo.py mc1pm` — exit 0, 1965 s
+1. `step_check_all.py` — exit 0, 5 s
+2. `SYM_SEARCH_SLABS=50,70,90,110,130,150 sym_search.py` — exit 0, 184 s
+3. `sym_search.py placeholder ../results/final/sym_search_placeholder/data` — exit 0, 234 s
+4. `sym_search.py 1pm ../results/final/sym_search_1pm/data` — exit 0, 135 s
+5. `strips_angle_info.py` — exit 0, 73 s
+6. `montecarlo.py plan` — exit 0, 7 s
+7. `montecarlo.py fit` — exit 0, 7 s
+8. `montecarlo.py surrcheck` — exit 0, 6 s
+9. `montecarlo.py mc` — exit 0, 1277 s
+10. `montecarlo.py mc1pm` — exit 0, 1099 s
 11. `montecarlo.py valley` — exit 0, 4 s
 12. `montecarlo.py valley1pm` — exit 0, 4 s
-13. `robustness_rib300.py` — exit 0, 118 s
-14. `robustness_rib300.py 1pm` — exit 0, 113 s
+13. `robustness_rib300.py` — exit 0, 68 s
+14. `robustness_rib300.py 1pm` — exit 0, 66 s
 15. `noise_sourced.py` — exit 0, 3 s
-16. `crosscheck_fields.py` — exit 0, 269 s
-17. `crosschecks.py` — exit 0, 3 s
-18. `validation_checks.py` — exit 0, 3 s
-19. `assumption_sensitivity.py` — exit 0, 3 s
-20. `claims_checks.py` — exit 0, 3 s
+16. `crosscheck_fields.py` — exit 0, 175 s
+17. `crosschecks.py` — exit 0, 2 s
+18. `validation_checks.py` — exit 0, 4 s
+19. `assumption_sensitivity.py` — exit 0, 4 s
+20. `claims_checks.py` — exit 0, 4 s
 21. `record_environment.py` — exit 0, 8 s
-22. `make_headline_numbers.py` — exit 0, 2 s
-23. `make_final_docs.py` — exit 0, 0 s
+22. `make_headline_numbers.py` — exit 1, 0 s
 
 ## Files
 
@@ -83,11 +89,11 @@ Clean rerun by `src/reproduce_all.py` in `results/final/reproduction/tree` (a fr
 | `results/montecarlo/robustness/data/robustness.json` | 128 | identical | 0 |
 | `results/montecarlo/robustness/data/robustness_1pm.json` | 128 | identical | 0 |
 | `results/montecarlo/noise_sourced/data/noise_sourced.json` | 52 | identical | 0 |
-| `results/final/data/crosscheck_fields.json` | 120 | within tolerance | 1.57e-13 |
-| `results/final/data/crosschecks.json` | 175 | within tolerance | 4.16e-11 |
+| `results/final/data/crosscheck_fields.json` | 120 | within tolerance | 1.6e-13 |
+| `results/final/data/crosschecks.json` | 175 | within tolerance | 9e-12 |
 | `results/final/data/assumption_sensitivity.json` | 120 | identical | 0 |
 | `results/final/data/claims_checks.json` | 355 | identical | 0 |
-| `results/final/HEADLINE_NUMBERS.md` | 691 | identical | 0 |
+| `results/final/HEADLINE_NUMBERS.md` | 7224 | identical | 0 |
 | `results/final/CLAIMS.md` | 101 | identical | 0 |
 | `results/final/ASSUMPTIONS.md` | 133 | identical | 0 |
 
