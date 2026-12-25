@@ -38,7 +38,7 @@ Either the existing value means something else, or it is about 4× optimistic.
 - `src/etch_depth_fisher.py`: Steps 3–4 (Case A/B Fisher matrices, priors, structure sets,
   greedy E/A design, figures). **Written but deliberately not run.**
 - `src/etch_depth_diag_averaging.py`: the diagnostic below.
-- Outputs are in `results_etch_depth/data/`.
+- Outputs are in `results/etch_depth/data/`.
 
 Checks that passed:
 - n_g in the new module matches `fv.neff_ng` to 1.4e-11. That residual is ARPACK random-start

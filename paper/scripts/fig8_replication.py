@@ -2,7 +2,7 @@
 variation (two-width set), with the shared-parameter bound of one copy (and 1.5x, 2x) and the shared-parameter bound at the same N.
 Stage D, realistic priors, 1 pm, ring and MZI.
 
-Data: results_review/data/feasibility.json (replication.<set>.ring_mzi)."""
+Data: results/review/data/feasibility.json (replication.<set>.ring_mzi)."""
 import matplotlib.pyplot as plt
 from matplotlib.colors import to_rgb
 
@@ -16,7 +16,7 @@ def shade(c, f):
 
 def main():
     style.setup()
-    R = style.load('results_review/data/feasibility.json')
+    R = style.load('results/review/data/feasibility.json')
     fig, ax0 = plt.subplots(figsize=(style.SINGLE, 2.6))
     axes = [ax0]
     N = [1, 4, 16, 64, 256]

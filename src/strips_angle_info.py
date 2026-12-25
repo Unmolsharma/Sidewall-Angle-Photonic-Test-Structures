@@ -2,8 +2,8 @@
 Where does the strips-only sidewall-angle information come from, and how robust is it?
 
 Run from src/ (main environment):  python strips_angle_info.py
-Reads   femwell caches (via priors_search / etchdepth_femwell_analysis), results_priors_search/data/search.json
-Writes  results_montecarlo/data/strips_info.json, strips_info_perturbation.csv
+Reads   femwell caches (via priors_search / etchdepth_femwell_analysis), results/priors_search/data/search.json
+Writes  results/montecarlo/data/strips_info.json, strips_info_perturbation.csv
 
 Symmetry argument: an oxide-clad strip is mirror-symmetric about mid-height. A wall tilt about the bottom
 edge is a uniform wall shift of (t/2) tan(a) per side (identical to a width change of -t tan(a)) plus a
@@ -31,14 +31,14 @@ import etchdepth_femwell_analysis as ed
 import priors_search as ps
 
 REPO = ed.REPO
-OUT = os.path.join(REPO, 'results_montecarlo', 'data')
+OUT = os.path.join(REPO, 'results', 'montecarlo', 'data')
 R_EXACT = np.radians(1.0) / np.tan(np.radians(1.0))
 T_UM = 220.0  # nm
 NDRAW = 2000
 
 
 def sets_from_search():
-    S = json.load(open(os.path.join(REPO, 'results_priors_search', 'data', 'search.json')))
+    S = json.load(open(os.path.join(REPO, 'results', 'priors_search', 'data', 'search.json')))
     rm = lambda combo: [(u, ('ring', 'mzi')) for u in combo]
     strip5 = [f'strip_TE_{w}' for w in (400, 450, 500, 550, 600)]
     return {

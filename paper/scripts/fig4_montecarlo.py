@@ -5,7 +5,7 @@ realistic priors).
     fitted width vs fitted angle for case c (mc_valley_1pm.json) and t tan(theta) per degree (crosschecks.json).
 (b) Histograms of the fitted angle for case b and the best one-etch set (case a) with Gaussians of the CRLB width
     (crb_a_fd).
-Data: results_montecarlo/data/{mc_results_1pm.json, mc_fits_1pm.csv, mc_valley_1pm.json}."""
+Data: results/montecarlo/data/{mc_results_1pm.json, mc_fits_1pm.csv, mc_valley_1pm.json}."""
 import csv
 import os
 
@@ -17,11 +17,11 @@ import style
 
 def main():
     style.setup()
-    R = style.load('results_montecarlo/data/mc_results_1pm.json')
-    V = style.load('results_montecarlo/data/mc_valley_1pm.json')
-    slope = style.load('results_final/data/crosschecks.json')['width_angle_equivalence']['analytic_t_tan_ha_over_ha_nm_per_deg']
+    R = style.load('results/montecarlo/data/mc_results_1pm.json')
+    V = style.load('results/montecarlo/data/mc_valley_1pm.json')
+    slope = style.load('results/final/data/crosschecks.json')['width_angle_equivalence']['analytic_t_tan_ha_over_ha_nm_per_deg']
     fits = {}
-    with open(os.path.join(style.REPO, 'results_montecarlo/data/mc_fits_1pm.csv'), newline='') as f:
+    with open(os.path.join(style.REPO, 'results/montecarlo/data/mc_fits_1pm.csv'), newline='') as f:
         for r in csv.DictReader(f):
             if r['a_hat'] and r['hat_w']:
                 fits.setdefault(r['case'], []).append((float(r['a_hat']), float(r['hat_w']), r['status']))

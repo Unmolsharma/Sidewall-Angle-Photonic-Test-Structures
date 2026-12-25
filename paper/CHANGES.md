@@ -1,8 +1,152 @@
-# Final editing pass: changes
+# Pre-submission pass (2026-12-25): changes
+
+Baseline: commit `4cf4e55`. No result changed value. Every number in the LaTeX still traces to `results/final/`
+(paper audit: 480 numbers, 0 untraced). The count fell from 485 because five ring-only values were removed from
+Results (the slab paragraph now leads with the ring-and-MZI values, and the "1.08° for rings alone" duplicate of
+Appendix B is gone), and one was added (the "0.1 pm" in the Table II caption). One new derived number: 280 pm in
+Discussion VI-A, which is 0.39° × 711 pm/° = 277 pm rounded to two significant figures. It is an integer, so the audit
+does not check it.
+
+The old "Unresolved 1" (ring-and-MZI against ring-only headline numbers) is settled: the readout is a ring plus an
+optional MZI, the headline numbers are the ring-and-MZI values, and ring-only values remain only in Appendix A and as
+brief comparisons.
+
+## Front and back matter (`main.tex`)
+
+| Before | After |
+|---|---|
+| `Unmol~Sharma and David~[LAST NAME]` | `Unmol~Sharma and David~Hyde` |
+| Manuscript received [date]; revised [date]. | Preprint, December 2026. (Corresponding author: Unmol Sharma.) |
+| U. Sharma is with Vanderbilt University, Nashville, TN, USA (e-mail: [e-mail]). D. [LAST NAME] is with the SOL Lab, Vanderbilt University, Nashville, TN, USA (e-mail: [e-mail]). | Two footnotes: U. Sharma is with the Department of Electrical and Computer Engineering, Vanderbilt University, Nashville, TN 37235 USA (e-mail: unmol.sharma@vanderbilt.edu). / D. Hyde is with the Department of Computer Science, Vanderbilt University, Nashville, TN 37235 USA (e-mail: david.hyde.1@vanderbilt.edu). |
+| Acknowledgment: (placeholder) | The authors thank the members of the SOL Lab at Vanderbilt University for helpful discussions, and the developers of femwell [39], scikit-fem [40], NumPy and SciPy, on which the simulations in this work are built. (femwell and scikit-fem already had verified entries in `refs.bib`; NumPy and SciPy have none, so they are named without a citation.) |
+| …are available in the project's GitHub repository. | …are available at \url{https://github.com/Unmolsharma/Sidewall-Angle-Photonic-Test-Structures}. |
+
+All `\todo` notes are gone. Since none is left, the `\iffinal` switch and the todonotes package were removed rather
+than set to `\finaltrue`; the todonotes warning is gone with them.
+
+## Abstract (219 words)
+
+| Before | After |
+|---|---|
+| This is a consequence of symmetry. In an oxide-clad strip, a wall tilt is equivalent, to first order, to a width change, so no set of strip structures can determine the angle. | We show that in an oxide-clad strip, mirror symmetry makes a wall tilt equivalent, to first order, to a width change, so no set of strip structures can determine the angle. |
+
+The abstract uses none of CRLB, FEM, MZI, FSR, TE/TM, so it needs no abbreviation definitions.
+
+## Introduction
+
+| Before | After |
+|---|---|
+| …cross-sectional electron microscopy or atomic force microscopy at sampled sites | …atomic force microscopy (AFM) at sampled sites |
+| …of a low-order and a high-order MZI, mapped them… | …of a low-order and a high-order Mach–Zehnder interferometer (MZI), mapped them… (first use of MZI) |
+| …0.26 nm on an MPW die | …0.26 nm on a multi-project-wafer (MPW) die |
+| rings and microdisks read in TE and TM | rings and microdisks read in transverse-electric (TE) and transverse-magnetic (TM) polarization |
+| …checked against STEM | …checked against scanning transmission electron microscopy (used once, so spelled out) |
+| cross-sectional TEM is destructive, AFM and SEM are local | cross-sectional transmission electron microscopy is destructive, AFM and scanning electron microscopy (SEM) are local |
+| …angles of EUV scatterometry…; …limits of optical CD metrology… | …angles of extreme-ultraviolet scatterometry…; …limits of optical critical-dimension metrology… (each used once) |
+| *Two widths restore identifiability.* Five strip rings and two rib rings bound the angle at 0.39° with shared process parameters and a 1 pm readout, … | *Two widths restore identifiability.* Five strip and two rib structures with ring (and optional MZI) readout bound the angle at 0.39° with shared process parameters and 1 pm resonance precision, … |
+
+## Theory
+
+| Before | After |
+|---|---|
+| …read out by a ring resonator and, in some of the sets we compare, also by a Mach–Zehnder interferometer (MZI). | …read out by a ring resonator and, optionally, also by an MZI. (MZI now defined in the introduction) |
+| …the group index n_g through the free spectral range; | …through the free spectral range (FSR); (FSR appears in the next equation) |
+| Eqs. (5), (6) and text: wall height *h* | wall height *H* (*h* is also the derivative step throughout Methods, Results and the captions) |
+
+## Test structures (Section III-C)
+
+| Before | After |
+|---|---|
+| Adding an MZI to each ring changes the bound of the proposed set by about 1% (Appendix A), so we propose rings only. Several results below were computed with the MZI included, and we label them as such. | The proposed set reads each structure with a ring and, optionally, an MZI. Rings alone give nearly the same bound (Appendix A), and the MZI's small gain assumes that a broad fringe is located as precisely as a narrow resonance, which we cannot support from the literature. Results that include the MZI are labeled "ring and MZI". |
+
+## Results
+
+| Before | After |
+|---|---|
+| Table II caption: …MC: standard deviation of the fitted angle at 1 pm (ring and MZI), … The ring-only best set of eight has a different composition from the ring-and-MZI one; it is a numerical optimum and not proposed (Section V-C). | …Each structure is read by a ring and, optionally, an MZI; the 0.1 pm and MC columns are for ring and MZI. … MC: standard deviation of the fitted angle at 1 pm, … The best sets of eight differ in composition between the two readouts; they are numerical optima and not proposed (Section V-C). |
+| Fig. 1(c): …weight W along the right wall versus height above the pivot, normalized to its maximum, with the centroids… | …weight W along the right wall, normalized to its maximum, versus height above the pivot in units of the wall height H, with the centroids… |
+| Fig. 2 caption: R=(y_c−y_pivot)/(h/2) | R=(y_c−y_pivot)/(H/2) |
+| The two-width set consists of strip TE rings at the five widths plus ribs of 300 nm and 500 nm on a 50 nm slab. Read by rings alone it gives σθ = 0.393°; adding an MZI to each ring changes the bound by about 1%, to 0.389° (0.389–0.400° over steps), so we propose rings only (Appendix A). | …on a 50 nm slab, each structure read by a ring and, optionally, an MZI. With the MZI it gives σθ = 0.389° (0.389–0.400° over steps); rings alone give nearly the same bound (0.393°), and the MZI's small gain rests on an assumption about fringe location that we cannot support from the literature (Section III, Appendix A). |
+| For rings alone it is lowest at 50 nm (0.393°), rises slowly toward thinner slabs, to 0.408° at 40 nm and 0.420° at 30 nm, and rises quickly toward thicker ones, to 0.600° at 90 nm and 4.09° at 150 nm. With an MZI the values are within 1% of these (0.389°, 0.403°, 0.414°, 0.597° and 4.09°). 50 nm is the best of the slabs simulated (30–150 nm). | With ring and MZI it is lowest at 50 nm (0.389°), rises slowly toward thinner slabs, to 0.403° at 40 nm and 0.414° at 30 nm, and rises quickly toward thicker ones, to 0.597° at 90 nm and 4.09° at 150 nm; rings alone give values within 1% of these. The 50 nm slab is the best of those simulated (30–150 nm). (matches Fig. 4, which is ring and MZI; no sentence starts with a number) |
+| …raises the two-width bound from 0.39° to 1.07° (1.08° for rings alone). | …from 0.39° to 1.07°. (the ring-only value stays in Appendix B) |
+| Monte Carlo fits: To test whether an actual estimator reaches the linearized bound, we fitted simulated noisy data with the full nonlinear model, using polynomial surrogates of the femwell solutions as the forward model (Appendix D). The decisive test… | On surrogate data the nonlinear fits reach the bound (Table II, Appendix D). The decisive test… (the removed sentence repeated Methods IV-D almost word for word) |
+| …the root-mean-square bias gain is… | …the root-mean-square (RMS) bias gain is… (RMS is used in Appendix D) |
+| …linear or quadratic in (W − W̄)/100 nm… | …(w − w̄)/100 nm… (W is the wall weight; w is the width) |
+| κ = t tan 1° | κ = t tan(1°) (same form as elsewhere) |
+| 95% bootstrap interval (here and in Appendix D) | `\qty{95}{\percent}` (siunitx, same output) |
+
+Tables III and IV and Fig. 6 (generated by `paper/scripts/`): the local spreads were σ_w, σ_θ, σ_t, and σ_θ is also
+the CRLB on the angle (the y axis of the same figure). They are now σ_w^loc, σ_θ^loc, σ_t^loc, and the Table IV caption
+defines them. Table VI: correlation as exp(−r/ℓ) over a distance r, cell pitch a (was exp(−d/L) and s, which clashed
+with the etch depth d, the ring length L and the slab thickness s).
+
+## Discussion
+
+| Before | After |
+|---|---|
+| A bound of 0.39° (shared parameters, 1 pm) sounds coarse next to that, but a designer uses the predicted resonance of other devices, not the angle itself. In the ideal case of shared process parameters, the two-width set predicts a strip ring to 0.46 pm and a rib ring to 0.77 pm at a 1 pm readout (Section V-H), because the combination of angle, width and thickness that sets each resonance is far better determined than the angle. | An angle error of 0.39° (the shared-parameter bound at 1 pm) would alone correspond to about 280 pm in a rib resonance. The fitted angle, width and thickness errors are correlated, however, so the combination that sets a resonance is far better determined: in the ideal case of shared process parameters, the two-width set predicts a strip ring to 0.46 pm and a rib ring to 0.77 pm at a 1 pm readout (Section V-H). |
+| …would carry the two-width set: strip TE rings at five widths from 400 to 600 nm and rib rings 300 nm and 500 nm wide on a 50 nm slab. The rings would be read… | …strip TE waveguides at five widths from 400 to 600 nm and ribs 300 nm and 500 nm wide on a 50 nm slab, each read by a ring with an optional MZI. The rings would be read… |
+| …for example from a multi-project-wafer (MPW) run… | …from an MPW run… (defined in the introduction) |
+| …spatial correlation only as exp(−d/L)… | …exp(−r/ℓ)… |
+
+## Appendices
+
+| Before | After |
+|---|---|
+| A: The MZI gain therefore depends on locating a broad fringe as precisely as a narrow resonance, an assumption we cannot support from the literature, and we base the proposal on rings. Several results were computed with the MZI included, and we label them as such. | The MZI gain thus depends on locating a broad fringe as precisely as a narrow resonance, an assumption we cannot support from the literature. The proposed set therefore reads each structure with a ring and, optionally, an MZI: rings alone give nearly the same bound, and results that include the MZI are labeled as such. |
+| C: …lengths L of 0.05 to 5 mm and correlated the offsets as exp(−d/L), with the copies placed in cells of pitch s… (and L, s in the next sentences) | …lengths ℓ of 0.05 to 5 mm and correlated the offsets of two structures a distance r apart as exp(−r/ℓ), with the copies placed in cells of pitch a… |
+| C: …array of n√N columns…, with n the number of designs | …M√N columns…, with M the number of designs |
+
+## Unchanged on purpose
+
+- Best-set wording (CRLB 0.139° against 0.207° spread on femwell data, not explained by the 300 nm rib's data error,
+  not proposed) is as it was everywhere.
+- The Jiao & Pikus "[Working Title]" stays; the checklist line to recheck it stays.
+- No result, data file or analysis value changed.
+
+## References (`refs.bib`, regenerated by `src/make_literature.py`)
+
+Fixes are in a new `BIBFIX` table in `src/make_literature.py`, each checked against Crossref, OpenAlex or PyPI:
+
+- `xing2023`: ACS Photonics **10**(4), 928–944, 2023 (was the article id as pages, no volume, 2022 online date).
+- `bogaerts2012`: year 2012 (print issue; Crossref gave the 2011 online date).
+- `alassaad2007`: pages 326–338 (was 326).
+- `klein2025`: "Proc. SPIE, …" and the bogus page "5" dropped (the SPIE volume could not be verified, the DOI is kept).
+- `silver2007`, `frey2006`: booktitle "Proc. SPIE, …" instead of "SPIE Proceedings …".
+- `femwell`: year 2025 (version 0.1.12 on PyPI); `empy`: author Lorenzo Bolla, year 2026 (version 2.2.3 on PyPI).
+- `janz2023`: note that the preprint appeared in Optics Express 32(1), 551 (see checklist item 7).
+
+Every cited entry is used and every `refs.bib` entry is cited (the generator writes only cited keys). No new
+reference was added.
+
+## Figures and tables
+
+- Fig. 1(c) axis label (y − y_pivot)/h → (y − y_pivot)/H; Fig. 6 legend title σ^loc (scripts changed, figures
+  regenerated from the same data).
+- `paper/scripts/style.py` saves figures without a creation date, so rerunning the scripts gives byte-identical PDFs
+  (Fig. 1 re-solves two modes, and femwell can differ in the last bits between runs; that is not visible).
+- Checked at final size: axis labels readable, units on every axis, panel letters match the captions.
+
+## Repository reorganization (no change to the paper's content; PDF text identical before and after)
+
+- `results_<stage>/` → `results/<stage>/` (anisotropic, corrected, etch_depth, etchdepth_femwell, femwell, final,
+  montecarlo, priors_search, review); `results/CORRECTED_VS_ORIGINAL.md` → `results/corrected/`.
+- Root `data/` → `results/original/data/`; `figures/{original_averaging_pre_fix, corrected_averaging, femwell}` →
+  `results/{original, corrected, femwell}/figures/`.
+- `WRITEUP.md`, `WRITEUP.pdf` → `archive/writeup/`; `notes/` → `archive/notes/`; `paper/archive/{v1, v3, v4,
+  v4_overleaf.zip}` → `archive/paper/`.
+- Deleted from the index: 7 tracked `src/__pycache__/*.pyc` files (build artifacts). Nothing else was deleted.
+- Paths updated in all code, docs and generated path labels; logs and raw data keep the paths current when they
+  were written. `make_headline_numbers.py` now follows renames when it looks up each source file's commit, and
+  `reproduce_all.py` and `record_environment.py` read the femwell interpreter from `FEMWELL_PYTHON`.
+
+---
+
+# Previous pass (final editing pass, before 2026-12-25): changes
 
 Baseline: your Overleaf export, imported unchanged in commit `b495ecc` ("Import Overleaf edits"). The previous
-version is kept in `paper/archive/v4/`, and the export itself in `paper/archive/v4_overleaf.zip`. No result, data
-file or analysis code was changed. All values in the text trace to `results_final/` (provenance audit: 485 numbers,
+version is kept in `archive/paper/v4/`, and the export itself in `archive/paper/v4_overleaf.zip`. No result, data
+file or analysis code was changed. All values in the text trace to `results/final/` (provenance audit: 485 numbers,
 0 untraced).
 
 **Your sentences changed: 20** (abstract 9, introduction 10, theory 1). Four of these are US-spelling-only changes.
@@ -53,7 +197,7 @@ Keywords: "process monitoring" replaced by "fabrication variation" (8 keywords, 
 Equation `eq:noise` and Table `tab:noise` are unchanged. Subsection heading "Measurement model and Cramér–Rao
 bound" → "Measurement model and CRLB" (CRLB is now defined once, in the related work). The two 0.1 pm entries of
 Table I (1.07e-4, 1.11e-4) were not in the audit pool; the values were already in
-`results_montecarlo/noise_sourced/data/noise_sourced.json`, so `src/make_headline_numbers.py` now registers them
+`results/montecarlo/noise_sourced/data/noise_sourced.json`, so `src/make_headline_numbers.py` now registers them
 (commit `1a8d182`) and the audit traces them.
 
 ## Related work (`sections/introduction.tex`)

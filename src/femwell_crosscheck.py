@@ -25,7 +25,7 @@ accepted only if it is TE-like (te_fraction > 0.5) and is checked against a
   derivatives : n_eff, n_g and their w/t/a derivatives at h/2, h, 2h
                 (h = 5 nm, 2 nm, 1 deg; every geometry remeshed), step check
 
-Writes results_anisotropic/data/femwell_{convergence,derivatives}.json
+Writes results/anisotropic/data/femwell_{convergence,derivatives}.json
 """
 import json
 import os
@@ -49,7 +49,7 @@ FACTORS = (0.5, 1.0, 2.0)
 DLAM = 0.005
 WLS = (WL0, WL0 + DLAM, WL0 - DLAM)
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_anisotropic', 'data')
+OUT = os.path.join(REPO, 'results', 'anisotropic', 'data')
 # mesh: resolution at the silicon (um), distance over which it relaxes, max element size elsewhere
 MESH = {'r20': (0.020, 0.3, 0.2), 'r12': (0.012, 0.3, 0.2), 'r8': (0.008, 0.3, 0.2),
         'r6': (0.006, 0.3, 0.2), 'r4': (0.004, 0.3, 0.2), 'r12_max0.1': (0.012, 0.3, 0.1)}

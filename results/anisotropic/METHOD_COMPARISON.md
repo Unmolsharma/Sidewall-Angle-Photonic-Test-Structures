@@ -14,7 +14,7 @@ Generated from `logs/derivative_method_comparison.log` (`src/compare_derivatives
 | Grid-shift N | EMpy FD averaged over N grid offsets (k/N of a core cell, diagonal), production mesh; N1 = plain FD; also N8 on the 45/18 mesh | `src/gridshift_derivatives.py`, `data/gridshift_validation.json` |
 
 The femwell r8 mesh check was not available when this comparison ran (the "r8 +0.00%" entries in
-the log are the r12 values reused); it is reported in `results_femwell/SUMMARY.md`.
+the log are the r12 values reused); it is reported in `results/femwell/SUMMARY.md`.
 
 ## femwell reference
 

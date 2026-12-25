@@ -5,21 +5,21 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 
 ## Strict targets (goal: 0 untraced)
 
-### results_final/HEADLINE_NUMBERS.md: 3964 numbers, 3964 traced, **0 untraced** (chance-match rate 31%)
+### results/final/HEADLINE_NUMBERS.md: 3970 numbers, 3970 traced, **0 untraced** (chance-match rate 31%)
 
-### results_final/CLAIMS.md: 39 numbers, 39 traced, **0 untraced** (chance-match rate 13%)
+### results/final/CLAIMS.md: 39 numbers, 39 traced, **0 untraced** (chance-match rate 13%)
 
 
 ## Informational (earlier documents, not regenerated)
 
-- `results_montecarlo/HEADLINE_NUMBERS.md` (superseded): 163 numbers, 0 untraced (chance-match rate 5%).
-- `results_etchdepth_femwell/SUMMARY.md`: 286 numbers, 49 untraced (chance-match rate 37%).
-- `results_femwell/SUMMARY.md`: 334 numbers, 60 untraced (chance-match rate 20%).
-- `results_montecarlo/SUMMARY.md`: 311 numbers, 1 untraced (chance-match rate 22%).
-- `results_priors_search/SUMMARY.md`: 271 numbers, 3 untraced (chance-match rate 28%).
-- `results_review/SUMMARY.md`: 474 numbers, 0 untraced (chance-match rate 26%).
+- `results/montecarlo/HEADLINE_NUMBERS.md` (superseded): 163 numbers, 0 untraced (chance-match rate 5%).
+- `results/etchdepth_femwell/SUMMARY.md`: 286 numbers, 49 untraced (chance-match rate 37%).
+- `results/femwell/SUMMARY.md`: 334 numbers, 60 untraced (chance-match rate 20%).
+- `results/montecarlo/SUMMARY.md`: 311 numbers, 1 untraced (chance-match rate 22%).
+- `results/priors_search/SUMMARY.md`: 271 numbers, 3 untraced (chance-match rate 28%).
+- `results/review/SUMMARY.md`: 474 numbers, 0 untraced (chance-match rate 26%).
 
-## Citations (DOI / arXiv identifiers found in results*/*.md and src/*.py)
+## Citations (DOI / arXiv identifiers found in results/*/*.md and src/*.py)
 
 | identifier | status | where | note |
 |---|---|---|---|
@@ -33,16 +33,16 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 | 10.1063/1.2062993 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1063/5.0173914 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1093/bioinformatics/btp358 | UNVERIFIED | src/literature_verify.py |  |
-| 10.1103/PhysRevE.65.066611 | VERIFIED | results_final/CITATIONS.md, src/citations_extract.py, src/literature_verify.py | johnson2002: VERIFIED bibliographically (APS page and PDF page 1); used only as the method behind the field-centroid cro |
+| 10.1103/PhysRevE.65.066611 | VERIFIED | results/final/CITATIONS.md, src/citations_extract.py, src/literature_verify.py | johnson2002: VERIFIED bibliographically (APS page and PDF page 1); used only as the method behind the field-centroid cro |
 | 10.1103/PhysRevE.77.036611 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1103/PhysRevLett.104.033902 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1109/JLT.2008.923643 | UNVERIFIED | src/literature_verify.py |  |
-| 10.1109/JLT.2015.2476603 | UNVERIFIED | results_final/CITATIONS.md, src/citations_extract.py, src/literature_verify.py |  |
+| 10.1109/JLT.2015.2476603 | UNVERIFIED | results/final/CITATIONS.md, src/citations_extract.py, src/literature_verify.py |  |
 | 10.1109/JSTQE.2009.2026550 | UNVERIFIED | src/literature_verify.py |  |
-| 10.1109/jlt.2021.3079801 | UNVERIFIED | results_final/HEADLINE_NUMBERS.md |  |
-| 10.1109/jstqe.2009.2026550 | UNVERIFIED | results_final/HEADLINE_NUMBERS.md |  |
+| 10.1109/jlt.2021.3079801 | UNVERIFIED | results/final/HEADLINE_NUMBERS.md |  |
+| 10.1109/jstqe.2009.2026550 | UNVERIFIED | results/final/HEADLINE_NUMBERS.md |  |
 | 10.1117/12.3051113 | UNVERIFIED | src/literature_verify.py |  |
-| 10.1117/12.672850 | VERIFIED | results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md, src/citations_extract.py | frey2006: VERIFIED (full text read; page numbers are PDF pages) |
+| 10.1117/12.672850 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, src/citations_extract.py | frey2006: VERIFIED (full text read; page numbers are PDF pages) |
 | 10.1137/1.9780898719109 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1186/s42649-022-00070-5 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1364/OE.18.023598 | UNVERIFIED | src/literature_verify.py |  |
@@ -50,72 +50,73 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 | 10.1364/OE.20.026969 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1364/OE.23.032452 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1364/OE.25.009712 | UNVERIFIED | src/literature_verify.py |  |
+| 10.1364/OE.499055 | UNVERIFIED | src/make_literature.py |  |
 | 10.1364/OE.534015 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1364/OE.558406 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1364/OE.577064 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1364/OL.31.002972 | UNVERIFIED | src/literature_verify.py |  |
 | 10.1364/OL.37.004236 | UNVERIFIED | src/literature_verify.py |  |
-| 10.1364/PRJ.6.001008 | VERIFIED | results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md, src/citations_extract.py | xing2018: VERIFIED (full text read, all 13 pages; page numbers are PDF pages, journal page = PDF page + 1007) |
-| 10.1364/oe.18.023598 | UNVERIFIED | results_final/HEADLINE_NUMBERS.md |  |
-| 10.1364/oe.25.009712 | UNVERIFIED | results_final/HEADLINE_NUMBERS.md |  |
-| 10.1364/ofc.2014.th2a.37 | UNVERIFIED | results_final/HEADLINE_NUMBERS.md |  |
+| 10.1364/PRJ.6.001008 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, src/citations_extract.py | xing2018: VERIFIED (full text read, all 13 pages; page numbers are PDF pages, journal page = PDF page + 1007) |
+| 10.1364/oe.18.023598 | UNVERIFIED | results/final/HEADLINE_NUMBERS.md |  |
+| 10.1364/oe.25.009712 | UNVERIFIED | results/final/HEADLINE_NUMBERS.md |  |
+| 10.1364/ofc.2014.th2a.37 | UNVERIFIED | results/final/HEADLINE_NUMBERS.md |  |
 | 10.1515/nanoph-2013-0013 | UNVERIFIED | src/literature_verify.py |  |
 | 10.21105/joss.02369 | UNVERIFIED | src/literature_verify.py |  |
 | 10.3390/app11052366 | UNVERIFIED | src/literature_verify.py |  |
 | 10.3390/photonics12030234 | UNVERIFIED | src/literature_verify.py |  |
 | 10.48550/arXiv | UNVERIFIED | src/literature_verify.py |  |
-| 10.48550/arXiv.0805.0091 | VERIFIED | results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md, src/citations_extract.py | leviton2008: VERIFIED (full text read; page numbers are PDF pages) |
-| 10.48550/arXiv.2306.15643 | VERIFIED | results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md, results_montecarlo/HEADLINE_NUMBERS.md | janz2023: VERIFIED (full text read) |
-| 10.48550/arXiv.physics/0606168 | VERIFIED | results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md, src/citations_extract.py | frey2006: VERIFIED (full text read; page numbers are PDF pages) |
-| 10.5772/intechopen.1011647 | VERIFIED | results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md, src/citations_extract.py | jiao_pikus2025: VERIFIED (HTML page read by a fetch agent, Section 2.3 quoted verbatim); values are the authors' own EIM |
-| 10.6028/NIST.SP.260-137 | VERIFIED | results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md, src/citations_extract.py | nist2519a: VERIFIED (NIST certificate and SP 260-137 read; page numbers are certificate pages) |
-| arXiv:0805.0091 | VERIFIED | results_etchdepth_femwell/SUMMARY.md, results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md | leviton2008: VERIFIED (full text read; page numbers are PDF pages) |
+| 10.48550/arXiv.0805.0091 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, src/citations_extract.py | leviton2008: VERIFIED (full text read; page numbers are PDF pages) |
+| 10.48550/arXiv.2306.15643 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, results/montecarlo/HEADLINE_NUMBERS.md | janz2023: VERIFIED (full text read) |
+| 10.48550/arXiv.physics/0606168 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, src/citations_extract.py | frey2006: VERIFIED (full text read; page numbers are PDF pages) |
+| 10.5772/intechopen.1011647 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, src/citations_extract.py | jiao_pikus2025: VERIFIED (HTML page read by a fetch agent, Section 2.3 quoted verbatim); values are the authors' own EIM |
+| 10.6028/NIST.SP.260-137 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, src/citations_extract.py | nist2519a: VERIFIED (NIST certificate and SP 260-137 read; page numbers are certificate pages) |
+| arXiv:0805.0091 | VERIFIED | results/etchdepth_femwell/SUMMARY.md, results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md | leviton2008: VERIFIED (full text read; page numbers are PDF pages) |
 | arXiv:2204.03591 | UNVERIFIED | src/literature_verify.py |  |
-| arXiv:2306.15643 | VERIFIED | results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md, results_montecarlo/HEADLINE_NUMBERS.md | janz2023: VERIFIED (full text read) |
+| arXiv:2306.15643 | VERIFIED | results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md, results/montecarlo/HEADLINE_NUMBERS.md | janz2023: VERIFIED (full text read) |
 | arXiv:2504.12133 | UNVERIFIED | src/literature_verify.py |  |
-| arXiv:physics/0606168 | VERIFIED | results_etchdepth_femwell/SUMMARY.md, results_final/CITATIONS.md, results_final/HEADLINE_NUMBERS.md | frey2006: VERIFIED (full text read; page numbers are PDF pages) |
+| arXiv:physics/0606168 | VERIFIED | results/etchdepth_femwell/SUMMARY.md, results/final/CITATIONS.md, results/final/HEADLINE_NUMBERS.md | frey2006: VERIFIED (full text read; page numbers are PDF pages) |
 
 ## Citations given by name only (UNVERIFIED unless the same source is VERIFIED above)
 
-- `results_anisotropic/METHOD_COMPARISON.md`: | Perturbation | Boundary-perturbation integral (Johnson et al. 2002) from EMpy fields on a boundary-aligned grid; refine 1 and 2 | `src/perturbation_
-- `results_etchdepth_femwell/SUMMARY.md`: Proc. SPIE 6273, 62732J (2006), arXiv:physics/0606168, Table 4.
-- `results_etch_depth/STOP_REPORT.md`: | Slot noise multiplier | 4× | `noise_sourcing.py` | Baehr-Jones et al., Opt. Express 19, 11529 (2011); Opt. Express 19, 26275 (2011) |
-- `results_final/CITATIONS.md`: - Venue: arXiv:physics/0606168 (to be published in Proc. SPIE 6273, per the arXiv comments)
-- `results_final/CITATIONS.md`: - Venue: Photonics Research 6(11), 1008-1020 (2018)
-- `results_final/CITATIONS.md`: | reference [11], Dwivedi et al. 2015 (journal p. 1020) | p. 13 | “11. S. Dwivedi, A. Ruocco, M. Vanslembrouck, T. Spuesens, P. Bienstman, P. Dumon, T
-- `results_final/CITATIONS.md`: | Baehr-Jones et al., Opt. Express 19, 11529 (2011) and "Low-loss silicon slot waveguides and couplers ..." Opt. Express 19, 26275 (2011): slot/strip 
-- `results_final/CITATIONS.md`: | Dwivedi et al., J. Lightwave Technol. 33(21), 4471 (2015), DOI 10.1109/JLT.2015.2476603 | searched 2026-10-29 | UNVERIFIED (full text not readable: 
-- `results_final/CITATIONS.md`: | Farjadpour et al., Opt. Lett. 31, 2972 (2006); Kottke et al., PRE 77, 036611 (2008); Fallahkhair & Li (2008) | src/anisotropic_averaging.py, notes |
-- `results_final/HEADLINE_NUMBERS.md`: | 1 pm | Primary resonance-wavelength precision | CITED | S. Janz et al., "Measurement Accuracy in Silicon Photonic Ring Resonator Thermometers: Ident
-- `results_final/HEADLINE_NUMBERS.md`: | 0.1 pm | Best-case resonance-wavelength precision (temperature-bath-stabilized ring) | CITED | S. Janz et al., "Measurement Accuracy in Silicon Phot
-- `results_final/HEADLINE_NUMBERS.md`: | 80 pm/K | Resonance temperature coefficient of Si rings (approximate) | CITED | S. Janz et al., "Measurement Accuracy in Silicon Photonic Ring Reson
-- `results_final/HEADLINE_NUMBERS.md`: | 8.67E-05 | n_Si absolute uncertainty, 1.5 um, 295 K (Table 1); basis of the 1e-4 n_Si prior | CITED | Bradley J. Frey et al., "Temperature dependent
-- `results_final/HEADLINE_NUMBERS.md`: | 1.87E-04, 1.78E-04 | dn/dT of Si at 1.5 and 2.0 um, 295 K (Table 4) | CITED | Bradley J. Frey et al., "Temperature dependent refractive index of sil
-- `results_final/HEADLINE_NUMBERS.md`: | 8.45E-06, 8.29E-06 | dn/dT of fused silica at 1.5 and 1.6 um, 295 K (Table 6) | CITED | Douglas B. Leviton et al., "Temperature-dependent absolute r
-- `results_final/HEADLINE_NUMBERS.md`: | 3.48314 | n_Si at 1.5 um, 295 K (Table 2); our nominal n_Si is a rounded assumption | CITED | Bradley J. Frey et al., "Temperature dependent refract
-- `results_final/HEADLINE_NUMBERS.md`: | 1.44502 | n of fused silica at 1.5 um, 295 K (Table 4); our nominal n_ox is a rounded assumption | CITED | Douglas B. Leviton et al., "Temperature-d
-- `results_final/HEADLINE_NUMBERS.md`: | 2.602 | Published EIM n_eff, rib 500 nm, 220 nm, 90 nm slab (validation only) | CITED | Lihong (Heidi) Jiao et al., "Silicon Waveguides and Temperat
-- `results_final/HEADLINE_NUMBERS.md`: | 841.5 | Within-die resonance spread of microdisks, converted to pm at 1550 nm | CITED | William A. Zortman et al., "Silicon photonics manufacturing"
-- `results_final/HEADLINE_NUMBERS.md`: | 8.014 | Across-wafer resonance spread, converted to nm at 1550 nm | CITED | William A. Zortman et al., "Silicon photonics manufacturing", Optics Exp
-- `results_final/HEADLINE_NUMBERS.md`: | 32 | Resonance accuracy after post-fabrication trimming (± pm) | CITED | Hasitha Jayatilleka et al., "Post-Fabrication Trimming of Silicon Photonic 
-- `results_final/HEADLINE_NUMBERS.md`: | 0.6 | Linewidth control within chip (nm) | CITED | Shankar Kumar Selvaraja et al., "Subnanometer Linewidth Uniformity in Silicon Nanophotonic Wavegu
-- `results_final/HEADLINE_NUMBERS.md`: | 2 | Linewidth control chip-to-chip (nm) | CITED | Shankar Kumar Selvaraja et al., "Subnanometer Linewidth Uniformity in Silicon Nanophotonic Wavegui
-- `results_final/HEADLINE_NUMBERS.md`: | 0.04 - 0.24 | Certified line-centre uncertainty of the NIST H13C14N gas cell SRM 2519a, expanded, k = 2 (pm) | CITED | Sarah L. Gilbert et al., "Hyd
-- `results_final/HEADLINE_NUMBERS.md`: | 3 to 30 | Calibration uncertainty range (pm) of the suggested moderate-accuracy procedure | CITED | Sarah L. Gilbert et al., "Hydrogen cyanide H13C1
-- `results_final/HEADLINE_NUMBERS.md`: | < 3 | Calibration uncertainty (pm) of the suggested high-accuracy procedure | CITED | Sarah L. Gilbert et al., "Hydrogen cyanide H13C14N absorption 
-- `results_final/HEADLINE_NUMBERS.md`: | 1.26, 0.30 | Per-die std of extracted width and thickness over 44 nominally identical sites, die (0,0) (nm) | CITED | Yufei Xing et al., "Accurate e
-- `results_final/HEADLINE_NUMBERS.md`: | 3, 0.5 | Largest local variation of width and thickness between nearby devices (maxima, not stds) (nm) | CITED | Yufei Xing et al., "Accurate extrac
-- `results_final/HEADLINE_NUMBERS.md`: | a few hundred microns | Separation below which Xing et al. call a variation local | CITED | Yufei Xing et al., "Accurate extraction of fabricated ge
-- `results_final/HEADLINE_NUMBERS.md`: | 0.4, 1.5 | Largest location-dependent thickness difference on the two dies (nm) | CITED | Yufei Xing et al., "Accurate extraction of fabricated geom
-- `results_final/HEADLINE_NUMBERS.md`: | qualitative | chrostowski2014: spatially correlated variation, no correlation length quoted | CITED | L. Chrostowski et al., "Impact of Fabrication 
-- `results_final/HEADLINE_NUMBERS.md`: | qualitative | lu2017: spatially correlated variation, no correlation length quoted | CITED | Zeqin Lu et al., "Performance prediction for silicon ph
-- `results_montecarlo/HEADLINE_NUMBERS.md`: then demand about 1 mK temperature stability (Janz et al. quote ~80 pm/K) and derivatives accurate far
-- `results_montecarlo/SUMMARY.md`: - One verified source: Janz et al., arXiv:2306.15643, with 0.1 pm (laser repeatability) and 1 pm
-- `results_priors_search/SUMMARY.md`: | n_Si | 1e-3, 1e-4 | 1e-4 | **sourced for bulk crystalline Si:** absolute index uncertainty 8.67e-5 at 1.5 µm, 295 K (Frey, Leviton, Madison, Proc. S
-- `results_review/SUMMARY.md`: - Published scale (verified abstracts): Zortman et al. 105 GHz within a die = 841.5 pm at 1550 nm, 1 THz across a
-- `results_review/SUMMARY.md`: wafer = 8.014 nm; Jayatilleka et al. trimming to +-32 pm; Selvaraja et al. linewidth control 0.6 nm within chip,
-- `results_review/SUMMARY.md`: and not cited: the arXiv version of Klein et al. and an electrical sidewall-angle inference preprint (arXiv lookups
-- `results_review/SUMMARY.md`: Sources: width within-chip control better than 0.6 nm (Selvaraja et al., abstract); per-die std of width and thickness 1.26 and 0.30 nm and local maxi
+- `results/anisotropic/METHOD_COMPARISON.md`: | Perturbation | Boundary-perturbation integral (Johnson et al. 2002) from EMpy fields on a boundary-aligned grid; refine 1 and 2 | `src/perturbation_
+- `results/etchdepth_femwell/SUMMARY.md`: Proc. SPIE 6273, 62732J (2006), arXiv:physics/0606168, Table 4.
+- `results/etch_depth/STOP_REPORT.md`: | Slot noise multiplier | 4× | `noise_sourcing.py` | Baehr-Jones et al., Opt. Express 19, 11529 (2011); Opt. Express 19, 26275 (2011) |
+- `results/final/CITATIONS.md`: - Venue: arXiv:physics/0606168 (to be published in Proc. SPIE 6273, per the arXiv comments)
+- `results/final/CITATIONS.md`: - Venue: Photonics Research 6(11), 1008-1020 (2018)
+- `results/final/CITATIONS.md`: | reference [11], Dwivedi et al. 2015 (journal p. 1020) | p. 13 | “11. S. Dwivedi, A. Ruocco, M. Vanslembrouck, T. Spuesens, P. Bienstman, P. Dumon, T
+- `results/final/CITATIONS.md`: | Baehr-Jones et al., Opt. Express 19, 11529 (2011) and "Low-loss silicon slot waveguides and couplers ..." Opt. Express 19, 26275 (2011): slot/strip 
+- `results/final/CITATIONS.md`: | Dwivedi et al., J. Lightwave Technol. 33(21), 4471 (2015), DOI 10.1109/JLT.2015.2476603 | searched 2026-10-29 | UNVERIFIED (full text not readable: 
+- `results/final/CITATIONS.md`: | Farjadpour et al., Opt. Lett. 31, 2972 (2006); Kottke et al., PRE 77, 036611 (2008); Fallahkhair & Li (2008) | src/anisotropic_averaging.py, notes |
+- `results/final/HEADLINE_NUMBERS.md`: | 1 pm | Primary resonance-wavelength precision | CITED | S. Janz et al., "Measurement Accuracy in Silicon Photonic Ring Resonator Thermometers: Ident
+- `results/final/HEADLINE_NUMBERS.md`: | 0.1 pm | Best-case resonance-wavelength precision (temperature-bath-stabilized ring) | CITED | S. Janz et al., "Measurement Accuracy in Silicon Phot
+- `results/final/HEADLINE_NUMBERS.md`: | 80 pm/K | Resonance temperature coefficient of Si rings (approximate) | CITED | S. Janz et al., "Measurement Accuracy in Silicon Photonic Ring Reson
+- `results/final/HEADLINE_NUMBERS.md`: | 8.67E-05 | n_Si absolute uncertainty, 1.5 um, 295 K (Table 1); basis of the 1e-4 n_Si prior | CITED | Bradley J. Frey et al., "Temperature dependent
+- `results/final/HEADLINE_NUMBERS.md`: | 1.87E-04, 1.78E-04 | dn/dT of Si at 1.5 and 2.0 um, 295 K (Table 4) | CITED | Bradley J. Frey et al., "Temperature dependent refractive index of sil
+- `results/final/HEADLINE_NUMBERS.md`: | 8.45E-06, 8.29E-06 | dn/dT of fused silica at 1.5 and 1.6 um, 295 K (Table 6) | CITED | Douglas B. Leviton et al., "Temperature-dependent absolute r
+- `results/final/HEADLINE_NUMBERS.md`: | 3.48314 | n_Si at 1.5 um, 295 K (Table 2); our nominal n_Si is a rounded assumption | CITED | Bradley J. Frey et al., "Temperature dependent refract
+- `results/final/HEADLINE_NUMBERS.md`: | 1.44502 | n of fused silica at 1.5 um, 295 K (Table 4); our nominal n_ox is a rounded assumption | CITED | Douglas B. Leviton et al., "Temperature-d
+- `results/final/HEADLINE_NUMBERS.md`: | 2.602 | Published EIM n_eff, rib 500 nm, 220 nm, 90 nm slab (validation only) | CITED | Lihong (Heidi) Jiao et al., "Silicon Waveguides and Temperat
+- `results/final/HEADLINE_NUMBERS.md`: | 841.5 | Within-die resonance spread of microdisks, converted to pm at 1550 nm | CITED | William A. Zortman et al., "Silicon photonics manufacturing"
+- `results/final/HEADLINE_NUMBERS.md`: | 8.014 | Across-wafer resonance spread, converted to nm at 1550 nm | CITED | William A. Zortman et al., "Silicon photonics manufacturing", Optics Exp
+- `results/final/HEADLINE_NUMBERS.md`: | 32 | Resonance accuracy after post-fabrication trimming (± pm) | CITED | Hasitha Jayatilleka et al., "Post-Fabrication Trimming of Silicon Photonic 
+- `results/final/HEADLINE_NUMBERS.md`: | 0.6 | Linewidth control within chip (nm) | CITED | Shankar Kumar Selvaraja et al., "Subnanometer Linewidth Uniformity in Silicon Nanophotonic Wavegu
+- `results/final/HEADLINE_NUMBERS.md`: | 2 | Linewidth control chip-to-chip (nm) | CITED | Shankar Kumar Selvaraja et al., "Subnanometer Linewidth Uniformity in Silicon Nanophotonic Wavegui
+- `results/final/HEADLINE_NUMBERS.md`: | 0.04 - 0.24 | Certified line-centre uncertainty of the NIST H13C14N gas cell SRM 2519a, expanded, k = 2 (pm) | CITED | Sarah L. Gilbert et al., "Hyd
+- `results/final/HEADLINE_NUMBERS.md`: | 3 to 30 | Calibration uncertainty range (pm) of the suggested moderate-accuracy procedure | CITED | Sarah L. Gilbert et al., "Hydrogen cyanide H13C1
+- `results/final/HEADLINE_NUMBERS.md`: | < 3 | Calibration uncertainty (pm) of the suggested high-accuracy procedure | CITED | Sarah L. Gilbert et al., "Hydrogen cyanide H13C14N absorption 
+- `results/final/HEADLINE_NUMBERS.md`: | 1.26, 0.30 | Per-die std of extracted width and thickness over 44 nominally identical sites, die (0,0) (nm) | CITED | Yufei Xing et al., "Accurate e
+- `results/final/HEADLINE_NUMBERS.md`: | 3, 0.5 | Largest local variation of width and thickness between nearby devices (maxima, not stds) (nm) | CITED | Yufei Xing et al., "Accurate extrac
+- `results/final/HEADLINE_NUMBERS.md`: | a few hundred microns | Separation below which Xing et al. call a variation local | CITED | Yufei Xing et al., "Accurate extraction of fabricated ge
+- `results/final/HEADLINE_NUMBERS.md`: | 0.4, 1.5 | Largest location-dependent thickness difference on the two dies (nm) | CITED | Yufei Xing et al., "Accurate extraction of fabricated geom
+- `results/final/HEADLINE_NUMBERS.md`: | qualitative | chrostowski2014: spatially correlated variation, no correlation length quoted | CITED | L. Chrostowski et al., "Impact of Fabrication 
+- `results/final/HEADLINE_NUMBERS.md`: | qualitative | lu2017: spatially correlated variation, no correlation length quoted | CITED | Zeqin Lu et al., "Performance prediction for silicon ph
+- `results/montecarlo/HEADLINE_NUMBERS.md`: then demand about 1 mK temperature stability (Janz et al. quote ~80 pm/K) and derivatives accurate far
+- `results/montecarlo/SUMMARY.md`: - One verified source: Janz et al., arXiv:2306.15643, with 0.1 pm (laser repeatability) and 1 pm
+- `results/priors_search/SUMMARY.md`: | n_Si | 1e-3, 1e-4 | 1e-4 | **sourced for bulk crystalline Si:** absolute index uncertainty 8.67e-5 at 1.5 µm, 295 K (Frey, Leviton, Madison, Proc. S
+- `results/review/SUMMARY.md`: - Published scale (verified abstracts): Zortman et al. 105 GHz within a die = 841.5 pm at 1550 nm, 1 THz across a
+- `results/review/SUMMARY.md`: wafer = 8.014 nm; Jayatilleka et al. trimming to +-32 pm; Selvaraja et al. linewidth control 0.6 nm within chip,
+- `results/review/SUMMARY.md`: and not cited: the arXiv version of Klein et al. and an electrical sidewall-angle inference preprint (arXiv lookups
+- `results/review/SUMMARY.md`: Sources: width within-chip control better than 0.6 nm (Selvaraja et al., abstract); per-die std of width and thickness 1.26 and 0.30 nm and local maxi
 - `src/anisotropic_averaging.py`: What this module does (Farjadpour et al., Opt. Lett. 31, 2972 (2006);
 - `src/anisotropic_averaging.py`: Kottke et al., PRE 77, 036611 (2008); the Meep scheme):
 - `src/citations_extract.py`: venue='arXiv:physics/0606168 (to be published in Proc. SPIE 6273, per the arXiv comments)',
@@ -131,6 +132,10 @@ TRACED = a value in the files cited on that row (or in its section) rounds to th
 - `src/make_headline_numbers.py`: f"{r['authors'][0]} et al., \"{r['title']}\", {r['venue']}, DOI {r['doi']}, abstract: “{pc['quote']}”{unit_note} "
 - `src/make_headline_numbers.py`: cited(sec, 'a few hundred microns', 'Separation below which Xing et al. call a variation local', 'xing2018', idx_of('definition of local variatio'))
 - `src/make_headline_numbers.py`: f"{r['authors'][0]} et al., \"{r['title']}\", {r['venue']}, DOI {r['doi']}, abstract (record in `{F['lit'][0]}` : `{k}.abstract`)", [F['lit'][0]]))
+- `src/make_literature.py`: 'klein2025': dict(venue='Proc. SPIE, Metrology, Inspection, and Process Control XXXIX', page=None),   # Crossref "page 5" is not a page
+- `src/make_literature.py`: 'silver2007': dict(venue='Proc. SPIE, Metrology, Inspection, and Process Control for Microlithography XXI'),
+- `src/make_literature.py`: 'frey2006': dict(venue='Proc. SPIE, Optomechanical Technologies for Astronomy'),
+- `src/make_literature.py`: # Crossref: the preprint appeared as Opt. Express 32(1), 551 (issued 2023-12-19). The quoted values were read in arXiv v1.
 - `src/make_literature.py`: a = ', '.join(au[:6]) + (' et al.' if len(au) > 6 else '')
 - `src/make_literature.py`: L += ['', 'All five extract width, thickness (and, in Butt et al., material indices) from rings or interferometers and hold the '
 - `src/noise_sourced.py`: with lambda = 1.55 um, L = 100 um (the length already used for the MZI; also the ring length in Janz et al.)

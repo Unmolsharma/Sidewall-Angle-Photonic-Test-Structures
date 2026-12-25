@@ -21,7 +21,7 @@ assumes the fringe position is read as precisely as a ring resonance; a broad MZ
 (UNVERIFIED). Rib noise multiplier unchanged (1.0x, conservative).
 
 Run from src/ (main environment):  python noise_sourced.py
-Writes results_montecarlo/noise_sourced/data/noise_sourced.json (log logs/noise_sourced.log)
+Writes results/montecarlo/noise_sourced/data/noise_sourced.json (log logs/noise_sourced.log)
 """
 import json
 import os
@@ -32,7 +32,7 @@ import etchdepth_femwell_analysis as ed
 import fullvector_sensitivity as fv
 import priors_search as ps
 
-OUT = os.path.join(ed.REPO, 'results_montecarlo', 'noise_sourced', 'data')
+OUT = os.path.join(ed.REPO, 'results', 'montecarlo', 'noise_sourced', 'data')
 LAM, L, NG = 1.55e-6, 100e-6, 4.26
 SOURCE = dict(authors='S. Janz, S. Dedyulin, D.-X. Xu, M. Vachon, S. Wang, R. Cheriton, J. Weber',
               title='Measurement Accuracy in Silicon Photonic Ring Resonator Thermometers: Identifying and '

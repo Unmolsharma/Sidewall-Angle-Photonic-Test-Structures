@@ -1,12 +1,12 @@
 """
-Generate results_final/HEADLINE_NUMBERS.md from the data files. No number is typed here: every value is read
+Generate results/final/HEADLINE_NUMBERS.md from the data files. No number is typed here: every value is read
 from a data file (or the citation record) at generation time, and every row states its category and source.
 
 Categories
   COMPUTED  produced by a script in this repo from solver output; source = script + data file + key
-  CITED     quoted from a verified source; source = citation + page/table + exact quote (results_final/data/citations.json)
+  CITED     quoted from a verified source; source = citation + page/table + exact quote (results/final/data/citations.json)
   DERIVED   obtained by a stated formula from COMPUTED / CITED values; source = formula + inputs
-  ASSUMED   an input chosen by us; source = where it is set in the code (read back from results_final/data/environment.json)
+  ASSUMED   an input chosen by us; source = where it is set in the code (read back from results/final/data/environment.json)
 Commit = last commit that touched the data file (`uncommitted` if it has changes not yet committed).
 
 Primary noise level: the sourced 1 pm resonance-wavelength precision; best case 0.1 pm.
@@ -20,32 +20,32 @@ import os
 import subprocess
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUTF = os.path.join(REPO, 'results_final', 'HEADLINE_NUMBERS.md')
+OUTF = os.path.join(REPO, 'results', 'final', 'HEADLINE_NUMBERS.md')
 F = dict(
-    s1=('results_final/sym_search_1pm/data/search.json', 'src/sym_search.py 1pm'),
-    p1=('results_final/sym_search_1pm/data/slab_pairs.json', 'src/sym_search.py 1pm'),
-    t1=('results_final/sym_search_1pm/data/priors_table.csv', 'src/sym_search.py 1pm'),
-    d1=('results_final/sym_search_1pm/data/d_prior_sweep.json', 'src/sym_search.py 1pm'),
-    mc1=('results_montecarlo/data/mc_results_1pm.json', 'src/montecarlo.py mc1pm'),
-    mc0=('results_montecarlo/data/mc_results.json', 'src/montecarlo.py mc'),
-    val=('results_montecarlo/data/mc_valley.json', 'src/montecarlo.py valley'),
-    val1=('results_montecarlo/data/mc_valley_1pm.json', 'src/montecarlo.py valley1pm'),
-    vc=('results_final/data/validation.json', 'src/validation_checks.py'),
-    rob=('results_montecarlo/robustness/data/robustness_1pm.json', 'src/robustness_rib300.py 1pm'),
-    ns=('results_montecarlo/noise_sourced/data/noise_sourced.json', 'src/noise_sourced.py'),
-    xc=('results_final/data/crosschecks.json', 'src/crosschecks.py'),
-    sc=('results_montecarlo/sym_search/data/step_check_all.csv', 'src/step_check_all.py'),
-    sa=('results_montecarlo/data/surrogate_accuracy_1pm.json', 'src/montecarlo.py surrcheck'),
-    asn=('results_final/data/assumption_sensitivity.json', 'src/assumption_sensitivity.py'),
-    cit=('results_final/data/citations.json', 'src/citations_extract.py'),
-    env=('results_final/data/environment.json', 'src/record_environment.py'),
-    rv=('results_review/data/review_analyses.json', 'src/review_analyses.py'),
-    pc=('results_review/data/practical_context.json', 'src/review_practical_context.py'),
-    lit=('results_review/data/literature_records.json', 'src/literature_verify.py'),
-    srv=('results_review/data/surrogate_check.json', 'src/review_surrogate_check.py analyze'),
-    fs=('results_review/data/feasibility.json', 'src/review_feasibility.py'),
-    fa=('results_review/data/feasibility_ablation.json', 'src/review_feasibility.py ablation'),
-    sy=('results_review/data/systematic.json', 'src/review_systematic.py'),
+    s1=('results/final/sym_search_1pm/data/search.json', 'src/sym_search.py 1pm'),
+    p1=('results/final/sym_search_1pm/data/slab_pairs.json', 'src/sym_search.py 1pm'),
+    t1=('results/final/sym_search_1pm/data/priors_table.csv', 'src/sym_search.py 1pm'),
+    d1=('results/final/sym_search_1pm/data/d_prior_sweep.json', 'src/sym_search.py 1pm'),
+    mc1=('results/montecarlo/data/mc_results_1pm.json', 'src/montecarlo.py mc1pm'),
+    mc0=('results/montecarlo/data/mc_results.json', 'src/montecarlo.py mc'),
+    val=('results/montecarlo/data/mc_valley.json', 'src/montecarlo.py valley'),
+    val1=('results/montecarlo/data/mc_valley_1pm.json', 'src/montecarlo.py valley1pm'),
+    vc=('results/final/data/validation.json', 'src/validation_checks.py'),
+    rob=('results/montecarlo/robustness/data/robustness_1pm.json', 'src/robustness_rib300.py 1pm'),
+    ns=('results/montecarlo/noise_sourced/data/noise_sourced.json', 'src/noise_sourced.py'),
+    xc=('results/final/data/crosschecks.json', 'src/crosschecks.py'),
+    sc=('results/montecarlo/sym_search/data/step_check_all.csv', 'src/step_check_all.py'),
+    sa=('results/montecarlo/data/surrogate_accuracy_1pm.json', 'src/montecarlo.py surrcheck'),
+    asn=('results/final/data/assumption_sensitivity.json', 'src/assumption_sensitivity.py'),
+    cit=('results/final/data/citations.json', 'src/citations_extract.py'),
+    env=('results/final/data/environment.json', 'src/record_environment.py'),
+    rv=('results/review/data/review_analyses.json', 'src/review_analyses.py'),
+    pc=('results/review/data/practical_context.json', 'src/review_practical_context.py'),
+    lit=('results/review/data/literature_records.json', 'src/literature_verify.py'),
+    srv=('results/review/data/surrogate_check.json', 'src/review_surrogate_check.py analyze'),
+    fs=('results/review/data/feasibility.json', 'src/review_feasibility.py'),
+    fa=('results/review/data/feasibility_ablation.json', 'src/review_feasibility.py ablation'),
+    sy=('results/review/data/systematic.json', 'src/review_systematic.py'),
 )
 _cache = {}
 
@@ -62,10 +62,11 @@ def load(k):
 
 
 def commit(path):
+    # last commit that added or changed the file, following renames (a pure move does not count)
     dirty = subprocess.run(['git', 'status', '--porcelain', '--', path], cwd=REPO, capture_output=True, text=True).stdout.strip()
     if dirty:
         return 'uncommitted'
-    h = subprocess.run(['git', 'log', '-1', '--format=%h', '--', path], cwd=REPO, capture_output=True, text=True).stdout.strip()
+    h = subprocess.run(['git', 'log', '-1', '--follow', '--diff-filter=AM', '--format=%h', '--', path], cwd=REPO, capture_output=True, text=True).stdout.strip()
     return h or 'uncommitted'
 
 
@@ -88,7 +89,7 @@ def computed(sec, key, path, value, meaning, sig=4):
     ROWS.append((sec, fmt(value, sig), meaning, 'COMPUTED', f'`{F[key][1]}` → `{F[key][0]}` : `{path}`', [F[key][0]]))
 
 
-DERIVED_FILE = 'results_final/data/headline_derived.json'
+DERIVED_FILE = 'results/final/data/headline_derived.json'
 DERIVED_VALUES = []
 
 
@@ -371,7 +372,7 @@ def build():
 
 
 def cited_abstract(sec, value, meaning, src, unit_note, path):
-    """A number read from a verified abstract (results_review/data/practical_context.json), with its quote."""
+    """A number read from a verified abstract (results/review/data/practical_context.json), with its quote."""
     pc = load('pc')[src]
     r = load('lit')[src]
     ROWS.append((sec, fmt(value, 4), meaning, 'CITED',
@@ -657,7 +658,7 @@ def write():
     with open(OUTF, 'w', encoding='utf-8') as f:
         f.write('\n'.join(L) + '\n')
     json.dump(dict(counts=counts, n_rows=len(ROWS), commits=hashes),
-              open(os.path.join(REPO, 'results_final', 'data', 'headline_counts.json'), 'w'), indent=1)
+              open(os.path.join(REPO, 'results', 'final', 'data', 'headline_counts.json'), 'w'), indent=1)
     print(counts, len(ROWS), 'rows;', sum(h == 'uncommitted' for h in hashes.values()), 'uncommitted files')
 
 

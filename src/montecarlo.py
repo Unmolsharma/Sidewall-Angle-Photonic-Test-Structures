@@ -11,9 +11,9 @@ Run from src/ (main environment):
     python montecarlo.py surrcheck  held-out surrogate error in units of the 1 pm noise -> data/surrogate_accuracy_1pm.json
     python montecarlo.py valley   fitted width vs angle per case -> data/mc_valley.json (valley1pm: _1pm files)
     Environment: MC_NPROC worker processes (default 2).
-Reads   results_montecarlo/sym_search/data/{search.json, slab_pairs.json} (sym_search.py), femwell caches,
-        results_montecarlo/cache/solves_r12.jsonl
-Writes  results_montecarlo/data/...
+Reads   results/montecarlo/sym_search/data/{search.json, slab_pairs.json} (sym_search.py), femwell caches,
+        results/montecarlo/cache/solves_r12.jsonl
+Writes  results/montecarlo/data/...
 
 Cases (stage D: w, t, a, d, ar, n_Si, n_ox; realistic priors: d 2 nm, n_Si 1e-4, n_ox 1e-3):
   a  best one-etch set of 8 structures (sym_search, D realistic)
@@ -48,9 +48,9 @@ import fullvector_sensitivity as fv
 import priors_search as ps
 
 REPO = ed.REPO
-OUT = os.path.join(REPO, 'results_montecarlo', 'data')
-SYM = os.path.join(REPO, 'results_montecarlo', 'sym_search', 'data')
-MC_CACHE = os.path.join(REPO, 'results_montecarlo', 'cache', 'solves_r12.jsonl')
+OUT = os.path.join(REPO, 'results', 'montecarlo', 'data')
+SYM = os.path.join(REPO, 'results', 'montecarlo', 'sym_search', 'data')
+MC_CACHE = os.path.join(REPO, 'results', 'montecarlo', 'cache', 'solves_r12.jsonl')
 T0, N_SI, N_OX = 220.0, 3.48, 1.44
 STAGE, PRIOR = 'D', 'realistic'
 STRIP5 = [f'strip_TE_{w}' for w in (400, 450, 500, 550, 600)]

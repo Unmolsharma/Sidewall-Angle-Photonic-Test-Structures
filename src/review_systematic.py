@@ -13,7 +13,7 @@ realistic priors, 1 pm, ring and MZI unless stated. Builds on review_feasibility
                random local offsets, with and without the new device's own local offsets.
 
 Run from src/ (main environment):  python review_systematic.py
-Writes results_review/data/systematic.json (log results_review/logs/systematic.log)
+Writes results/review/data/systematic.json (log results/review/logs/systematic.log)
 """
 import json
 import os

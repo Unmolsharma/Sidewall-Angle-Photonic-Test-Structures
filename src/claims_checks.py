@@ -6,13 +6,13 @@ Numbers behind qualitative claims that no other script computes:
   2. Greedy vs exhaustive: final greedy set (8 structures) vs the exhaustive best of 8, every stage / prior /
      slab of the 1 pm search.
   3. EMpy vs femwell derivatives: relative differences per structure and derivative between the committed EMpy
-     (cell-exact) database results_corrected/data/sensitivity_db.json and the femwell database
-     results_femwell/data/sensitivity_db.json, and the EMpy step-check verdicts
-     (results_corrected/data/step_check.csv). These are committed outputs of earlier sessions, read as is.
+     (cell-exact) database results/corrected/data/sensitivity_db.json and the femwell database
+     results/femwell/data/sensitivity_db.json, and the EMpy step-check verdicts
+     (results/corrected/data/step_check.csv). These are committed outputs of earlier sessions, read as is.
   4. Slab trend of the two-width set (strip TE 400-600 + rib 300 + 500 nm) in the 1 pm search.
 
 Run from src/ (main environment):  python claims_checks.py
-Writes results_final/data/claims_checks.json
+Writes results/final/data/claims_checks.json
 """
 import collections
 import csv
@@ -28,8 +28,8 @@ import priors_search as ps
 from assumption_sensitivity import headline_sets
 
 REPO = ed.REPO
-OUT = os.path.join(REPO, 'results_final', 'data')
-S1PM = os.path.join(REPO, 'results_final', 'sym_search_1pm', 'data')
+OUT = os.path.join(REPO, 'results', 'final', 'data')
+S1PM = os.path.join(REPO, 'results', 'final', 'sym_search_1pm', 'data')
 
 
 def crb(units, Dall, readouts):
@@ -74,8 +74,8 @@ def main():
                                        max_ratio=max(r['ratio'] for r in fin), median_ratio=float(np.median([r['ratio'] for r in fin])))
 
     # 3. EMpy vs femwell
-    E = {r['id']: r for r in json.load(open(os.path.join(REPO, 'results_corrected', 'data', 'sensitivity_db.json')))}
-    F = {r['id']: r for r in json.load(open(os.path.join(REPO, 'results_femwell', 'data', 'sensitivity_db.json')))}
+    E = {r['id']: r for r in json.load(open(os.path.join(REPO, 'results', 'corrected', 'data', 'sensitivity_db.json')))}
+    F = {r['id']: r for r in json.load(open(os.path.join(REPO, 'results', 'femwell', 'data', 'sensitivity_db.json')))}
     keys = ['dneff_dw', 'dneff_dt', 'dneff_da', 'dng_dw', 'dng_dt', 'dng_da']
     rel = {k: {} for k in keys}
     for i in sorted(set(E) & set(F)):
@@ -84,7 +84,7 @@ def main():
                 rel[k][i] = E[i][k] / F[i][k] - 1
     summ = {k: dict(median_abs=float(np.median(np.abs(list(v.values())))), max_abs=float(np.max(np.abs(list(v.values())))),
                     n=len(v)) for k, v in rel.items()}
-    with open(os.path.join(REPO, 'results_corrected', 'data', 'step_check.csv'), newline='') as f:
+    with open(os.path.join(REPO, 'results', 'corrected', 'data', 'step_check.csv'), newline='') as f:
         verdicts = collections.Counter(r['verdict'] for r in csv.DictReader(f))
     res['empy_vs_femwell'] = dict(n_structures=len(set(E) & set(F)), per_derivative=summ, rel_diff=rel,
                                   empy_step_check_verdicts=dict(verdicts))

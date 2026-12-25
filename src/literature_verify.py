@@ -4,7 +4,7 @@ and abstract where the registry has one. Entries given by title are found with a
 accepted only if the returned title matches (normalized string similarity >= 0.9).
 
 Run from src/ (main environment):  python literature_verify.py
-Writes results_review/data/literature_records.json
+Writes results/review/data/literature_records.json
 """
 import difflib
 import json
@@ -16,7 +16,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_review', 'data', 'literature_records.json')
+OUT = os.path.join(REPO, 'results', 'review', 'data', 'literature_records.json')
 
 C = [  # (key, doi or None, title for a title search when the DOI is not known, topic)
     ('xing2018', '10.1364/PRJ.6.001008', None, 'extraction'),

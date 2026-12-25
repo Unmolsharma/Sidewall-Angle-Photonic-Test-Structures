@@ -17,7 +17,7 @@ new places keeps the mesh conforming:
 The element permittivities are those of the nominal mesh (each element keeps its material).
 Steps and wavelengths as in femwell_batch.py (h = 5 nm w, 2 nm t, 1 deg a, 2 nm slab; h/2, h, 2h).
 
-Writes results_montecarlo/fixedmesh/cache/solves_r12.jsonl (keys 'fixedmesh|' + femwell_batch key) and
+Writes results/montecarlo/fixedmesh/cache/solves_r12.jsonl (keys 'fixedmesh|' + femwell_batch key) and
 logs/fixedmesh_r12.log.
 """
 import dataclasses
@@ -32,10 +32,10 @@ from skfem import Basis, ElementTriP0
 import femwell_batch as fb
 from femwell.maxwell.waveguide import compute_modes
 
-OUT = os.path.join(fb.REPO, 'results_montecarlo', 'fixedmesh')
+OUT = os.path.join(fb.REPO, 'results', 'montecarlo', 'fixedmesh')
 CACHE = os.path.join(OUT, 'cache', 'solves_r12.jsonl')
 UNITS = [('rib', 'TE', 300, 50), ('rib', 'TE', 300, 90)]
-SRC_CACHE = os.path.join(fb.REPO, 'results_femwell', 'cache', 'solves_r12.jsonl')
+SRC_CACHE = os.path.join(fb.REPO, 'results', 'femwell', 'cache', 'solves_r12.jsonl')
 
 
 def ramp(y, knots):

@@ -48,7 +48,7 @@ Numbers are filled in only from files in this repo; nothing is estimated.
 
 7. **Step 1 done.** The derivative-method comparison finished (laptop on battery for most of it; it
    was a short job, not throttled on purpose) and is written up in
-   `results_anisotropic/METHOD_COMPARISON.md`.
+   `results/anisotropic/METHOD_COMPARISON.md`.
 8. **Step 2 done (r8 mesh check, alone, 2 workers).** Started 23:09 on AC power; free RAM 12.2 GB, so
    the memory rule gave 2 workers at ~3.5 GB each. 51 solves in 10.5 min, none failed, no fallbacks.
    Result (`data/meshcheck_r12_vs_r8.json`, `logs/meshcheck_r12_vs_r8.log`): every derivative agrees
@@ -93,8 +93,8 @@ Numbers are filled in only from files in this repo; nothing is estimated.
    (`data/skipped.json`). **Superseded by item 19: all six slabs are now complete and nothing is
    skipped.**
 16. **Post-processing run on the complete units** (light, < 1 GB): `src/femwell_postprocess.py
-   database r12`, `src/downstream_analysis.py --data ../results_femwell/data --slab
-   rib_slab_sweep_db_femwell.json --fig ../figures/femwell --label femwell`, `src/femwell_impact.py`,
+   database r12`, `src/downstream_analysis.py --data ../results/femwell/data --slab
+   rib_slab_sweep_db_femwell.json --fig ../results/femwell/figures --label femwell`, `src/femwell_impact.py`,
    `src/femwell_comparison_table.py`. Since 26 Oct also `src/femwell_crosscheck_ratios.py` (writes
    `data/crosscheck_and_ratios.json`; until then this was an ad hoc command, so its slab entries
    stopped at 90 nm) and `src/femwell_script_consistency.py` (item 20).
@@ -131,7 +131,7 @@ Numbers are filled in only from files in this repo; nothing is estimated.
    fisher_reanalysis.json), R for all 30 structures (robustness_checks vs crosscheck_and_ratios vs
    sensitivity_db), the 6b "true" rib changes, and the slab list. **84 checks, 0 disagree**
    (`data/script_consistency.json`). The same pipeline run on the committed cell-exact database
-   reproduces all 330 numbers in `results_corrected/data/writeup_numbers_corrected.json` exactly.
+   reproduces all 330 numbers in `results/corrected/data/writeup_numbers_corrected.json` exactly.
 
 ## femwell mesh validation (r12 vs r8)
 
@@ -159,7 +159,7 @@ Source: `data/meshcheck_r12_vs_r8.json`, `logs/meshcheck_r12_vs_r8.log`.
 
 All 179 database passes are plain 2% passes. In the slab sweep, one pass (slab 150 nm, 600 nm,
 dn_g/da, 0.8% of the largest derivative) needed the near-zero rule.
-Source: `data/step_check.csv`, `logs/postprocess_r12.log`, `figures/femwell/fig3_step_check.png`.
+Source: `data/step_check.csv`, `logs/postprocess_r12.log`, `results/femwell/figures/fig3_step_check.png`.
 
 ## Angle/width ratios (femwell r12)
 
@@ -189,7 +189,7 @@ conclusion depends on the cladding only weakly; the slab is what breaks it. The 
 formula gives the same reading: (dn/da)/(dn/dw) = -2 tan(1 deg)(y_c - y_pivot), with y_c the centroid
 of the field weighting along the wall, so R = 1 exactly when that weighting is centred on the wall
 (`src/sidewall_weighting.py`; its EMpy-based numbers are only qualitative, see
-`results_anisotropic/METHOD_COMPARISON.md`).
+`results/anisotropic/METHOD_COMPARISON.md`).
 
 ## Cross-check of n_eff derivatives against grid-shift EMpy (step 6c, no new EMpy runs)
 
@@ -334,4 +334,4 @@ to those interfaces. Strip TM R = 0.9999-1.0017: TM is as degenerate as TE.
 - `COMPARISON.md`: every writeup number, original | cell-exact | femwell, with step ranges.
 - `logs/`: batch logs (timing, mesh check, full run), post-processing, original scripts.
 - `cache/solves_r8.jsonl`, `cache/solves_r12.jsonl`: every femwell solve.
-- `figures/femwell/`: Figures 1-3 regenerated from the femwell database.
+- `results/femwell/figures/`: Figures 1-3 regenerated from the femwell database.

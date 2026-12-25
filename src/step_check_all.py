@@ -4,7 +4,7 @@ femwell caches, including the strip TM index solves and the rib 300/500 nm solve
 slabs added on 2026-10-28. Raw derivatives (no strip symmetry), since the check is about the solves.
 
 Run from src/ (main environment):  python step_check_all.py
-Writes  results_montecarlo/sym_search/data/step_check_all.csv
+Writes  results/montecarlo/sym_search/data/step_check_all.csv
 """
 import collections
 import csv
@@ -13,7 +13,7 @@ import os
 import etchdepth_femwell_analysis as ed
 import priors_search as ps
 
-OUT = os.path.join(ed.REPO, 'results_montecarlo', 'sym_search', 'data', 'step_check_all.csv')
+OUT = os.path.join(ed.REPO, 'results', 'montecarlo', 'sym_search', 'data', 'step_check_all.csv')
 
 if __name__ == '__main__':
     steps = ed.step_check(ps.derivatives(ed.load(), strip_symmetry=False))   # every structure with solves

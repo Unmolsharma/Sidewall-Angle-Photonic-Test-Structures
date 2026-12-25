@@ -2,7 +2,7 @@
 the per-structure spread of (a) the sidewall angle, (b) the width and (c) the thickness, for the two-width set,
 stage D, realistic priors, 1 pm. Dotted lines: the shared-parameter CRLB.
 
-Data: results_review/data/review_analyses.json (variation.<set>.random_effects_crb[_w, _t], crb)."""
+Data: results/review/data/review_analyses.json (variation.<set>.random_effects_crb[_w, _t], crb)."""
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -11,7 +11,7 @@ import style
 
 def main():
     style.setup()
-    V = style.load('results_review/data/review_analyses.json')['variation']
+    V = style.load('results/review/data/review_analyses.json')['variation']
     fig, axes = plt.subplots(1, 3, figsize=(style.DOUBLE, 2.2), sharey=True)
     spec = [('random_effects_crb', 'Per-structure angle spread (°)'), ('random_effects_crb_w', 'Per-structure width spread (nm)'),
             ('random_effects_crb_t', 'Per-structure thickness spread (nm)')]

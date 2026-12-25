@@ -5,11 +5,11 @@ the strip TM index derivatives and the extra rib slabs (300 and 500 nm at 50/110
 Run from src/ (main environment):  python sym_search.py [noise] [out_dir]
   noise: placeholder (default), 1pm or 0.1pm (sourced levels, montecarlo.set_noise)
   out_dir (must end in /data; priors_search writes to its parent + /data): default
-  results_montecarlo/sym_search/data, the committed placeholder run made before the 30/40 nm slabs existed
+  results/montecarlo/sym_search/data, the committed placeholder run made before the 30/40 nm slabs existed
   (reproduce it with SYM_SEARCH_SLABS=50,70,90,110,130,150);
-  the 2026-11-01 runs with 30/40 nm slabs use results_final/sym_search_{placeholder,1pm}/data
+  the 2026-11-01 runs with 30/40 nm slabs use results/final/sym_search_{placeholder,1pm}/data
 Reads   femwell caches (via priors_search / etchdepth_femwell_analysis)
-Writes  results_montecarlo/sym_search/data/{priors.json, priors_table.csv, d_prior_sweep.json,
+Writes  results/montecarlo/sym_search/data/{priors.json, priors_table.csv, d_prior_sweep.json,
         search.json, search_table.csv, slab_pairs.json, summary_tables.md}
 
 Search, stages C and D, priors none and realistic:
@@ -32,7 +32,7 @@ import numpy as np
 import etchdepth_femwell_analysis as ed
 import priors_search as ps
 
-OUT = os.path.join(ed.REPO, 'results_montecarlo', 'sym_search', 'data')
+OUT = os.path.join(ed.REPO, 'results', 'montecarlo', 'sym_search', 'data')
 SLABS = (30, 40, 50, 70, 90, 110, 130, 150)   # 30 and 40 nm: rib 300 and 500 nm only (added 2026-11-01)
 if os.environ.get('SYM_SEARCH_SLABS'):          # e.g. 50,70,90,110,130,150 reproduces the committed run
     SLABS = tuple(int(x) for x in os.environ['SYM_SEARCH_SLABS'].split(','))
@@ -156,7 +156,7 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     Dall = ps.derivatives(ed.load())             # strip symmetry imposed (default)
     ps.OUT = os.path.dirname(OUT)                # priors_search writes to <ps.OUT>/data/
-    ps.run_priors(Dall)                          # same sets as results_priors_search, now symmetric
+    ps.run_priors(Dall)                          # same sets as results/priors_search, now symmetric
     ps.run_dsweep(Dall)
     search, rows = {}, []
     for stage in ('C', 'D'):

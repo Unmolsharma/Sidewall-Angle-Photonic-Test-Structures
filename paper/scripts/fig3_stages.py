@@ -2,7 +2,7 @@
 strips + two widths of the same rib (70 nm slab), without priors and with realistic priors, at 1 pm.
 Unidentifiable cases (CRLB infinite) are drawn in a separate band above the axis instead of at infinity.
 
-Data: results_final/sym_search_1pm/data/priors_table.csv (rib noise factor 1.0)."""
+Data: results/final/sym_search_1pm/data/priors_table.csv (rib noise factor 1.0)."""
 import csv
 import math
 import os
@@ -19,7 +19,7 @@ SETS = [('strip alone', 'strips only', style.C['black'], 'x', ':', -0.18),
 
 def main():
     style.setup()
-    rows = list(csv.DictReader(open(os.path.join(style.REPO, 'results_final/sym_search_1pm/data/priors_table.csv'))))
+    rows = list(csv.DictReader(open(os.path.join(style.REPO, 'results/final/sym_search_1pm/data/priors_table.csv'))))
     val = {(r['stage'], r['prior'], r['set']): float(r['a_deg_h']) for r in rows if r['rib_mult'] == '1.0'}
     fig, (band, ax) = plt.subplots(2, 1, figsize=(style.SINGLE, 2.75), sharex=True,
                                    gridspec_kw=dict(height_ratios=[0.8, 4], hspace=0.02))

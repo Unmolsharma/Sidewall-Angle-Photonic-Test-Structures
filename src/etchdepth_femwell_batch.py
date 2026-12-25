@@ -10,8 +10,8 @@ Structures: strip TE 400-600 nm, strip TM 500 nm, rib TE 300-600 nm at 70 and 90
 New derivatives (central differences at h/2, h, 2h, same mesh r12 and conventions as femwell_batch.py):
   rib:   s   (slab thickness, rib top fixed; h = 2 nm), nsi, nox (h = 0.002)
   strip: nsi, nox
-The w, t, a solves already exist in results_femwell/cache/solves_r12.jsonl and are reused.
-Every solve is appended to results_etchdepth_femwell/cache/solves_r12.jsonl; a restart resumes.
+The w, t, a solves already exist in results/femwell/cache/solves_r12.jsonl and are reused.
+Every solve is appended to results/etchdepth_femwell/cache/solves_r12.jsonl; a restart resumes.
 """
 import json
 import os
@@ -19,7 +19,7 @@ import sys
 
 import femwell_batch as fb
 
-OUT = os.path.join(fb.REPO, 'results_etchdepth_femwell')
+OUT = os.path.join(fb.REPO, 'results', 'etchdepth_femwell')
 CACHE = os.path.join(OUT, 'cache', 'solves_r12.jsonl')
 STRIPS = [('strip', 'TE', w, None) for w in (400, 450, 500, 550, 600)] + [('strip', 'TM', 500, None)]
 RIBS = [('rib', 'TE', w, s) for s in (70, 90) for w in (300, 400, 500, 600)]

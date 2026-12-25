@@ -1,10 +1,10 @@
 """
-femwell solves for the review surrogate check (results_review/data/surrogate_check_design.json, written by
+femwell solves for the review surrogate check (results/review/data/surrogate_check_design.json, written by
 review_surrogate_check.py design). Same solver as montecarlo_batch.py.
 
 Runs in the femwell virtual environment, from src/:
     C:/Users/unmol/.venvs/femwell/Scripts/python.exe review_surrogate_batch.py [max_workers] [battery_floor_percent]
-Writes results_review/cache/solves_r12.jsonl and results_review/logs/surrogate_solves.log
+Writes results/review/cache/solves_r12.jsonl and results/review/logs/surrogate_solves.log
 """
 import json
 import os
@@ -13,7 +13,7 @@ import sys
 import femwell_batch as fb
 import montecarlo_batch as mb
 
-OUT = os.path.join(fb.REPO, 'results_review')
+OUT = os.path.join(fb.REPO, 'results', 'review')
 CACHE = os.path.join(OUT, 'cache', 'solves_r12.jsonl')
 
 

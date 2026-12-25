@@ -148,7 +148,7 @@ if __name__ == "__main__":
     print(f"\nNominal TE0 (production grid) = {solve_neff_slot(RAIL0, 0.22, 0.0):.4f}")
     print("Literature comparison: could not locate a full-text-accessible published neff table "
           "for this exact geometry (search attempted, results paywalled/inaccessible -- see "
-          "notes/progress.md). Computed value (~1.6-1.7) is in the qualitatively expected range "
+          "archive/notes/progress.md). Computed value (~1.6-1.7) is in the qualitatively expected range "
           "commonly cited for slot waveguides at telecom dimensions; the large-gap decoupling "
           "check above is the primary validation evidence.")
 

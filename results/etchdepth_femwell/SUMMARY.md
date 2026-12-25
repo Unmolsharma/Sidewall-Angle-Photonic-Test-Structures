@@ -94,7 +94,7 @@ The strip-only set has 0.036 (0.033 in D): w −0.97, a −0.25 in every stage e
 
 ## Decisions
 
-1. **Engine:** femwell r12, the same mesh and conventions as `results_femwell` (oxide clad,
+1. **Engine:** femwell r12, the same mesh and conventions as `results/femwell` (oxide clad,
    λ = 1.55 µm, n_Si 3.48, n_ox 1.44, no material dispersion; width = bottom width; tilt pivots at
    the bottom of each wall, the slab top for the rib).
 2. **The STOP_REPORT questions were taken as answered by the femwell work:**
@@ -150,7 +150,7 @@ The strip-only set has 0.036 (0.033 in D): w −0.97, a −0.25 in every stage e
     femwell.
   - The near-zero rule is applied within the geometric group (w, t, a, slab, t_d) and the material
     group (n_Si, n_ox) separately, because their units differ.
-  - The earlier w, t, a derivatives were step-checked in `results_femwell` (1/180 fail).
+  - The earlier w, t, a derivatives were step-checked in `results/femwell` (1/180 fail).
 - **Mode picks:** all 216 solves found the mode near the guess, with no fallbacks. TE fraction ≥ 0.966
   for TE and ≤ 0.045 for TM.
 

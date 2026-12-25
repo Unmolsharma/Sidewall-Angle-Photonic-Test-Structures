@@ -1,11 +1,11 @@
 """
-Provenance audit: trace every number in results_final/HEADLINE_NUMBERS.md and results_final/CLAIMS.md
-(strict targets), the superseded results_montecarlo/HEADLINE_NUMBERS.md and every results*/SUMMARY.md to a
+Provenance audit: trace every number in results/final/HEADLINE_NUMBERS.md and results/final/CLAIMS.md
+(strict targets), the superseded results/montecarlo/HEADLINE_NUMBERS.md and every results/*/SUMMARY.md to a
 data file, and list citations and assumptions with their verification status.
 
 Run from src/ (main environment):  python provenance_audit.py        (results docs)
                                    python provenance_audit.py --paper (the LaTeX source in paper/)
-Writes results_final/audit/{AUDIT.md, audit.json}
+Writes results/final/audit/{AUDIT.md, audit.json}
 
 Method
 - Numbers audited: tokens with a decimal point or an exponent (e.g. 0.162, 6.5e-6, 1,009.5); integers
@@ -35,10 +35,10 @@ import re
 import numpy as np
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_final', 'audit')
-HEADLINE = os.path.join(REPO, 'results_montecarlo', 'HEADLINE_NUMBERS.md')       # legacy (superseded), informational
-STRICT = [os.path.join(REPO, 'results_final', 'HEADLINE_NUMBERS.md'), os.path.join(REPO, 'results_final', 'CLAIMS.md')]
-CITATIONS = os.path.join(REPO, 'results_final', 'data', 'citations.json')
+OUT = os.path.join(REPO, 'results', 'final', 'audit')
+HEADLINE = os.path.join(REPO, 'results', 'montecarlo', 'HEADLINE_NUMBERS.md')       # legacy (superseded), informational
+STRICT = [os.path.join(REPO, 'results', 'final', 'HEADLINE_NUMBERS.md'), os.path.join(REPO, 'results', 'final', 'CLAIMS.md')]
+CITATIONS = os.path.join(REPO, 'results', 'final', 'data', 'citations.json')
 NUM = re.compile(r'(?<![\w.])[-−+]?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?:[eE][-−+]?\d+)?(?![\w])')
 PATH = re.compile(r'`([^`]+)`')
 SKIP_DIRS = ('cache', 'provenance', '__pycache__')
@@ -61,12 +61,12 @@ ASSUMPTIONS = [
     ('Etch-depth prior 2 nm', 'realistic priors', 'ASSUMPTION (no verified source)'),
     ('n_ox prior 1e-3', 'realistic priors', 'ASSUMPTION'),
     ('n_Si prior 1e-4', 'realistic priors', 'ASSUMED; basis: bulk-Si uncertainty 8.67e-5 (Frey et al., '
-                                            'arXiv:physics/0606168, Table 1; VERIFIED, results_final/CITATIONS.md)'),
+                                            'arXiv:physics/0606168, Table 1; VERIFIED, results/final/CITATIONS.md)'),
     ('Temperature prior 1 K', 'stage E realistic', 'ASSUMPTION'),
     ('Rib-strip angle link 1, 2, 5 deg', 'priors table', 'ASSUMPTION (scenarios)'),
     ('n_Si 3.48, n_ox 1.44, no dispersion; lambda 1.55 um; t 220 nm', 'all solves', 'ASSUMPTION (nominal values)'),
     ('Strip symmetry: exact R = 1 for oxide-clad strips', 'all CRBs with strips', 'DERIVED (mirror symmetry; '
-     'femwell residuals agree to <= 8.5e-3, results_montecarlo/data/strips_info.json)'),
+     'femwell residuals agree to <= 8.5e-3, results/montecarlo/data/strips_info.json)'),
     ('Monte Carlo truth = nominal; box +-6 CRB sigma; 5 starts', 'mc_results.json', 'METHOD CHOICE'),
 ]
 
@@ -268,7 +268,7 @@ def audit_headline(path):
 
 def citations():
     found = {}
-    files = glob.glob(os.path.join(REPO, 'results*', '*.md')) + glob.glob(os.path.join(REPO, 'src', '*.py'))
+    files = glob.glob(os.path.join(REPO, 'results', '*', '*.md')) + glob.glob(os.path.join(REPO, 'src', '*.py'))
     pat = re.compile(r'(10\.\d{4,9}/[^\s,;)\]"\']+|arXiv:\s?[\w./-]+\d)')
     for f in files:
         for m in pat.findall(open(f, encoding='utf-8', errors='replace').read()):
@@ -283,7 +283,7 @@ def citations():
 
 
 def verified_ids():
-    """Identifiers of the sources marked VERIFIED in results_final/data/citations.json (DOIs and arXiv ids)."""
+    """Identifiers of the sources marked VERIFIED in results/final/data/citations.json (DOIs and arXiv ids)."""
     out = dict(VERIFIED)
     if os.path.exists(CITATIONS):
         for key, c in json.load(open(CITATIONS, encoding='utf-8'))['sources'].items():
@@ -302,7 +302,7 @@ def main():
     strict = {rel(p): audit_headline(p) for p in STRICT if os.path.exists(p)}
     legacy, legacy_fm = audit_headline(HEADLINE)
     summaries, fms = {}, {}
-    for p in sorted(glob.glob(os.path.join(REPO, 'results*', 'SUMMARY.md'))):
+    for p in sorted(glob.glob(os.path.join(REPO, 'results', '*', 'SUMMARY.md'))):
         summaries[rel(p)], fms[rel(p)] = audit_summary(p)
     found, named = citations()
     ver = verified_ids()
@@ -332,12 +332,12 @@ def main():
                   for r in bad]
     L.append('\n## Informational (earlier documents, not regenerated)\n')
     cur = [r for r in legacy if not r['retired']]
-    L.append(f'- `results_montecarlo/HEADLINE_NUMBERS.md` (superseded): {len(cur)} numbers, '
+    L.append(f'- `results/montecarlo/HEADLINE_NUMBERS.md` (superseded): {len(cur)} numbers, '
              f'{sum(not r["source"] for r in cur)} untraced (chance-match rate {legacy_fm:.0%}).')
     for name, rows in summaries.items():
         L.append(f'- `{name}`: {len(rows)} numbers, {sum(not r["source"] for r in rows)} untraced '
                  f'(chance-match rate {fms[name]:.0%}).')
-    L.append('\n## Citations (DOI / arXiv identifiers found in results*/*.md and src/*.py)\n')
+    L.append('\n## Citations (DOI / arXiv identifiers found in results/*/*.md and src/*.py)\n')
     L += ['| identifier | status | where | note |', '|---|---|---|---|']
     L += [f"| {c['id']} | {c['status']} | {', '.join(c['files'][:3])} | {c['note'][:120]} |" for c in cites]
     L.append('\n## Citations given by name only (UNVERIFIED unless the same source is VERIFIED above)\n')
@@ -355,7 +355,7 @@ def main():
 
 
 PAPER = os.path.join(REPO, 'paper')
-PAPER_POOL = [os.path.join(REPO, 'results_final', f) for f in
+PAPER_POOL = [os.path.join(REPO, 'results', 'final', f) for f in
               ('HEADLINE_NUMBERS.md', 'CLAIMS.md', 'ASSUMPTIONS.md', 'CITATIONS.md', 'data/validation.json')]
 
 

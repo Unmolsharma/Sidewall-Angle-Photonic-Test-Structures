@@ -17,7 +17,7 @@ is a numerical check of that.
 
 Runs in the femwell virtual environment, from src/:
     C:/Users/unmol/.venvs/femwell/Scripts/python.exe crosscheck_fields.py
-Writes results_final/data/crosscheck_fields.json
+Writes results/final/data/crosscheck_fields.json
 """
 import json
 import os
@@ -27,7 +27,7 @@ import numpy as np
 import femwell_batch as fb
 from femwell.maxwell.waveguide import compute_modes
 
-OUT = os.path.join(fb.REPO, 'results_final', 'data')
+OUT = os.path.join(fb.REPO, 'results', 'final', 'data')
 DELTA = 0.006
 UNITS = ([('strip', 'TE', w, None) for w in (400, 500, 600)] + [('strip', 'TM', 500, None)] +
          [('rib', 'TE', w, s) for s in (50, 90) for w in (300, 400, 500, 600)])

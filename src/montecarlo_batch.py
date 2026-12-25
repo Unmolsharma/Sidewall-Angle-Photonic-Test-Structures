@@ -1,5 +1,5 @@
 """
-femwell solves at the Monte Carlo surrogate design points (results_montecarlo/data/mc_design.json, written
+femwell solves at the Monte Carlo surrogate design points (results/montecarlo/data/mc_design.json, written
 by montecarlo.py plan).
 
 Runs in the femwell virtual environment, from src/:
@@ -8,7 +8,7 @@ Runs in the femwell virtual environment, from src/:
 Each task is one geometry at absolute values: width (bottom width of the wall, nm), thickness (nm), wall
 angle (deg; 0 for strips, whose angle enters only through the mid-height width under the symmetry), slab
 (nm, ribs), n_Si, n_ox. Same mesh (r12), wavelengths and mode selection as femwell_batch.py. Every solve is
-appended to results_montecarlo/cache/solves_r12.jsonl; a restart resumes. The runner (power and RAM checks)
+appended to results/montecarlo/cache/solves_r12.jsonl; a restart resumes. The runner (power and RAM checks)
 is femwell_batch.run.
 """
 import json
@@ -19,7 +19,7 @@ import time
 import femwell_batch as fb
 from femwell.maxwell.waveguide import compute_modes
 
-OUT = os.path.join(fb.REPO, 'results_montecarlo')
+OUT = os.path.join(fb.REPO, 'results', 'montecarlo')
 CACHE = os.path.join(OUT, 'cache', 'solves_r12.jsonl')
 
 

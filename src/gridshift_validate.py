@@ -8,7 +8,7 @@ rib TE 500 (90 nm slab), cell-exact and anisotropic averaging:
 Compared with femwell in compare_derivatives.py.
 
 Run from src/:  python gridshift_validate.py
-Writes results_anisotropic/data/gridshift_validation.json
+Writes results/anisotropic/data/gridshift_validation.json
 """
 import json
 import os
@@ -21,7 +21,7 @@ from aniso_derivatives import all_geometries, h_geometries
 from recompute_sensitivities import H, FACTORS
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_anisotropic', 'data')
+OUT = os.path.join(REPO, 'results', 'anisotropic', 'data')
 STRUCTS = [('strip', 'TE', 500, None), ('rib', 'TE', 500, None)]
 AVGS = ('cell_exact', 'anisotropic')
 NMAX = 8

@@ -1,6 +1,6 @@
 # Headline numbers (state as of 2026-10-29)
 
-> **Superseded** by `results_final/HEADLINE_NUMBERS.md` (generated from the data files by
+> **Superseded** by `results/final/HEADLINE_NUMBERS.md` (generated from the data files by
 > `src/make_headline_numbers.py`, primary noise 1 pm). This file is kept as the 2026-10-29 record.
 
 These are the numbers we would currently put in the paper, each with its source file (paths relative
@@ -8,7 +8,7 @@ to the repository root). The strip angle is the full-etch sidewall angle, as a 1
 in degrees at derivative step h, with [min–max over h/2, h, 2h].
 
 All current CRBs that include strips impose the exact strip symmetry (R = 1); see
-`results_montecarlo/SUMMARY.md`. **Noise values are placeholders** (σ_neff 6.5e-6, σ_ng 1e-3,
+`results/montecarlo/SUMMARY.md`. **Noise values are placeholders** (σ_neff 6.5e-6, σ_ng 1e-3,
 σ_phase 1e-3 rad, L = 100 µm; none sourced), so every precision below scales with them.
 
 Stages:
@@ -25,18 +25,18 @@ Stages:
 
 | Number | Value | Source |
 |---|---|---|
-| Strip R exact by symmetry, (π/180)/tan 1° | analytic, = 0.9999 to 4 digits (mirror symmetry; see `results_montecarlo/SUMMARY.md`, step 2) | `results_femwell/data/crosscheck_and_ratios.json` (femwell strip R 0.99987–1.0084) |
-| Strip R, femwell residual about exact | TE −2.7e-4 to +1.9e-3; TM up to 8.5e-3 | `results_montecarlo/data/strips_info.json` |
-| Rib R (n_eff), TE 400–600 nm, 90 nm slab | 0.776–0.799 | `results_femwell/data/crosscheck_and_ratios.json` |
-| Rib R (n_eff), all slabs 50–150 nm, 300–600 nm | 0.712–0.873 | `results_femwell/data/crosscheck_and_ratios.json` |
-| Strips-only sets, any size | ∞ (no angle information) | `results_montecarlo/sym_search/data/search.json` |
-| 1° tilt looks like a strip width change of (220 nm·π/180) | 3.84 nm; fitted Monte Carlo slope 3.83–3.84 nm/deg | `results_montecarlo/data/mc_valley.json` |
-| Ring resonance error from a 1° strip tilt treated as width | −711 pm | `results_femwell/data/impact_sidewall_angle.json` |
-| Mesh check r12 vs r8, every derivative | within 0.30% | `results_femwell/data/meshcheck_r12_vs_r8.json` |
+| Strip R exact by symmetry, (π/180)/tan 1° | analytic, = 0.9999 to 4 digits (mirror symmetry; see `results/montecarlo/SUMMARY.md`, step 2) | `results/femwell/data/crosscheck_and_ratios.json` (femwell strip R 0.99987–1.0084) |
+| Strip R, femwell residual about exact | TE −2.7e-4 to +1.9e-3; TM up to 8.5e-3 | `results/montecarlo/data/strips_info.json` |
+| Rib R (n_eff), TE 400–600 nm, 90 nm slab | 0.776–0.799 | `results/femwell/data/crosscheck_and_ratios.json` |
+| Rib R (n_eff), all slabs 50–150 nm, 300–600 nm | 0.712–0.873 | `results/femwell/data/crosscheck_and_ratios.json` |
+| Strips-only sets, any size | ∞ (no angle information) | `results/montecarlo/sym_search/data/search.json` |
+| 1° tilt looks like a strip width change of (220 nm·π/180) | 3.84 nm; fitted Monte Carlo slope 3.83–3.84 nm/deg | `results/montecarlo/data/mc_valley.json` |
+| Ring resonance error from a 1° strip tilt treated as width | −711 pm | `results/femwell/data/impact_sidewall_angle.json` |
+| Mesh check r12 vs r8, every derivative | within 0.30% | `results/femwell/data/meshcheck_r12_vs_r8.json` |
 
 ### Structure search (symmetry imposed)
 
-All from `results_montecarlo/sym_search/data/summary_tables.md`, built from `search.json` and
+All from `results/montecarlo/sym_search/data/summary_tables.md`, built from `search.json` and
 `slab_pairs.json`.
 
 | Number | Value |
@@ -52,7 +52,7 @@ All from `results_montecarlo/sym_search/data/summary_tables.md`, built from `sea
 
 ### Priors (strip + rib70)
 
-All from `results_montecarlo/sym_search/data/priors_table.csv`.
+All from `results/montecarlo/sym_search/data/priors_table.csv`.
 
 | Number | + rib 500 nm | + rib 500 + 300 nm |
 |---|---|---|
@@ -66,7 +66,7 @@ All from `results_montecarlo/sym_search/data/priors_table.csv`.
 
 ### Monte Carlo (stage D, realistic priors, 2,000 sets per case)
 
-All from `results_montecarlo/data/mc_results.json` and `results_montecarlo/data/mc_fits.csv`.
+All from `results/montecarlo/data/mc_results.json` and `results/montecarlo/data/mc_fits.csv`.
 
 | Number | (a) best multi-width, slab 90 | (b) strip + rib 300 + 500, slab 50 | (c) strip + rib 500, slab 50 |
 |---|---|---|---|
@@ -78,7 +78,7 @@ All from `results_montecarlo/data/mc_results.json` and `results_montecarlo/data/
 
 ### Surrogate accuracy and femwell noise
 
-All from `results_montecarlo/data/surrogate_accuracy.json`.
+All from `results/montecarlo/data/surrogate_accuracy.json`.
 
 | Number | Value |
 |---|---|
@@ -90,7 +90,7 @@ All from `results_montecarlo/data/surrogate_accuracy.json`.
 
 | Number | Value | Source |
 |---|---|---|
-| All 372 derivatives | 366 PASS, 3 near-zero PASS, 3 marginal FAIL (2.04–2.25%, all n_g) | `results_montecarlo/sym_search/data/step_check_all.csv` |
+| All 372 derivatives | 366 PASS, 3 near-zero PASS, 3 marginal FAIL (2.04–2.25%, all n_g) | `results/montecarlo/sym_search/data/step_check_all.csv` |
 
 ### Sourced measurement noise (old placeholders vs sourced)
 
@@ -113,7 +113,7 @@ The conversions are ours, not the source's:
 Inputs: λ = 1.55 µm, L = 100 µm, and n_g = 4.26, the largest among the headline structures. No
 published values were found and verified for an FSR/group-index precision or an MZI phase-readout
 precision as such, so those two entries are derived from the same resonance-wavelength precision.
-All numbers below are from `results_montecarlo/noise_sourced/data/noise_sourced.json`.
+All numbers below are from `results/montecarlo/noise_sourced/data/noise_sourced.json`.
 
 | Noise | σ_neff | σ_ng | σ_phase (rad) |
 |---|---|---|---|
@@ -135,7 +135,7 @@ the placeholder noise only.
 
 ### Robustness to the rib 300 nm derivatives
 
-From `results_montecarlo/robustness/data/robustness.json`, written by `src/robustness_rib300.py`.
+From `results/montecarlo/robustness/data/robustness.json`, written by `src/robustness_rib300.py`.
 Each rib 300 nm derivative entry is multiplied by (1 + u), u uniform in ±p, over 2,000 draws. You
 asked for ±3% and ±5%; ±0.3% and ±1% are added because they match the size of the mesh errors.
 
@@ -153,7 +153,7 @@ agree with the remeshed ones within 0.13% (width, thickness, angle and slab; n_e
 2h). The two-width number moves by only +1.3%. So the remeshing noise that spoils the surrogate fits
 (up to ~1e-4 in n_eff between unrelated geometries) mostly cancels in the finite differences. Within
 one stencil, the remeshed solves differ from the fixed-mesh ones by up to 2e-5
-(`results_montecarlo/fixedmesh/cache/solves_r12.jsonl` vs `results_femwell/cache/solves_r12.jsonl`).
+(`results/montecarlo/fixedmesh/cache/solves_r12.jsonl` vs `results/femwell/cache/solves_r12.jsonl`).
 
 **Fragility:** the angle information comes from small differences between nearly parallel rib
 columns.
@@ -172,12 +172,12 @@ caveat.
   edge (0.367° at 50 nm, rising steadily with slab thickness), so a thinner slab might be better still.
   Adding 30 and 40 nm slabs for the 300/500 nm ribs needs the full stencil (w, t, a, slab, n_Si, n_ox
   at h/2, h, 2h: 37 solves per structure, 148 in all), estimated at ~70 min with 2 workers at the
-  measured 58 s per rib solve and worker (`results_montecarlo/cache/solves_r12.jsonl`), over the 1 h
+  measured 58 s per rib solve and worker (`results/montecarlo/cache/solves_r12.jsonl`), over the 1 h
   limit. It was not run.
 - **Slots and SWG are dropped from the main results.** Oxide-clad slots and SWG waveguides are
   mirror-symmetric about mid-height like strips, so they are blind to the sidewall angle in the same
   way (R = 1 by symmetry; femwell slot R 0.9991–1.0015, SWG 0.9988–1.0005,
-  `results_femwell/data/crosscheck_and_ratios.json`). Their earlier numbers are listed as RETIRED
+  `results/femwell/data/crosscheck_and_ratios.json`). Their earlier numbers are listed as RETIRED
   below and were not rechecked with the symmetry imposed.
 
 ## Conditional numbers (only under stated assumptions; not recomputed with the symmetry)
@@ -187,26 +187,26 @@ depth is known (Stage A). That is not the usual process, so none of them is a he
 
 | Number | Value | Source |
 |---|---|---|
-| Strip + 5 ribs, conservative, Stage A | 0.000606° | `results_femwell/data/robustness_checks.json` |
-| Two strip rings + one rib, Stage A | 0.00824° | `results_femwell/data/robustness_checks.json` |
-| Strip + rib70 500 nm, Stage A | 0.00146° | `results_etchdepth_femwell/data/stages.json`, `results_etchdepth_femwell/logs/analysis.log` |
+| Strip + 5 ribs, conservative, Stage A | 0.000606° | `results/femwell/data/robustness_checks.json` |
+| Two strip rings + one rib, Stage A | 0.00824° | `results/femwell/data/robustness_checks.json` |
+| Strip + rib70 500 nm, Stage A | 0.00146° | `results/etchdepth_femwell/data/stages.json`, `results/etchdepth_femwell/logs/analysis.log` |
 
 ## RETIRED
 
 | Number | Where it appeared | Reason |
 |---|---|---|
-| Strip-alone angle CRB 0.612° (0.34–0.612) | `results_femwell/SUMMARY.md`, `COMPARISON.md` | Strip symmetry: true value is ∞; the finite number is derivative noise in R |
-| Strip-alone 1.33°, 1.39° (stages A–E) | `results_etchdepth_femwell/SUMMARY.md`, `results_priors_search/SUMMARY.md` | Same: ∞ under the symmetry |
-| Best strips-only set 0.61–0.68° (0.614°) | `results_priors_search/SUMMARY.md`, `results_montecarlo/SUMMARY.md` step 2 | Same: ∞ for every size |
-| Strip + TM ring 1.17°, 1.36° | `results_etchdepth_femwell/SUMMARY.md` | Strips only: ∞ |
-| Two strip rings 118° (90–427°), 788° | `results_femwell/SUMMARY.md`, `results_etchdepth_femwell/SUMMARY.md` | Strips only: ∞ |
-| Stage C/D strip + one rib = 1.33° / 1.39° ("same as strip alone") | `results_etchdepth_femwell/SUMMARY.md` | Now ∞ without priors (25.1° with realistic priors) |
-| "900x" (1.33° → 0.0015°) and "~1000x", 1,009x (560–1,009x), 2,270x | `results_etchdepth_femwell/SUMMARY.md`, `results_femwell/SUMMARY.md`, `results_priors_search/SUMMARY.md` | Divide by the strip-alone baseline (∞), and assume Stage A |
-| 14,352x (two rings + rib) | `results_femwell/SUMMARY.md` | Divides by the 118° strip baseline |
-| 23x / 51x / 11–14x rib improvement factors, and 320x / 703x | `results_femwell/COMPARISON.md`, `results/CORRECTED_VS_ORIGINAL.md` | Ratios to the strip baseline |
-| "about 4x", "3x", 3.3x, 4.11x, 307.5x, 1.5x, 1.16x | `results_etchdepth_femwell/SUMMARY.md`, `results_priors_search/SUMMARY.md` (T1, T2) | Ratios to strip alone; the denominator is ∞. Compare rib sets with each other instead |
-| Slab gains 1.42e6x, 1,301,591x, 789x and the ordering 70 > 90 > 50 > 110 > 130 > 150 | `results_femwell/SUMMARY.md`, `COMPARISON.md` | Ratios with a singular denominator; replaced by the symmetry-imposed slab tables (two widths: 50 best; best 8: 90 best) |
-| Slot set 0.308° (0.108–0.308), slot gains 33x / 4.6x / 1.7x, 2.6x, 6.8x, 2.0x | `results_femwell/SUMMARY.md`, `COMPARISON.md`, `results/CORRECTED_VS_ORIGINAL.md` | Oxide-clad slots (and SWG) are also mirror-symmetric about mid-height, so the same artifact applies; not rechecked with the symmetry imposed |
-| Best one-etch sets 0.145–0.151° (C) and 0.167–0.176° (D realistic) | `results_priors_search/SUMMARY.md` | Superseded by the symmetry-imposed 0.144° and 0.162–0.174° |
-| Step-2 table 0.400° / 0.414° (strip + rib70 500 + 300) and 0.145 / 0.167 | `results_montecarlo/SUMMARY.md` step 2 | Computed without the symmetry; use 0.419° (C) / 0.428° (E realistic) and 0.144 / 0.162 |
-| B-stage strip + one rib 0.324° (rib70), 0.32–0.35° | `results_etchdepth_femwell/SUMMARY.md` | Superseded by 0.334° with the symmetry |
+| Strip-alone angle CRB 0.612° (0.34–0.612) | `results/femwell/SUMMARY.md`, `COMPARISON.md` | Strip symmetry: true value is ∞; the finite number is derivative noise in R |
+| Strip-alone 1.33°, 1.39° (stages A–E) | `results/etchdepth_femwell/SUMMARY.md`, `results/priors_search/SUMMARY.md` | Same: ∞ under the symmetry |
+| Best strips-only set 0.61–0.68° (0.614°) | `results/priors_search/SUMMARY.md`, `results/montecarlo/SUMMARY.md` step 2 | Same: ∞ for every size |
+| Strip + TM ring 1.17°, 1.36° | `results/etchdepth_femwell/SUMMARY.md` | Strips only: ∞ |
+| Two strip rings 118° (90–427°), 788° | `results/femwell/SUMMARY.md`, `results/etchdepth_femwell/SUMMARY.md` | Strips only: ∞ |
+| Stage C/D strip + one rib = 1.33° / 1.39° ("same as strip alone") | `results/etchdepth_femwell/SUMMARY.md` | Now ∞ without priors (25.1° with realistic priors) |
+| "900x" (1.33° → 0.0015°) and "~1000x", 1,009x (560–1,009x), 2,270x | `results/etchdepth_femwell/SUMMARY.md`, `results/femwell/SUMMARY.md`, `results/priors_search/SUMMARY.md` | Divide by the strip-alone baseline (∞), and assume Stage A |
+| 14,352x (two rings + rib) | `results/femwell/SUMMARY.md` | Divides by the 118° strip baseline |
+| 23x / 51x / 11–14x rib improvement factors, and 320x / 703x | `results/femwell/COMPARISON.md`, `results/corrected/CORRECTED_VS_ORIGINAL.md` | Ratios to the strip baseline |
+| "about 4x", "3x", 3.3x, 4.11x, 307.5x, 1.5x, 1.16x | `results/etchdepth_femwell/SUMMARY.md`, `results/priors_search/SUMMARY.md` (T1, T2) | Ratios to strip alone; the denominator is ∞. Compare rib sets with each other instead |
+| Slab gains 1.42e6x, 1,301,591x, 789x and the ordering 70 > 90 > 50 > 110 > 130 > 150 | `results/femwell/SUMMARY.md`, `COMPARISON.md` | Ratios with a singular denominator; replaced by the symmetry-imposed slab tables (two widths: 50 best; best 8: 90 best) |
+| Slot set 0.308° (0.108–0.308), slot gains 33x / 4.6x / 1.7x, 2.6x, 6.8x, 2.0x | `results/femwell/SUMMARY.md`, `COMPARISON.md`, `results/corrected/CORRECTED_VS_ORIGINAL.md` | Oxide-clad slots (and SWG) are also mirror-symmetric about mid-height, so the same artifact applies; not rechecked with the symmetry imposed |
+| Best one-etch sets 0.145–0.151° (C) and 0.167–0.176° (D realistic) | `results/priors_search/SUMMARY.md` | Superseded by the symmetry-imposed 0.144° and 0.162–0.174° |
+| Step-2 table 0.400° / 0.414° (strip + rib70 500 + 300) and 0.145 / 0.167 | `results/montecarlo/SUMMARY.md` step 2 | Computed without the symmetry; use 0.419° (C) / 0.428° (E realistic) and 0.144 / 0.162 |
+| B-stage strip + one rib 0.324° (rib70), 0.32–0.35° | `results/etchdepth_femwell/SUMMARY.md` | Superseded by 0.334° with the symmetry |

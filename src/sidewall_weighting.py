@@ -21,7 +21,7 @@ reliable (see compare_derivatives.py), so only the SHAPE of w(y) is used here,
 and R is checked against femwell's ratio of FD derivatives.
 
 Run from src/:  python sidewall_weighting.py
-Writes results_anisotropic/data/sidewall_weighting.json
+Writes results/anisotropic/data/sidewall_weighting.json
 """
 import json
 import os
@@ -62,5 +62,5 @@ if __name__ == '__main__':
             print(f"{k:30s} y_c - pivot = {1000*(a['y_centroid']-a['y_pivot']):6.2f} nm of h = {1000*a['wall_height']:.0f} nm   "
                   f"R = {a['R']:.4f}   (dn/da)/(dn/dw) = {a['ratio_nm_per_deg']:+.3f} nm/deg   "
                   f"weight in lower half {100*a['share_lower_half']:.1f}%", flush=True)
-    with open(os.path.join(REPO, 'results_anisotropic', 'data', 'sidewall_weighting.json'), 'w') as f:
+    with open(os.path.join(REPO, 'results', 'anisotropic', 'data', 'sidewall_weighting.json'), 'w') as f:
         json.dump(out, f, indent=1)

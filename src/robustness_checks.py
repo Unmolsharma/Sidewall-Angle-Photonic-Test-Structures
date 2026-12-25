@@ -30,7 +30,7 @@ import numpy as np
 import writeup_numbers as wn
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = os.path.join(REPO, 'results_corrected', 'data')
+D = os.path.join(REPO, 'results', 'corrected', 'data')
 KEY = {('w', 'neff'): 'dneff_dw', ('t', 'neff'): 'dneff_dt', ('a', 'neff'): 'dneff_da',
        ('w', 'ng'): 'dng_dw', ('t', 'ng'): 'dng_dt', ('a', 'ng'): 'dng_da'}
 

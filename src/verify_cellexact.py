@@ -12,7 +12,7 @@ Step 1 check for cellexact_averaging.py: is silicon area conserved?
     the cell centres: fill = (eps - n_ox^2)/(n_si^2 - n_ox^2).
 
 Run from the repo root:  python src/verify_cellexact.py
-Writes results_corrected/data/area_conservation.json
+Writes results/corrected/data/area_conservation.json
 """
 import os
 import json
@@ -25,7 +25,7 @@ import slot_waveguide as sw
 import cellexact_averaging as ce
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_corrected', 'data')
+OUT = os.path.join(REPO, 'results', 'corrected', 'data')
 D2R = np.pi / 180
 
 

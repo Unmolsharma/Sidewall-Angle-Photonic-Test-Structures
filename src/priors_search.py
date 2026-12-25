@@ -2,8 +2,8 @@
 Priors study and structure search on the existing femwell r12 derivatives (no new solves).
 
 Run from src/ (main environment):  python priors_search.py
-Reads   results_femwell/cache/solves_r12.jsonl, results_etchdepth_femwell/cache/solves_r12.jsonl
-Writes  results_priors_search/data/priors.json, priors_table.csv, search.json, search_table.csv
+Reads   results/femwell/cache/solves_r12.jsonl, results/etchdepth_femwell/cache/solves_r12.jsonl
+Writes  results/priors_search/data/priors.json, priors_table.csv, search.json, search_table.csv
 
 Model, parameters, units and stages as in etchdepth_femwell_analysis.py (w, t, d [nm]; a, ar [deg];
 n_Si, n_ox [1e-3]; T [K]). Gaussian priors enter as pseudo-observations: one extra Jacobian row
@@ -27,7 +27,7 @@ import numpy as np
 
 import etchdepth_femwell_analysis as ed
 
-OUT = os.path.join(ed.REPO, 'results_priors_search')
+OUT = os.path.join(ed.REPO, 'results', 'priors_search')
 FACTORS = ed.FACTORS
 STRIP_UNITS = [('strip', pol, w, None) for pol in ('TE', 'TM') for w in (400, 450, 500, 550, 600)]
 RIB_UNITS = [('rib', 'TE', w, s) for s in (30, 40, 50, 70, 90, 110, 130, 150) for w in (300, 400, 500, 600)]  # only units with solves are used

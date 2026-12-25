@@ -1,15 +1,15 @@
 """
-Markdown tables for results_priors_search/SUMMARY.md, built only from the files priors_search.py writes.
+Markdown tables for results/priors_search/SUMMARY.md, built only from the files priors_search.py writes.
 
 Run from src/:  python priors_search_tables.py
-Reads   results_priors_search/data/{priors_table.csv, d_prior_sweep.json, search.json}
-Writes  results_priors_search/data/summary_tables.md
+Reads   results/priors_search/data/{priors_table.csv, d_prior_sweep.json, search.json}
+Writes  results/priors_search/data/summary_tables.md
 """
 import csv
 import json
 import os
 
-D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'results_priors_search', 'data')
+D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'results', 'priors_search', 'data')
 SETS = ['strip alone', 'strip + rib70 (500 nm)', 'strip + rib70 (500 + 300 nm)']
 PRI = ['none', 'd 1 nm', 'd 2 nm', 'd 5 nm', 'n_Si 1e-3', 'n_Si 1e-4', 'n_ox 1e-3', 'n_ox 1e-4', 'n_Si, n_ox 1e-3',
        'n_Si, n_ox 1e-4', 'ar-a 1 deg', 'ar-a 2 deg', 'ar-a 5 deg', 'T 1 K', 'realistic', 'realistic + ar-a 2 deg',

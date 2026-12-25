@@ -1,5 +1,5 @@
 """
-Verbatim quotes (with PDF page numbers) for every literature value, written to results_final/data/citations.json.
+Verbatim quotes (with PDF page numbers) for every literature value, written to results/final/data/citations.json.
 
 The PDFs are not in the repository (copyright). To rerun: download each PDF from the URL in `cites`, extract
 each page with `pdftotext -layout -f P -l P <name>.pdf <name>_pP.txt` into one folder, and pass that folder:
@@ -13,7 +13,7 @@ import re
 import sys
 
 C = sys.argv[1] if len(sys.argv) > 1 else 'cites'
-OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'results_final', 'data', 'citations.json')
+OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'results', 'final', 'data', 'citations.json')
 
 
 def page(f, p):
@@ -202,7 +202,7 @@ cites = {
 }
 unverified = [
     dict(item='published strip n_eff ~2.44-2.45 (500 x 220 nm, TE)', where='src/fullvector_sensitivity.py, src/validate_*.py, '
-         'notes/progress.md', status='UNVERIFIED: no source is named anywhere in the repo; not used for any headline number'),
+         'archive/notes/progress.md', status='UNVERIFIED: no source is named anywhere in the repo; not used for any headline number'),
     dict(item='Baehr-Jones et al., Opt. Express 19, 11529 (2011) and "Low-loss silicon slot waveguides and couplers ..." '
          'Opt. Express 19, 26275 (2011): slot/strip loss ratio', where='src/noise_sourcing.py',
          status='UNVERIFIED (not fetched); only used for slot results, which are dropped'),

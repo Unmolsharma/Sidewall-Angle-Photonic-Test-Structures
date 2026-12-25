@@ -16,8 +16,8 @@ assumptions unchanged:
   4. Figure 3: step-check pass share per family, original vs cell-exact vs new
 
 Run from src/, e.g.
-  python downstream_analysis.py --data ../results_femwell/data --slab rib_slab_sweep_db_femwell.json \
-      --fig ../figures/femwell --label femwell
+  python downstream_analysis.py --data ../results/femwell/data --slab rib_slab_sweep_db_femwell.json \
+      --fig ../results/femwell/figures --label femwell
 Writes <data>/writeup_numbers_<label>.json and <data>/robustness_checks.json
 """
 import argparse
@@ -100,7 +100,7 @@ def original_scripts(D, logs, fig):
 
 
 def fig3(D, fig, label):
-    prev = os.path.join(REPO, 'results_corrected', 'data', 'step_check.csv')
+    prev = os.path.join(REPO, 'results', 'corrected', 'data', 'step_check.csv')
     sets = (('original', prev, 'original', '#c0504d', 'Original averaging'),
             ('cell_exact', prev, 'cell_exact', '#2f6fad', 'Cell-exact averaging'),
             (label, os.path.join(D, 'step_check.csv'), label, '#4f9a55', label.capitalize()))

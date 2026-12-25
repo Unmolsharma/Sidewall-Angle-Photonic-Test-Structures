@@ -1,7 +1,7 @@
 """Fig. 5: CRLB of the two-width set (strip TE 400-600 nm + rib 300 and 500 nm) vs slab thickness, stage D,
 realistic priors, 1 pm; bars span the derivative steps h/2, h, 2h.
 
-Data: results_final/sym_search_1pm/data/slab_pairs.json ('D|realistic')."""
+Data: results/final/sym_search_1pm/data/slab_pairs.json ('D|realistic')."""
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -10,7 +10,7 @@ import style
 
 def main():
     style.setup()
-    P = style.load('results_final/sym_search_1pm/data/slab_pairs.json')['D|realistic']
+    P = style.load('results/final/sym_search_1pm/data/slab_pairs.json')['D|realistic']
     pts = sorted((v['slab'], v['a_deg_h'], v['a_deg_min'], v['a_deg_max']) for k, v in P.items()
                  if 'rib_TE_300' in k and 'rib_TE_500' in k)
     s, a, lo, hi = map(np.array, zip(*pts))

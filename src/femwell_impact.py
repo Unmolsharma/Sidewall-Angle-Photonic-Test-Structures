@@ -15,7 +15,7 @@ Model (linear, femwell derivatives at step h, oxide clad, noise unchanged):
       d lambda = lambda * dn_eff / n_g   (fixed ring length and order)
 
 Run from src/:  python femwell_impact.py
-Writes results_femwell/data/impact_sidewall_angle.json
+Writes results/femwell/data/impact_sidewall_angle.json
 """
 import json
 import os
@@ -25,7 +25,7 @@ import numpy as np
 import fullvector_sensitivity as fv
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = os.path.join(REPO, 'results_femwell', 'data')
+D = os.path.join(REPO, 'results', 'femwell', 'data')
 
 
 def main():

@@ -1,7 +1,7 @@
 # Paper notes (step 1)
 
-Working notes for the arXiv draft. Sources: `results_final/HEADLINE_NUMBERS.md` (cited below as **H:Lnn**, the
-line number in that file at commit b721f15), `results_final/CLAIMS.md` (**C#n**), `results_final/ASSUMPTIONS.md`,
+Working notes for the arXiv draft. Sources: `results/final/HEADLINE_NUMBERS.md` (cited below as **H:Lnn**, the
+line number in that file at commit b721f15), `results/final/CLAIMS.md` (**C#n**), `results/final/ASSUMPTIONS.md`,
 `CITATIONS.md`, `REPRODUCTION.md`, `ENVIRONMENT.md`, and the data files these point to.
 
 ## 1. What was simulated
@@ -9,7 +9,7 @@ line number in that file at commit b721f15), `results_final/CLAIMS.md` (**C#n**)
 - **Solver:** femwell 0.1.12 (scikit-fem 12.0.2, gmsh 4.15.2), finite-element full-vector mode solver on a
   conforming triangular mesh (ENVIRONMENT.md). Mesh "r12": core resolution 0.012 um (**H:L213**). Mode search:
   2 modes near a guess, keep the highest-n_eff mode of the requested polarization (TE fraction > 0.5), fallback 6
-  modes without guess (source in `results_final/data/environment.json`, `femwell_env.solver_source`).
+  modes without guess (source in `results/final/data/environment.json`, `femwell_env.solver_source`).
 - **Geometry:** silicon thickness t = 220 nm (**H:L212**), oxide below and oxide cladding above (n_ox = 1.44
   for both, **H:L209**), n_Si = 3.48 (**H:L208**), no dispersion, wavelength 1.55 um (**H:L210**).
   Width = bottom width of the wall. Sidewall angle = deviation from vertical, top narrower, pivot at the bottom
@@ -32,7 +32,7 @@ line number in that file at commit b721f15), `results_final/CLAIMS.md` (**C#n**)
 
 | Structure | n_eff (TE unless noted) | R (femwell) | Source |
 |---|---|---|---|
-| Strip TE 400/500/600 nm | 2.2297 / 2.4487 / 2.5705 | 1.0001 / 1.0001 / 0.9999 | `results_final/data/crosscheck_fields.json`, `crosschecks.json` |
+| Strip TE 400/500/600 nm | 2.2297 / 2.4487 / 2.5705 | 1.0001 / 1.0001 / 0.9999 | `results/final/data/crosscheck_fields.json`, `crosschecks.json` |
 | Strip TM 500 nm | 1.7682 | 1.0012 | same |
 | Rib 300-600 nm, 50 nm slab | 2.1044-2.6021 | 0.8312-0.8732 | same |
 | Rib 300-600 nm, 90 nm slab | 2.3274-2.6405 | 0.7501-0.7987 | same |
@@ -80,7 +80,7 @@ fits at the ±3 deg box edge, slope 3.842 nm/deg, correlation 1 (**H:L77-L80**).
 500 nm (90 nm slab) resonance by -710.8 pm (**H:L150**), from d lambda = lambda dn_eff/n_g.
 
 **Search:** greedy worse than exhaustive in 7 of 32 stage/prior/slab cases, never better, largest ratio 1.12
-(C#7, `results_final/data/claims_checks.json`).
+(C#7, `results/final/data/claims_checks.json`).
 
 **Robustness (random derivative errors on the rib 300 nm structure):** two-width set ±0.3%: 0.3638-0.4198
 (5-95%), ±1%: 0.3107-0.5131 (**H:L104-L107**); best set ±0.3%: 0.1088-0.1885, ±1%: 0.06996-0.354
@@ -89,7 +89,7 @@ fits at the ±3 deg box edge, slope 3.842 nm/deg, correlation 1 (**H:L77-L80**).
 **Methods (EMpy):** EMpy cell-exact vs femwell over 30 structures, median |relative difference| 0.0474-0.14 by
 derivative; EMpy step check 373 PASS, 222 FAIL, 53 near-zero (C#10, `claims_checks.json`). Derivative noise can
 create false angle information: the best strips-only set gives 0.6135 deg from raw femwell derivatives but is
-infinite with the exact symmetry imposed (C#11, `results_montecarlo/data/strips_info.json`).
+infinite with the exact symmetry imposed (C#11, `results/montecarlo/data/strips_info.json`).
 
 **Other mirror-symmetric guides (limitation/aside only):** slot R 0.99908-1.0015, SWG 0.9988-1.0005 (**H:L153-L156**);
 slot results themselves are retired and will not be reported.
@@ -119,7 +119,7 @@ slot results themselves are retired and will not be reported.
 | 2a. One rib with separate etch angle unidentifiable | C#3 SUPPORTED | ok |
 | 2b. Etch-depth knowledge does not rescue it | C#4 SUPPORTED | ok |
 | 2c. "Only a tight angle link between the etches does" | **not in CLAIMS.md** | evidence: 1 deg link gives 1.247 deg (**H:L47**), which is still well above the two-width set; no claim row says "only". See question 2. |
-| 2c'. Single-rib sentence (replaces "only a tight angle link rescues"; decided 2026-11-03) | not a CLAIMS.md row | All at stage C, 1 pm, strip TE 400-600 + rib 500 nm on the 70 nm slab, from `results_final/sym_search_1pm/data/priors_table.csv` and `d_prior_sweep.json`: no prior: unidentifiable; realistic priors 25.18 deg (H row "Priors table, strip + rib70 (500 nm), stage C, realistic priors"); depth known to 0.01 nm 5.032 deg (**H:L49**); angle link 1 deg 1.247 deg (**H:L47**); two widths of the same rib (500 + 300 nm, same slab), no priors 0.4477 deg (**H:L44**). The user's draft quoted 0.39 deg for two widths, which is the stage D / 50 nm slab value; the stage C / 70 nm value keeps all four numbers at one stage. |
+| 2c'. Single-rib sentence (replaces "only a tight angle link rescues"; decided 2026-11-03) | not a CLAIMS.md row | All at stage C, 1 pm, strip TE 400-600 + rib 500 nm on the 70 nm slab, from `results/final/sym_search_1pm/data/priors_table.csv` and `d_prior_sweep.json`: no prior: unidentifiable; realistic priors 25.18 deg (H row "Priors table, strip + rib70 (500 nm), stage C, realistic priors"); depth known to 0.01 nm 5.032 deg (**H:L49**); angle link 1 deg 1.247 deg (**H:L47**); two widths of the same rib (500 + 300 nm, same slab), no priors 0.4477 deg (**H:L44**). The user's draft quoted 0.39 deg for two widths, which is the stage D / 50 nm slab value; the stage C / 70 nm value keeps all four numbers at one stage. |
 | 2d. Counting rule | reasoning, not a claims row | consistent with C#3 and the stage table; state as an argument, not a result |
 | 3a. Multi-width sets work | C#5 SUPPORTED | ok |
 | 3b. Monte Carlo matches the CRB | C#8 SUPPORTED | ok |
@@ -133,9 +133,9 @@ slot results themselves are retired and will not be reported.
 
 ## 6. Gaps and TODOs
 
-1. **Domain-size convergence:** no data in results_final. Section 4 of the requested outline asks for it.
+1. **Domain-size convergence:** no data in results/final. Section 4 of the requested outline asks for it.
 2. **Strip n_eff validation:** the "2.44-2.45 published" value has no source (UNVERIFIED); the femwell-EMpy n_eff
-   comparison is not in results_final (only derivative differences are). The only verified external value is the
+   comparison is not in results/final (only derivative differences are). The only verified external value is the
    EIM rib value 2.602 (Jiao & Pikus, **H:L195**) vs femwell 2.5707 (rib 500 nm, 90 nm slab,
    `crosscheck_fields.json`); EIM is an approximation, so this is a sanity check only.
 3. **Fig. 4 noise mismatch:** the valley Monte Carlo (case c) exists only at the placeholder noise; cases a and b
@@ -153,7 +153,7 @@ slot results themselves are retired and will not be reported.
 
 | Key | What it is cited for | Verified how |
 |---|---|---|
-| janz2023 | 1 pm / 0.1 pm wavelength precision, 80 pm/K | arXiv full text read; quotes and pages in `results_final/CITATIONS.md` |
+| janz2023 | 1 pm / 0.1 pm wavelength precision, 80 pm/K | arXiv full text read; quotes and pages in `results/final/CITATIONS.md` |
 | frey2006 | n_Si uncertainty 8.67e-5, n_Si 3.48314, dn/dT of Si | arXiv full text (Tables 1, 2, 4); CITATIONS.md |
 | leviton2008 | n of fused silica 1.44502, dn/dT of SiO2 | arXiv full text (Tables 4, 6); CITATIONS.md |
 | johnson2002 | boundary-perturbation formula (method) | APS abstract page + PDF title page; Crossref record |

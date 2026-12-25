@@ -1,19 +1,19 @@
 """
 Literature context for the practical-value comparison (review, step 6): published wafer-scale and die-scale resonance
-and linewidth variation, read from the verified abstracts in results_review/data/literature_records.json, with
+and linewidth variation, read from the verified abstracts in results/review/data/literature_records.json, with
 frequency spreads converted to wavelength by d lambda = lambda^2 d f / c at lambda = 1.55 um. Every number is parsed
 from the stored abstract text (regular expression), not typed here.
 
 Run from src/ (main environment):  python review_practical_context.py
-Writes results_review/data/practical_context.json
+Writes results/review/data/practical_context.json
 """
 import json
 import os
 import re
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LIT = os.path.join(REPO, 'results_review', 'data', 'literature_records.json')
-OUT = os.path.join(REPO, 'results_review', 'data', 'practical_context.json')
+LIT = os.path.join(REPO, 'results', 'review', 'data', 'literature_records.json')
+OUT = os.path.join(REPO, 'results', 'review', 'data', 'practical_context.json')
 LAM, C0 = 1.55e-6, 299792458.0
 
 

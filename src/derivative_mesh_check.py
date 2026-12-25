@@ -56,5 +56,5 @@ if __name__ == '__main__':
             out[f'{g}_{pol}_{W}|dneff/d{p}'] = dict(D=D, production_vs_finest_pct=100 * (vals[0] - finest) / abs(finest))
             print(f"{g}_{pol}_{W:<4} dneff/d{p}: " + '  '.join(f"{m}: {v:+.4e}" for m, v in D.items()) +
                   f"   production vs finest {100*(vals[0]-finest)/abs(finest):+.1f}%", flush=True)
-    with open(os.path.join(REPO, 'results_corrected', 'data', 'derivative_mesh_check.json'), 'w') as f:
+    with open(os.path.join(REPO, 'results', 'corrected', 'data', 'derivative_mesh_check.json'), 'w') as f:
         json.dump(out, f, indent=1)

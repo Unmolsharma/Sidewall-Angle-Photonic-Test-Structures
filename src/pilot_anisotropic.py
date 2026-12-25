@@ -7,7 +7,7 @@ Phase 2 pilot: anisotropic vs cell-exact derivatives for
 Both averagings are computed here through the same code path.
 
 Run from src/:  python pilot_anisotropic.py
-Writes results_anisotropic/data/pilot.json
+Writes results/anisotropic/data/pilot.json
 """
 import json
 import os
@@ -16,7 +16,7 @@ import time
 import aniso_derivatives as ad
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_anisotropic', 'data')
+OUT = os.path.join(REPO, 'results', 'anisotropic', 'data')
 STRUCTS = [('strip', 'TE', 500, None), ('rib', 'TE', 500, None), ('rib', 'TE', 300, 90), ('slot', 'TE', 180, None)]
 FINE = dict(strip=['45/18', '60/24', '90/36'], rib=['45/18', '60/24', '90/36'], slot=['70/28', '100/40'])
 PROD = dict(strip='30/18', rib='30/18', slot='50/20')

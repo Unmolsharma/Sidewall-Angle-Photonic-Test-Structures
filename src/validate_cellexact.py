@@ -15,7 +15,7 @@ Repeats every validation the writeup relies on, with the corrected epsfuncs
      The original 4-config narrow-rib check in rib_validation.py used < 1.0%.
 
 Run from the repo root:  python src/validate_cellexact.py
-Writes results_corrected/data/validation.json
+Writes results/corrected/data/validation.json
 """
 import os
 os.environ.setdefault('OMP_NUM_THREADS', '1')
@@ -34,7 +34,7 @@ import cellexact_averaging as ce
 from rib_validation import rib_eim_neff
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_corrected', 'data')
+OUT = os.path.join(REPO, 'results', 'corrected', 'data')
 
 STRIP_MESHES = [('baseline 1.4x1.2 30/18', 1.4, 1.2, 30, 18), ('larger domain 2.0x1.8', 2.0, 1.8, 30, 18),
                 ('finer core 1.4x1.2 45/18', 1.4, 1.2, 45, 18)]

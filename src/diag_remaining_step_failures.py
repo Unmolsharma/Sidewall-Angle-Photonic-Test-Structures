@@ -80,5 +80,5 @@ if __name__ == '__main__':
         dev = max(abs(D[0] - D[1]), abs(D[2] - D[1])) / abs(D[1])
         out[f'{mode}|{mesh}|dneff/d{p}'] = dict(D=D, max_rel_dev=dev)
         print(f"  {mode:10s} {mesh:24s} dneff/d{p}: {D[0]:.4e} {D[1]:.4e} {D[2]:.4e}  dev {dev:.1%}")
-    with open(os.path.join(REPO, 'results_corrected', 'data', 'diag_remaining_step_failures.json'), 'w') as f:
+    with open(os.path.join(REPO, 'results', 'corrected', 'data', 'diag_remaining_step_failures.json'), 'w') as f:
         json.dump(out, f, indent=1)

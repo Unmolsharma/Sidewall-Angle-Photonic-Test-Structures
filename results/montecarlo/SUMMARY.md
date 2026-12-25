@@ -57,9 +57,9 @@ Sources: `sym_search/data/summary_tables.md` (tables S1–S3), `search.json`, `s
 `logs/sym_search.log`). Strip-angle CRB, deg, at step h [min–max over h/2, h, 2h].
 
 New solves:
-- strip TM index solves: 48 solved, 0 failed (`../results_etchdepth_femwell/logs/striptm_r12.log`);
+- strip TM index solves: 48 solved, 0 failed (`../results/etchdepth_femwell/logs/striptm_r12.log`);
 - rib 300 and 500 nm at 50/110/130/150 nm slabs (slab, n_Si, n_ox steps): 144 solved, 0 failed
-  (`../results_etchdepth_femwell/logs/ribslab_r12.log`).
+  (`../results/etchdepth_femwell/logs/ribslab_r12.log`).
 
 Step check over all 372 derivatives (`sym_search/data/step_check_all.csv`, from
 `src/step_check_all.py`): 366 PASS, 3 PASS near zero, **3 marginal FAIL**, all n_g:
@@ -238,7 +238,7 @@ placeholder noise.
 - **Rib-slab batch, on battery:**
   - It ran with a 25% floor, which is checked only when a new solve is submitted.
   - Two solves took ~3 h each (probably sleep or throttling), so the battery reached 5% before the
-    floor check paused new solves (17:19, `../results_etchdepth_femwell/logs/ribslab_r12.log`).
+    floor check paused new solves (17:19, `../results/etchdepth_femwell/logs/ribslab_r12.log`).
   - A second stall of ~2 h 19 min followed, between 18:37 and 20:56.
   - The results are complete (144/144), but the floor check does not protect against a long
     in-flight solve.
@@ -268,8 +268,8 @@ Equivalently, R = (π/180)/tan 1° = 0.99990 exactly. The finite strips-only num
 come entirely from numerical residuals in R:
 - strip TE alone: 1.33°;
 - best strips-only set: 0.61°;
-- the 0.61-1.39° strip-alone baselines in `results_priors_search`;
-- the strip-baseline numbers in `results_femwell`.
+- the 0.61-1.39° strip-alone baselines in `results/priors_search`;
+- the strip-baseline numbers in `results/femwell`.
 
 So every "rib vs strip alone" ratio has the wrong denominator: the true strip-alone precision is ∞,
 and the right comparison is rib sets against each other. The rib-based results themselves are real:
@@ -364,7 +364,7 @@ unchanged. Each cell gives the median with the 5-95% range below it.
 ### What this means for earlier results
 
 These earlier numbers measure numerical residuals, not physics:
-- strip-alone angle CRBs: 1.33°, 1.39°, 0.61°, 0.612° (strip baseline in `results_femwell`);
+- strip-alone angle CRBs: 1.33°, 1.39°, 0.61°, 0.612° (strip baseline in `results/femwell`);
 - two strip rings: 118°;
 - every "x better than strip alone" ratio.
 

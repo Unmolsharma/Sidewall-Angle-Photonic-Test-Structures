@@ -4,8 +4,8 @@ sidewall-angle (SWA) precision when the rib's partial-etch depth d is an
 UNKNOWN nuisance parameter, optionally with a Gaussian prior on it.
 
 Reads (never writes) data/sensitivity_db.json for the strip records, and
-reads results_etch_depth/data/rib_steps_<MESH>.json produced by
-etch_depth_sims.py for the rib records. All outputs go to results_etch_depth/.
+reads results/etch_depth/data/rib_steps_<MESH>.json produced by
+etch_depth_sims.py for the rib records. All outputs go to results/etch_depth/.
 
 PARAMETERIZATIONS (columns of the Jacobian; units nm, nm, deg, ..., nm)
   orig3 : [w, t, a]                     existing model. Rib t-derivative taken
@@ -59,7 +59,7 @@ from noise_sourcing import RIB_MULTIPLIER_CONSERVATIVE, RIB_MULTIPLIER_OPTIMISTI
 np.random.seed(0)   # nothing below is stochastic; fixed anyway for reproducibility
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_etch_depth')
+OUT = os.path.join(REPO, 'results', 'etch_depth')
 MESH = sys.argv[sys.argv.index('--mesh') + 1] if '--mesh' in sys.argv else 'M0'
 
 D_REF = 130.0                       # nm, nominal etch depth for the 90nm slab
@@ -76,7 +76,7 @@ INK, INK2, GRID = '#0b0b0b', '#52514e', '#e4e3df'
 # probes: one ring (2 observables) or one MZI (1 observable) on one waveguide
 # ---------------------------------------------------------------------------
 def load_strip_probes():
-    with open(os.path.join(REPO, 'data', 'sensitivity_db.json')) as f:
+    with open(os.path.join(REPO, 'results', 'original', 'data', 'sensitivity_db.json')) as f:
         recs = [r for r in json.load(f) if r['geometry'] == 'strip']
     probes = []
     for r in recs:

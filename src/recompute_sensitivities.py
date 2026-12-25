@@ -21,7 +21,7 @@ Stability criterion (decision 2):
   dev <= 2% of that largest |D(h)| (absolute floor). Everything else FAILS
   and is reported, not dropped.
 
-Outputs (results_corrected/data/):
+Outputs (results/corrected/data/):
   sensitivity_db.{json,csv}, probe_db.{json,csv}    cell-exact, same schema as data/
   sensitivity_db_original_rerun.json                 original averaging, rerun here
   rib_slab_sweep_db_{cell_exact,original}.json
@@ -47,7 +47,7 @@ from probe_db import save_db, build_probe_db, STRIP_GRID_SETTINGS, SLOT_GRID_SET
 from extend_db import make_record
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_corrected', 'data')
+OUT = os.path.join(REPO, 'results', 'corrected', 'data')
 
 H = dict(w=5.0, t=2.0, a=1.0)          # original steps
 FACTORS = (0.5, 1.0, 2.0)
@@ -160,8 +160,8 @@ if __name__ == '__main__':
             records.append(make_record(
                 geom, pol, W, as_s(n0, g0, D), gap, GRID[geom],
                 convergence_status=f"{avg} averaging; recomputed {time.strftime('%Y-%m-%d')} "
-                                   "(see results_corrected/data/validation.json)",
-                validation_status=f"{avg} averaging; step-size check in results_corrected/data/step_check.csv"))
+                                   "(see results/corrected/data/validation.json)",
+                validation_status=f"{avg} averaging; step-size check in results/corrected/data/step_check.csv"))
             all_step_rows += step_rows(avg, records[-1]['id'], D)
         sweep = []
         for s, W in SLAB_SWEEP:
@@ -200,7 +200,7 @@ if __name__ == '__main__':
                   f"dev/abs-floor {r['dev_over_abs_floor']:.2f}")
 
     # original rerun vs the stored original database (should reproduce it)
-    with open(os.path.join(REPO, 'data', 'sensitivity_db.json')) as f:
+    with open(os.path.join(REPO, 'results', 'original', 'data', 'sensitivity_db.json')) as f:
         stored = {r['id']: r for r in json.load(f)}
     with open(os.path.join(OUT, 'sensitivity_db_original_rerun.json')) as f:
         rerun = json.load(f)

@@ -3,9 +3,9 @@ Etch-depth / nuisance-parameter study on femwell r12 derivatives: sidewall-angle
 as unknowns are added in stages.
 
 Run from src/ (main environment):  python etchdepth_femwell_analysis.py
-Reads  results_femwell/cache/solves_r12.jsonl          (w, t, a solves)
-       results_etchdepth_femwell/cache/solves_r12.jsonl (slab, n_Si, n_ox solves; etchdepth_femwell_batch.py)
-Writes results_etchdepth_femwell/data/{derivatives,step_check,stages}.json, step_check.csv
+Reads  results/femwell/cache/solves_r12.jsonl          (w, t, a solves)
+       results/etchdepth_femwell/cache/solves_r12.jsonl (slab, n_Si, n_ox solves; etchdepth_femwell_batch.py)
+Writes results/etchdepth_femwell/data/{derivatives,step_check,stages}.json, step_check.csv
 
 Parameters and units (eigenvectors are in these units):
   w   width [nm] (one lithography bias shared by every structure)
@@ -39,8 +39,8 @@ import numpy as np
 import fullvector_sensitivity as fv
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_etchdepth_femwell')
-CACHES = [os.path.join(REPO, 'results_femwell', 'cache', 'solves_r12.jsonl'), os.path.join(OUT, 'cache', 'solves_r12.jsonl')]
+OUT = os.path.join(REPO, 'results', 'etchdepth_femwell')
+CACHES = [os.path.join(REPO, 'results', 'femwell', 'cache', 'solves_r12.jsonl'), os.path.join(OUT, 'cache', 'solves_r12.jsonl')]
 H = dict(w=5.0, t=2.0, a=1.0, s=2.0, nsi=0.002, nox=0.002)
 FACTORS = (0.5, 1.0, 2.0)
 WL0, DLAM = 1.55, 0.005
@@ -75,7 +75,7 @@ def impose_strip_symmetry(Dall):
     """Replace every strip's angle column by its exact first-order value, -t (pi/180) x width column.
     An oxide-clad strip is mirror-symmetric about mid-height, so a wall tilt about the bottom edge acts
     at first order exactly like a width change of -t tan(a); the finite-difference residual R - 1 is
-    numerical noise and otherwise passes for angle information (results_montecarlo/SUMMARY.md, step 2).
+    numerical noise and otherwise passes for angle information (results/montecarlo/SUMMARY.md, step 2).
     Default for every CRB that includes strips from 2026-10-27; results committed before then used the
     computed columns (strip_symmetry=False)."""
     out = {}

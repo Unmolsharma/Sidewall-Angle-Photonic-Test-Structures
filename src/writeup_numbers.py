@@ -9,11 +9,11 @@ Run on the original database first to confirm it reproduces the writeup,
 then on the corrected one:
 
   python writeup_numbers.py --db ../data/sensitivity_db.json \
-      --slab ../results_corrected/data/rib_slab_sweep_db_original.json \
-      --out ../results_corrected/data/writeup_numbers_original.json
-  python writeup_numbers.py --db ../results_corrected/data/sensitivity_db.json \
-      --slab ../results_corrected/data/rib_slab_sweep_db_cell_exact.json \
-      --out ../results_corrected/data/writeup_numbers_corrected.json
+      --slab ../results/corrected/data/rib_slab_sweep_db_original.json \
+      --out ../results/corrected/data/writeup_numbers_original.json
+  python writeup_numbers.py --db ../results/corrected/data/sensitivity_db.json \
+      --slab ../results/corrected/data/rib_slab_sweep_db_cell_exact.json \
+      --out ../results/corrected/data/writeup_numbers_corrected.json
 
 Subsets follow the writeup: the atlas angle statistics, the Spearman
 correlation, the PCA split and the seven-scaling check were stated for the

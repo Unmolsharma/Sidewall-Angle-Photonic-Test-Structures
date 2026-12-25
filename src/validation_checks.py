@@ -1,16 +1,16 @@
 """
 Validation of the femwell model, from committed solves and the cited literature value:
   1. femwell n_eff and n_g at the nominal geometry vs the committed EMpy (cell-exact) database
-     results_corrected/data/sensitivity_db.json, for every structure in both (EMpy is not rerun).
+     results/corrected/data/sensitivity_db.json, for every structure in both (EMpy is not rerun).
   2. femwell n_eff vs the published effective-index-method (EIM) values of Jiao & Pikus (rib 500 nm / 90 nm slab
-     and strip 500 nm, 220 nm, n_Si 3.48, n_ox 1.44), read from results_final/data/citations.json. EIM is an
+     and strip 500 nm, 220 nm, n_Si 3.48, n_ox 1.44), read from results/final/data/citations.json. EIM is an
      approximation, so this is a sanity check, not a reference.
   3. Domain size: n_eff, n_g, the geometric derivatives at step h and R of the two-width headline structures on the
-     1.5x domain (results_final/domain_check, src/domain_check.py) vs the standard domain, and the two-width CRB
+     1.5x domain (results/final/domain_check, src/domain_check.py) vs the standard domain, and the two-width CRB
      (stage D, realistic priors, 1 pm) with the large-domain geometric derivatives in place of the standard ones.
 
 Run from src/ (main environment):  python validation_checks.py
-Writes results_final/data/validation.json
+Writes results/final/data/validation.json
 """
 import json
 import os
@@ -23,8 +23,8 @@ import montecarlo
 import priors_search as ps
 
 REPO = ed.REPO
-OUT = os.path.join(REPO, 'results_final', 'data')
-DOM = os.path.join(REPO, 'results_final', 'domain_check', 'cache', 'solves_r12.jsonl')
+OUT = os.path.join(REPO, 'results', 'final', 'data')
+DOM = os.path.join(REPO, 'results', 'final', 'domain_check', 'cache', 'solves_r12.jsonl')
 TWO = [f'strip_TE_{w}' for w in (400, 450, 500, 550, 600)] + ['rib_TE_300_slab50', 'rib_TE_500_slab50']
 
 
@@ -39,7 +39,7 @@ def main():
     res = {}
 
     # 1. femwell vs EMpy n_eff, n_g
-    E = json.load(open(os.path.join(REPO, 'results_corrected', 'data', 'sensitivity_db.json')))
+    E = json.load(open(os.path.join(REPO, 'results', 'corrected', 'data', 'sensitivity_db.json')))
     cmp_ = {}
     for r in E:
         k = nom_key(r)

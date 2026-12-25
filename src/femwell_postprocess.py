@@ -1,10 +1,10 @@
 """
-Turn the femwell solve cache (results_femwell/cache/solves_<mesh>.jsonl, written
+Turn the femwell solve cache (results/femwell/cache/solves_<mesh>.jsonl, written
 by femwell_batch.py in the femwell venv) into derivatives, step checks and a
 sensitivity database with the same schema as data/sensitivity_db.json.
 
   python femwell_postprocess.py meshcheck            r12 vs r8 for strip TE 500, rib TE 500, air-clad strip TE 500
-  python femwell_postprocess.py database r12         30 structures + slab sweep -> results_femwell/data/
+  python femwell_postprocess.py database r12         30 structures + slab sweep -> results/femwell/data/
 
 Same derivative definitions and step criterion as recompute_sensitivities.py
 (2% relative; near-zero entries, |D(h)| < 10% of the largest |D(h)| for the same
@@ -23,7 +23,7 @@ from probe_db import save_db, build_probe_db
 from recompute_sensitivities import H, FACTORS, DB_STRUCTS, SLAB_SWEEP, step_rows, as_s
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_femwell')
+OUT = os.path.join(REPO, 'results', 'femwell')
 WL0, DLAM = 1.55, 0.005
 WALL = dict(strip=0.22, swg=0.22, slot=0.22, rib=0.13)
 KEYS = {('w', 'neff'): 'dneff_dw', ('t', 'neff'): 'dneff_dt', ('a', 'neff'): 'dneff_da',
@@ -78,7 +78,7 @@ def meshcheck():
     r12, r8 = load('r12'), load('r8')
     # the r12 strip/rib/air reference was computed by femwell_crosscheck.py (same mesh settings,
     # 1-mode search); use the cached batch values when present, else that file
-    ref = json.load(open(os.path.join(REPO, 'results_anisotropic', 'data', 'femwell_derivatives_r12.json')))
+    ref = json.load(open(os.path.join(REPO, 'results', 'anisotropic', 'data', 'femwell_derivatives_r12.json')))
     out, lines = {}, []
     for geom, clad, params in (('strip', 'oxide', 'wta'), ('rib', 'oxide', 'wta'), ('strip', 'air', 'wa')):
         u8, err = unit(r8, geom, 'TE', 500, None, clad, 'r8', params)
@@ -142,8 +142,8 @@ def database(mesh):
         gap = (max(120 - (W - 180), 20)) if geom == 'slot' else None
         s = dict(settings, half_x=1.6) if geom == 'slot' else settings
         records.append(make_record(geom, pol, W, as_s(n0, g0, D), gap, s,
-                                   convergence_status=f'femwell {mesh}; mesh check in results_femwell/data/meshcheck_r12_vs_r8.json',
-                                   validation_status='femwell; step-size check in results_femwell/data/step_check.csv'))
+                                   convergence_status=f'femwell {mesh}; mesh check in results/femwell/data/meshcheck_r12_vs_r8.json',
+                                   validation_status='femwell; step-size check in results/femwell/data/step_check.csv'))
         steps += step_rows('femwell', records[-1]['id'], D)
     for s_nm, W in SLAB_SWEEP:
         u, err = unit(rows, 'rib', 'TE', W, s_nm, 'oxide', mesh)

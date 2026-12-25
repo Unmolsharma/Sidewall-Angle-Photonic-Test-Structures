@@ -5,7 +5,7 @@
 (Numbers in the RETIRED table are not audited: they are listed as retired, with the file where they appeared.) Chance-match rate of the cited files (share of random 3-digit numbers that would "trace"): 5%.
 
 
-## results_etchdepth_femwell/SUMMARY.md: 286 numbers, 237 traced, **49 untraced**
+## results/etchdepth_femwell/SUMMARY.md: 286 numbers, 237 traced, **49 untraced**
 
 Chance-match rate of the pools: 37% (each section is checked against the files it cites; a section citing no file uses the folder data/ and logs/).
 
@@ -61,7 +61,7 @@ Chance-match rate of the pools: 37% (each section is checked against the files i
 | 172 | 6.45e-6 | / σ_neff (ring) / 6.5e-6 / **placeholder**, no source. STOP_REPORT notes that 10 pm resonance precision gives σ_neff ≈ n_g × 6.45e-6 ≈ 2.6e- |
 | 172 | 2.6e-5 | / σ_neff (ring) / 6.5e-6 / **placeholder**, no source. STOP_REPORT notes that 10 pm resonance precision gives σ_neff ≈ n_g × 6.45e-6 ≈ 2.6e- |
 
-## results_femwell/SUMMARY.md: 334 numbers, 274 traced, **60 untraced**
+## results/femwell/SUMMARY.md: 334 numbers, 274 traced, **60 untraced**
 
 Chance-match rate of the pools: 20% (each section is checked against the files it cites; a section citing no file uses the folder data/ and logs/).
 
@@ -128,7 +128,7 @@ Chance-match rate of the pools: 20% (each section is checked against the files i
 | 280 | 3.42e-4 | per degree at 50 nm vs -3.00e-4 at 150 nm; dn_eff/dw 1.21e-3 vs 3.42e-4 per nm). 70 nm balances |
 | 299 | 1.2 | - SWG gain 1.5x (1.2-1.6x) vs 1.0x: still a negative control. |
 
-## results_montecarlo/SUMMARY.md: 311 numbers, 309 traced, **2 untraced**
+## results/montecarlo/SUMMARY.md: 311 numbers, 309 traced, **2 untraced**
 
 Chance-match rate of the pools: 22% (each section is checked against the files it cites; a section citing no file uses the folder data/ and logs/).
 
@@ -137,7 +137,7 @@ Chance-match rate of the pools: 22% (each section is checked against the files i
 | 29 | 2306.15643 | - One verified source: Janz et al., arXiv:2306.15643, with 0.1 pm (laser repeatability) and 1 pm |
 | 204 | 1.4826 | / robust std (1.4826·MAD) / 0.143 / 0.364 / 3.75 / |
 
-## results_priors_search/SUMMARY.md: 271 numbers, 268 traced, **3 untraced**
+## results/priors_search/SUMMARY.md: 271 numbers, 268 traced, **3 untraced**
 
 Chance-match rate of the pools: 28% (each section is checked against the files it cites; a section citing no file uses the folder data/ and logs/).
 
@@ -151,19 +151,19 @@ Chance-match rate of the pools: 28% (each section is checked against the files i
 
 | identifier | status | where | note |
 |---|---|---|---|
-| 10.48550/arXiv.2306.15643 | VERIFIED | results_montecarlo/HEADLINE_NUMBERS.md, src/noise_sourced.py, src/provenance_audit.py | Janz et al. 2023 (arXiv:2306.15643 v1): full text read on 2026-10-29; "±0.1 pm repeatability of the laser" (Fig. 6 discu |
-| arXiv:0805.0091 | UNVERIFIED | results_etchdepth_femwell/SUMMARY.md, results_priors_search/SUMMARY.md, src/etchdepth_femwell_analysis.py |  |
-| arXiv:2306.15643 | VERIFIED | results_montecarlo/HEADLINE_NUMBERS.md, results_montecarlo/SUMMARY.md, src/noise_sourced.py | same as 10.48550/arXiv.2306.15643 |
-| arXiv:physics/0606168 | UNVERIFIED | results_etchdepth_femwell/SUMMARY.md, results_priors_search/SUMMARY.md, src/provenance_audit.py |  |
+| 10.48550/arXiv.2306.15643 | VERIFIED | results/montecarlo/HEADLINE_NUMBERS.md, src/noise_sourced.py, src/provenance_audit.py | Janz et al. 2023 (arXiv:2306.15643 v1): full text read on 2026-10-29; "±0.1 pm repeatability of the laser" (Fig. 6 discu |
+| arXiv:0805.0091 | UNVERIFIED | results/etchdepth_femwell/SUMMARY.md, results/priors_search/SUMMARY.md, src/etchdepth_femwell_analysis.py |  |
+| arXiv:2306.15643 | VERIFIED | results/montecarlo/HEADLINE_NUMBERS.md, results/montecarlo/SUMMARY.md, src/noise_sourced.py | same as 10.48550/arXiv.2306.15643 |
+| arXiv:physics/0606168 | UNVERIFIED | results/etchdepth_femwell/SUMMARY.md, results/priors_search/SUMMARY.md, src/provenance_audit.py |  |
 
 ## Citations given by name only (all UNVERIFIED unless listed above)
 
-- `results_anisotropic/METHOD_COMPARISON.md`: | Perturbation | Boundary-perturbation integral (Johnson et al. 2002) from EMpy fields on a boundary-aligned grid; refine 1 and 2 | `src/perturbation_
-- `results_etchdepth_femwell/SUMMARY.md`: Proc. SPIE 6273, 62732J (2006), arXiv:physics/0606168, Table 4.
-- `results_etch_depth/STOP_REPORT.md`: | Slot noise multiplier | 4× | `noise_sourcing.py` | Baehr-Jones et al., Opt. Express 19, 11529 (2011); Opt. Express 19, 26275 (2011) |
-- `results_montecarlo/HEADLINE_NUMBERS.md`: then demand about 1 mK temperature stability (Janz et al. quote ~80 pm/K) and derivatives accurate far
-- `results_montecarlo/SUMMARY.md`: - One verified source: Janz et al., arXiv:2306.15643, with 0.1 pm (laser repeatability) and 1 pm
-- `results_priors_search/SUMMARY.md`: | n_Si | 1e-3, 1e-4 | 1e-4 | **sourced for bulk crystalline Si:** absolute index uncertainty 8.67e-5 at 1.5 µm, 295 K (Frey, Leviton, Madison, Proc. S
+- `results/anisotropic/METHOD_COMPARISON.md`: | Perturbation | Boundary-perturbation integral (Johnson et al. 2002) from EMpy fields on a boundary-aligned grid; refine 1 and 2 | `src/perturbation_
+- `results/etchdepth_femwell/SUMMARY.md`: Proc. SPIE 6273, 62732J (2006), arXiv:physics/0606168, Table 4.
+- `results/etch_depth/STOP_REPORT.md`: | Slot noise multiplier | 4× | `noise_sourcing.py` | Baehr-Jones et al., Opt. Express 19, 11529 (2011); Opt. Express 19, 26275 (2011) |
+- `results/montecarlo/HEADLINE_NUMBERS.md`: then demand about 1 mK temperature stability (Janz et al. quote ~80 pm/K) and derivatives accurate far
+- `results/montecarlo/SUMMARY.md`: - One verified source: Janz et al., arXiv:2306.15643, with 0.1 pm (laser repeatability) and 1 pm
+- `results/priors_search/SUMMARY.md`: | n_Si | 1e-3, 1e-4 | 1e-4 | **sourced for bulk crystalline Si:** absolute index uncertainty 8.67e-5 at 1.5 µm, 295 K (Frey, Leviton, Madison, Proc. S
 - `src/anisotropic_averaging.py`: What this module does (Farjadpour et al., Opt. Lett. 31, 2972 (2006);
 - `src/anisotropic_averaging.py`: Kottke et al., PRE 77, 036611 (2008); the Meep scheme):
 - `src/etchdepth_femwell_analysis.py`: DNDT_SI = 1.86e-4   # 1.87e-4 (1.5 um), 1.78e-4 (2.0 um): Frey, Leviton, Madison, Proc. SPIE 6273, 62732J (2006), Table 4
@@ -186,9 +186,9 @@ Chance-match rate of the pools: 28% (each section is checked against the files i
 | Rib noise multiplier 1.0x (conservative) / 0.2x (optimistic) | all rib rows | 0.2x from a wide-rib loss ratio quoted in src/noise_sourcing.py (citation UNVERIFIED) |
 | Etch-depth prior 2 nm | realistic priors | ASSUMPTION (no verified source) |
 | n_ox prior 1e-3 | realistic priors | ASSUMPTION |
-| n_Si prior 1e-4 | realistic priors | quoted from Frey et al. (arXiv:physics/0606168) in results_priors_search/SUMMARY.md; citation UNVERIFIED in this audit |
+| n_Si prior 1e-4 | realistic priors | quoted from Frey et al. (arXiv:physics/0606168) in results/priors_search/SUMMARY.md; citation UNVERIFIED in this audit |
 | Temperature prior 1 K | stage E realistic | ASSUMPTION |
 | Rib-strip angle link 1, 2, 5 deg | priors table | ASSUMPTION (scenarios) |
 | n_Si 3.48, n_ox 1.44, no dispersion; lambda 1.55 um; t 220 nm | all solves | ASSUMPTION (nominal values) |
-| Strip symmetry: exact R = 1 for oxide-clad strips | all CRBs with strips | DERIVED (mirror symmetry; femwell residuals agree to <= 8.5e-3, results_montecarlo/data/strips_info.json) |
+| Strip symmetry: exact R = 1 for oxide-clad strips | all CRBs with strips | DERIVED (mirror symmetry; femwell residuals agree to <= 8.5e-3, results/montecarlo/data/strips_info.json) |
 | Monte Carlo truth = nominal; box +-6 CRB sigma; 5 starts | mc_results.json | METHOD CHOICE |

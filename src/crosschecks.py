@@ -1,6 +1,6 @@
 """
 Analytic cross-checks of femwell results, from the raw solve caches (no derived files except
-results_final/data/crosscheck_fields.json from crosscheck_fields.py).
+results/final/data/crosscheck_fields.json from crosscheck_fields.py).
 
   1. Width/angle equivalence of a strip: a tilt a about the bottom edge moves the wall at height y by
      y tan(a), so the mirror-symmetric strip sees a width change -t tan(a) (t = 220 nm). Central differences
@@ -12,13 +12,13 @@ results_final/data/crosscheck_fields.json from crosscheck_fields.py).
      squares over strip TE 400-600 n_eff and n_g), used to predict the rib TE 500 nm (90 nm slab); resonance
      error d lambda = lambda * (predicted - true) dn_eff / n_g(rib), lambda = 1550 nm. Noise weights: the
      placeholders (as in the original femwell_impact.py) and the sourced 1 pm level.
-  4. Mesh check: derivatives at step h on the r12 and r8 meshes (results_femwell/cache/solves_{r12,r8}.jsonl),
+  4. Mesh check: derivatives at step h on the r12 and r8 meshes (results/femwell/cache/solves_{r12,r8}.jsonl),
      oxide-clad strip and rib TE 500 nm (the air-clad strip was solved on r8 only).
   5. R of the other mirror-symmetric guides (slot, SWG) and of the air-clad strip TE 500 nm (r8 mesh), same
      definition as 2.
 
 Run from src/ (main environment):  python crosschecks.py
-Writes results_final/data/crosschecks.json
+Writes results/final/data/crosschecks.json
 """
 import json
 import os
@@ -30,8 +30,8 @@ import fullvector_sensitivity as fv
 import priors_search as ps
 
 REPO = ed.REPO
-OUT = os.path.join(REPO, 'results_final', 'data')
-FCACHE = os.path.join(REPO, 'results_femwell', 'cache')
+OUT = os.path.join(REPO, 'results', 'final', 'data')
+FCACHE = os.path.join(REPO, 'results', 'femwell', 'cache')
 T, LAM_NM, HA = 220.0, 1550.0, 1.0
 
 

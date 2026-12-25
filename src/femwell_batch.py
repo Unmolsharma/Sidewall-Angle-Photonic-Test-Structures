@@ -61,7 +61,7 @@ DLAM = 0.005
 WLS = (WL0, WL0 + DLAM, WL0 - DLAM)
 MESH = {'r12': (0.012, 0.3, 0.2), 'r8': (0.008, 0.3, 0.2)}
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_femwell')
+OUT = os.path.join(REPO, 'results', 'femwell')
 
 DB_STRUCTS = ([('strip', 'TE', w) for w in (400, 450, 500, 550, 600)] +
               [('strip', 'TM', w) for w in (400, 450, 500, 550, 600)] +
@@ -320,7 +320,7 @@ def _collect(k, r, cache, failed, logpath):
 # ---------------------------------------------------------------------------
 def guesses():
     """EMpy cell-exact n_eff per structure, used only as the mode-search guess."""
-    d = os.path.join(REPO, 'results_corrected', 'data')
+    d = os.path.join(REPO, 'results', 'corrected', 'data')
     g = {(r['geometry'], r['polarization'], r['width_nm'], None): r['neff']
          for r in json.load(open(os.path.join(d, 'sensitivity_db.json')))}
     for e in json.load(open(os.path.join(d, 'rib_slab_sweep_db_cell_exact.json'))):

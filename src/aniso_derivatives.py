@@ -67,7 +67,7 @@ def solve(task):
     return task, an.SOLVERS[avg][geom](w, t, a, wl, pol, **kw)
 
 
-def run(tasks, procs=4, label=''):  # Pool(4) was fastest on this laptop (results_anisotropic/data/timing.json)
+def run(tasks, procs=4, label=''):  # Pool(4) was fastest on this laptop (results/anisotropic/data/timing.json)
     t0 = time.time()
     tasks = list(dict.fromkeys(tasks))
     res = {}

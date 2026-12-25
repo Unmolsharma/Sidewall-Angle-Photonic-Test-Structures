@@ -30,7 +30,7 @@ breaks the near-degeneracy found with TE rings alone.
 An independent effective-index-method (EIM) slab calculation (no EMpy
 dependency) is included as a cross-check for the new TM-mode solve, since
 no directly-comparable published TM0 reference for exactly 500x220nm SOI
-at 1550nm was found in literature search (see notes/progress.md).
+at 1550nm was found in literature search (see archive/notes/progress.md).
 """
 import numpy as np
 from scipy.optimize import brentq

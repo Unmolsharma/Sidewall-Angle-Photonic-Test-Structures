@@ -2,12 +2,12 @@
 Step 6c cross-check and angle/width ratios on the femwell database.
 
   - femwell batch n_eff derivatives (strip/rib TE 500) vs the earlier femwell_crosscheck r12 run and
-    vs EMpy grid-shift averaging (results_anisotropic/data/gridshift_validation.json; no new EMpy runs)
+    vs EMpy grid-shift averaging (results/anisotropic/data/gridshift_validation.json; no new EMpy runs)
   - (dn/da)/(dn/dw) and R = that / (-h tan 1 deg) for every structure and every slab-sweep rib,
     h = height of the tilted wall (220 nm; rib 220 nm - slab)
 
 Run from src/:  python femwell_crosscheck_ratios.py
-Writes results_femwell/data/crosscheck_and_ratios.json
+Writes results/femwell/data/crosscheck_and_ratios.json
 """
 import json
 import os
@@ -15,8 +15,8 @@ import os
 import numpy as np
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = os.path.join(REPO, 'results_femwell', 'data')
-A = os.path.join(REPO, 'results_anisotropic', 'data')
+D = os.path.join(REPO, 'results', 'femwell', 'data')
+A = os.path.join(REPO, 'results', 'anisotropic', 'data')
 
 
 def main():

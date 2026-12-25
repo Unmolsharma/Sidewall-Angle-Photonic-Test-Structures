@@ -15,7 +15,7 @@ angle/width ratio within 3%.
 
 Run from src/ after femwell_crosscheck.py and gridshift_validate.py:
     python compare_derivatives.py
-Writes results_anisotropic/data/derivative_method_comparison.json
+Writes results/anisotropic/data/derivative_method_comparison.json
 """
 import json
 import os
@@ -28,7 +28,7 @@ import cellexact_averaging as ce
 import perturbation_derivatives as pd
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = os.path.join(REPO, 'results_anisotropic', 'data')
+D = os.path.join(REPO, 'results', 'anisotropic', 'data')
 H = dict(w=5.0, t=2.0, a=1.0)
 WALL = dict(strip=0.22, rib=0.13)
 

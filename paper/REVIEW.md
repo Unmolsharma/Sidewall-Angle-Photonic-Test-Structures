@@ -1,16 +1,16 @@
 # Review of the draft
 
-v1 (reviewed 2026-11-03) is archived in `paper/archive/v1/`. This file covers v2 and the changes after the external
+v1 (reviewed 2026-11-03) is archived in `archive/paper/v1/`. This file covers v2 and the changes after the external
 reviews of the 2026-11-08 and 2026-11-10 drafts. Numbers are checked by `python src/provenance_audit.py --paper`
-(report: `results_final/audit/PAPER_AUDIT.md`); the review analyses are summarized in `results_review/SUMMARY.md` and
-are rows L-Z of `results_final/HEADLINE_NUMBERS.md`.
+(report: `results/final/audit/PAPER_AUDIT.md`); the review analyses are summarized in `results/review/SUMMARY.md` and
+are rows L-Z of `results/final/HEADLINE_NUMBERS.md`.
 
 ## Audit result (2026-11-10)
 
 - Paper: 594 numbers with a decimal point or exponent, **0 untraced**. The pool's chance-match rate is 62%, so a TRACED
   verdict alone is weak evidence; the numbers written in the last two rounds (67 + 30) were also checked one by one
   against their own JSON paths: **0 mismatches**.
-- HEADLINE_NUMBERS.md: 3964 numbers, 0 untraced; CLAIMS.md: 39, 0 untraced; results_review/SUMMARY.md: 474, 0 untraced.
+- HEADLINE_NUMBERS.md: 3964 numbers, 0 untraced; CLAIMS.md: 39, 0 untraced; results/review/SUMMARY.md: 474, 0 untraced.
 - Compilation: `latexmk -pdf main.tex` runs without errors, undefined references or citations (14 pages); eight overfull
   boxes of 0.94-1.45 pt remain (empty boxes, as before). Placeholders are yellow `	odo` boxes (set `inaltrue` in
   main.tex to hide them).

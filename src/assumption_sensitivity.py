@@ -2,7 +2,7 @@
 Sensitivity of the headline strip-angle CRBs to each assumed input, varied one at a time (x0.5 and x2, or the
 stated alternative), at the primary noise level (sourced 1 pm) and stage D, realistic priors.
 
-Headline sets (read from results_final/sym_search_1pm/data):
+Headline sets (read from results/final/sym_search_1pm/data):
   best   best one-etch set of 8 structures over all slabs (search.json, 'D|realistic', one_etch_overall['8'])
   two    strip TE 400-600 + rib 300 + 500 nm at the best slab for a two-width set (slab_pairs.json, 'D|realistic')
 
@@ -21,7 +21,7 @@ Not varied (would need new solves; listed as NOT EVALUATED): wavelength step of 
 nominal n_Si / n_ox, trapezoid wall shape (no rounding), pivot location of the angle, material dispersion.
 
 Run from src/ (main environment):  python assumption_sensitivity.py
-Writes results_final/data/assumption_sensitivity.json
+Writes results/final/data/assumption_sensitivity.json
 """
 import copy
 import json
@@ -34,8 +34,8 @@ import fullvector_sensitivity as fv
 import priors_search as ps
 
 REPO = ed.REPO
-SRC = os.path.join(REPO, 'results_final', 'sym_search_1pm', 'data')
-OUT = os.path.join(REPO, 'results_final', 'data')
+SRC = os.path.join(REPO, 'results', 'final', 'sym_search_1pm', 'data')
+OUT = os.path.join(REPO, 'results', 'final', 'data')
 RM = ('ring', 'mzi')
 BASE = dict(sl=1e-12, L=100e-6, ng=4.26, phase_mult=1.0)
 

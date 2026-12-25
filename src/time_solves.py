@@ -11,7 +11,7 @@ Each configuration runs in a fresh subprocess (`python time_solves.py worker ...
 so the BLAS thread setting takes effect before numpy is imported.
 
 Run from src/:  python time_solves.py
-Writes results_anisotropic/data/timing.json
+Writes results/anisotropic/data/timing.json
 """
 import json
 import os
@@ -102,6 +102,6 @@ if __name__ == '__main__':
         print(f"  {k:24s} {v:.1f} min")
     res['fastest'] = min(est, key=est.get)
     print(f"fastest: {res['fastest']}")
-    os.makedirs(os.path.join(REPO, 'results_anisotropic', 'data'), exist_ok=True)
-    with open(os.path.join(REPO, 'results_anisotropic', 'data', 'timing.json'), 'w') as f:
+    os.makedirs(os.path.join(REPO, 'results', 'anisotropic', 'data'), exist_ok=True)
+    with open(os.path.join(REPO, 'results', 'anisotropic', 'data', 'timing.json'), 'w') as f:
         json.dump(res, f, indent=1)

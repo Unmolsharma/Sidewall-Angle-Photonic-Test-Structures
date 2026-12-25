@@ -1,7 +1,7 @@
 """
 Etch-depth nuisance study: numerical checks on the new rib derivatives.
 
-Reads results_etch_depth/data/{rib_steps_<MESH>,mesh_check,dlam_check}.json
+Reads results/etch_depth/data/{rib_steps_<MESH>,mesh_check,dlam_check}.json
 (written by etch_depth_sims.py) and writes pass/fail tables as CSV next to
 them. Criterion (as specified): 2% relative agreement.
 
@@ -26,7 +26,7 @@ import csv
 import numpy as np
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DATA = os.path.join(REPO, 'results_etch_depth', 'data')
+DATA = os.path.join(REPO, 'results', 'etch_depth', 'data')
 TOL = 0.02
 PARAMS = ('w', 't', 'a', 'd')
 

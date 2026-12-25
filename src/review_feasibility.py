@@ -23,7 +23,7 @@ This is the exact Schur complement of the Fisher matrix with every offset an exp
                or of all other structures replaced by the surrogate
 
 Run from src/ (main environment):  python review_feasibility.py [ablation]
-Writes results_review/data/feasibility.json and feasibility_ablation.json
+Writes results/review/data/feasibility.json and feasibility_ablation.json
 """
 import itertools
 import json

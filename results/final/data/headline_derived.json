@@ -4,7 +4,7 @@
   "value": 0.007753093723063653,
   "formula": "max |rib300_derivative_rel_diff_fixed_vs_remeshed|",
   "inputs": [
-   "results_montecarlo/robustness/data/robustness_1pm.json"
+   "results/montecarlo/robustness/data/robustness_1pm.json"
   ]
  },
  {
@@ -12,7 +12,7 @@
   "value": 0.0013479928829513987,
   "formula": "max |rib300_derivative_rel_diff_fixed_vs_remeshed|",
   "inputs": [
-   "results_montecarlo/robustness/data/robustness_1pm.json"
+   "results/montecarlo/robustness/data/robustness_1pm.json"
   ]
  },
  {
@@ -20,7 +20,7 @@
   "value": 2.7483870967741936e-06,
   "formula": "sigma_neff = n_g sigma_lambda / lambda, sigma_lambda 1 pm, lambda 1.55 um, L 100 um, n_g 4.26",
   "inputs": [
-   "results_montecarlo/noise_sourced/data/noise_sourced.json"
+   "results/montecarlo/noise_sourced/data/noise_sourced.json"
   ]
  },
  {
@@ -28,7 +28,7 @@
   "value": 0.0010682448301570023,
   "formula": "sigma_ng = sqrt(2) sigma_lambda n_g^2 L / lambda^2, sigma_lambda 1 pm, lambda 1.55 um, L 100 um, n_g 4.26",
   "inputs": [
-   "results_montecarlo/noise_sourced/data/noise_sourced.json"
+   "results/montecarlo/noise_sourced/data/noise_sourced.json"
   ]
  },
  {
@@ -36,7 +36,7 @@
   "value": 0.0011141048661221658,
   "formula": "sigma_phase = 2 pi n_g L sigma_lambda / lambda^2 (MZI fringe read like a ring resonance), sigma_lambda 1 pm, lambda 1.55 um, L 100 um, n_g 4.26",
   "inputs": [
-   "results_montecarlo/noise_sourced/data/noise_sourced.json"
+   "results/montecarlo/noise_sourced/data/noise_sourced.json"
   ]
  },
  {
@@ -44,7 +44,7 @@
   "value": 2.748387096774194e-07,
   "formula": "same formula, sigma_lambda 0.1 pm",
   "inputs": [
-   "results_montecarlo/noise_sourced/data/noise_sourced.json"
+   "results/montecarlo/noise_sourced/data/noise_sourced.json"
   ]
  },
  {
@@ -52,7 +52,7 @@
   "value": 0.00010682448301570025,
   "formula": "same formula, sigma_lambda 0.1 pm",
   "inputs": [
-   "results_montecarlo/noise_sourced/data/noise_sourced.json"
+   "results/montecarlo/noise_sourced/data/noise_sourced.json"
   ]
  },
  {
@@ -60,7 +60,7 @@
   "value": 0.00011141048661221659,
   "formula": "same formula, sigma_lambda 0.1 pm",
   "inputs": [
-   "results_montecarlo/noise_sourced/data/noise_sourced.json"
+   "results/montecarlo/noise_sourced/data/noise_sourced.json"
   ]
  },
  {
@@ -68,7 +68,7 @@
   "value": 1.25,
   "formula": "sigma_lambda / (pm per K), both quoted above",
   "inputs": [
-   "results_final/data/citations.json"
+   "results/final/data/citations.json"
   ]
  },
  {
@@ -76,7 +76,7 @@
   "value": 3.8401142842078686,
   "formula": "220 nm \u00d7 tan(1\u00b0)",
   "inputs": [
-   "results_final/data/crosschecks.json"
+   "results/final/data/crosschecks.json"
   ]
  },
  {
@@ -84,7 +84,7 @@
   "value": 428,
   "formula": "count of rows",
   "inputs": [
-   "results_montecarlo/sym_search/data/step_check_all.csv"
+   "results/montecarlo/sym_search/data/step_check_all.csv"
   ]
  },
  {
@@ -92,7 +92,7 @@
   "value": 3,
   "formula": "count of rows with this verdict",
   "inputs": [
-   "results_montecarlo/sym_search/data/step_check_all.csv"
+   "results/montecarlo/sym_search/data/step_check_all.csv"
   ]
  },
  {
@@ -100,7 +100,7 @@
   "value": 422,
   "formula": "count of rows with this verdict",
   "inputs": [
-   "results_montecarlo/sym_search/data/step_check_all.csv"
+   "results/montecarlo/sym_search/data/step_check_all.csv"
   ]
  },
  {
@@ -108,7 +108,7 @@
   "value": 3,
   "formula": "count of rows with this verdict",
   "inputs": [
-   "results_montecarlo/sym_search/data/step_check_all.csv"
+   "results/montecarlo/sym_search/data/step_check_all.csv"
   ]
  },
  {
@@ -116,7 +116,7 @@
   "value": 0.022474138248448836,
   "formula": "max of max_rel_dev over FAIL rows",
   "inputs": [
-   "results_montecarlo/sym_search/data/step_check_all.csv"
+   "results/montecarlo/sym_search/data/step_check_all.csv"
   ]
  },
  {
@@ -124,8 +124,8 @@
   "value": 0.0001861,
   "formula": "linear interpolation of the Table 4 values above to lambda",
   "inputs": [
-   "results_final/data/citations.json",
-   "results_final/data/environment.json"
+   "results/final/data/citations.json",
+   "results/final/data/environment.json"
   ]
  },
  {
@@ -133,8 +133,8 @@
   "value": 8.37e-06,
   "formula": "linear interpolation of the Table 6 values above to lambda",
   "inputs": [
-   "results_final/data/citations.json",
-   "results_final/data/environment.json"
+   "results/final/data/citations.json",
+   "results/final/data/environment.json"
   ]
  }
 ]

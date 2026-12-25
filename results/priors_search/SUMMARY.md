@@ -2,7 +2,7 @@
 
 Sidewall-angle Cramér-Rao bound (1-sigma, all other unknowns marginalized) of the **full (strip)
 etch**, in degrees, at derivative step h, with min–max over h/2, h, 2h where shown. The parameters
-and stages are those of `results_etchdepth_femwell/SUMMARY.md`:
+and stages are those of `results/etchdepth_femwell/SUMMARY.md`:
 - B: + etch depth
 - C: + separate partial-etch (rib) angle
 - D: + n_Si, n_ox
@@ -150,7 +150,7 @@ n_ox at 1e-4 narrows it to 0.87–2.08°, which is the one place an index prior 
 | 6 | 1.35 [0.874–2.15] | 0.176 [0.13–0.205] | TE 400 + TE 600 + TM 500 + rib 300/400/600 s90 | 1.6 | 0.176 |
 | 8 | n/a (pool has 6 strips) | 0.167 [0.122–0.188] | TE 400/550/600 + TM 500 + rib 300/400/500/600 s90 | 1.8 | 0.163 |
 
-λmin is the smallest eigenvalue of F (units as in `results_etchdepth_femwell`); every row is in T5 of `data/summary_tables.md`.
+λmin is the smallest eigenvalue of F (units as in `results/etchdepth_femwell`); every row is in T5 of `data/summary_tables.md`.
 
 **What each addition contributes** (greedy, Stage D, realistic priors, one partial etch, T5-D-realistic):
 
@@ -192,7 +192,7 @@ The first item is the one most likely to change a number here (the Stage D strip
 
 | Quantity | Value | Status |
 |---|---|---|
-| σ_neff (ring) | 6.5e-6 | **placeholder**, no source. 10 pm resonance precision would give about 2.6e-5 (see `results_etch_depth/STOP_REPORT.md`) |
+| σ_neff (ring) | 6.5e-6 | **placeholder**, no source. 10 pm resonance precision would give about 2.6e-5 (see `results/etch_depth/STOP_REPORT.md`) |
 | σ_ng (ring) | 1e-3 | **placeholder**, no source |
 | σ_phase (MZI, L = 100 µm) | 1e-3 rad | **placeholder**, assumed in code |
 | Rib multiplier | 1.0 / 0.2 | 0.2 from wide-rib literature; may not hold for narrow ribs |
@@ -210,4 +210,4 @@ The first item is the one most likely to change a number here (the Stage D strip
   - `src/priors_search.py`: `python priors_search.py [priors] [dsweep] [search]`.
   - `src/priors_search_tables.py`
   - It reuses `src/etchdepth_femwell_analysis.py`: the model, the identifiability test, and the
-    femwell caches in `results_femwell/` and `results_etchdepth_femwell/`.
+    femwell caches in `results/femwell/` and `results/etchdepth_femwell/`.

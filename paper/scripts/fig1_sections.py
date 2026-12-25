@@ -4,7 +4,7 @@ wall-perturbation weight along the right wall vs height above the pivot, with it
 Runs in the femwell virtual environment (it re-solves the two nominal modes with the production settings):
     C:/Users/unmol/.venvs/femwell/Scripts/python.exe paper/scripts/fig1_sections.py
 The weight and centroid follow src/crosscheck_fields.py exactly; the script checks that its centroids equal the
-stored ones in results_final/data/crosscheck_fields.json (to 1e-9 um) and that R_closed matches.
+stored ones in results/final/data/crosscheck_fields.json (to 1e-9 um) and that R_closed matches.
 """
 import os
 import sys
@@ -75,8 +75,8 @@ def outline(ax, geom, w, t, slab, a, **kw):
 
 def main():
     style.setup()
-    stored = style.load('results_final/data/crosscheck_fields.json')
-    xc = style.load('results_final/data/crosschecks.json')['closed_form_R']['units']
+    stored = style.load('results/final/data/crosscheck_fields.json')
+    xc = style.load('results/final/data/crosschecks.json')['closed_form_R']['units']
     fig = plt.figure(figsize=(style.DOUBLE, 1.95))
     gs = fig.add_gridspec(1, 3, width_ratios=[1, 1, 0.62])
     axes = [fig.add_subplot(gs[0, i]) for i in range(3)]

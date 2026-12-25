@@ -1,10 +1,10 @@
 """
-Build WRITEUP.pdf from WRITEUP.md (repo root).
+Build archive/writeup/WRITEUP.pdf from archive/writeup/WRITEUP.md.
 
 Also draws Figure 3 (step-size check of the recomputed derivatives, original vs
-cell-exact averaging) from results_corrected/data/step_check.csv into
-figures/corrected_averaging/. Figures 1 and 2 are the existing PNGs in
-figures/corrected_averaging/, used as they are.
+cell-exact averaging) from results/corrected/data/step_check.csv into
+results/corrected/figures/. Figures 1 and 2 are the existing PNGs in
+results/corrected/figures/, used as they are.
 
 Handles only the markdown the writeup uses: #/##/### headings, paragraphs,
 **bold**, `code`, pipe tables and ![caption](path) images.
@@ -28,9 +28,9 @@ from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer, Image,
                                 Table, TableStyle, KeepTogether)
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MD = os.path.join(REPO, 'WRITEUP.md')
-PDF = os.path.join(REPO, 'WRITEUP.pdf')
-FIG3 = os.path.join(REPO, 'figures', 'corrected_averaging', 'fig3_step_check.png')
+MD = os.path.join(REPO, 'archive', 'writeup', 'WRITEUP.md')
+PDF = os.path.join(REPO, 'archive', 'writeup', 'WRITEUP.pdf')
+FIG3 = os.path.join(REPO, 'results', 'corrected', 'figures', 'fig3_step_check.png')
 
 # Times New Roman from the Windows font folder
 FONT_DIR = os.path.join(os.environ.get('WINDIR', r'C:\Windows'), 'Fonts')
@@ -43,10 +43,10 @@ plt.rcParams['font.family'] = 'Times New Roman'
 
 
 def make_fig3():
-    """Step-size check of this run (results_corrected/data/step_check.csv):
+    """Step-size check of this run (results/corrected/data/step_check.csv):
     share of the 30 derivatives per structure family (5 widths x w,t,a x
     n_eff,n_g) that pass, original vs cell-exact averaging."""
-    with open(os.path.join(REPO, 'results_corrected', 'data', 'step_check.csv')) as f:
+    with open(os.path.join(REPO, 'results', 'corrected', 'data', 'step_check.csv')) as f:
         rows = [r for r in csv.DictReader(f) if 'slab' not in r['structure']]
     fams = [('strip_TE', 'Strip TE'), ('strip_TM', 'Strip TM'), ('slot_TE', 'Slot TE'),
             ('slot_TM', 'Slot TM'), ('rib_TE', 'Rib TE'), ('swg_TE', 'SWG TE')]

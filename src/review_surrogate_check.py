@@ -13,9 +13,9 @@ mid-height width, which encodes the strip symmetry), and:
      error (theta_hat - theta_true) is compared with the CRLB.
 
 Run from src/ (main environment):
-    python review_surrogate_check.py design     -> results_review/data/surrogate_check_design.json
+    python review_surrogate_check.py design     -> results/review/data/surrogate_check_design.json
     (femwell venv) python review_surrogate_batch.py   solves the design
-    python review_surrogate_check.py analyze    -> results_review/data/surrogate_check.json
+    python review_surrogate_check.py analyze    -> results/review/data/surrogate_check.json
 """
 import json
 import os
@@ -27,8 +27,8 @@ import etchdepth_femwell_analysis as ed
 import montecarlo as mc
 
 REPO = ed.REPO
-OUT = os.path.join(REPO, 'results_review', 'data')
-CACHE = os.path.join(REPO, 'results_review', 'cache', 'solves_r12.jsonl')
+OUT = os.path.join(REPO, 'results', 'review', 'data')
+CACHE = os.path.join(REPO, 'results', 'review', 'cache', 'solves_r12.jsonl')
 N_TRUTH, N_NOISE, SEED = 20, 25, 20261103
 CASES = ('a', 'b')
 

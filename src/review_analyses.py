@@ -19,7 +19,7 @@ corr = -1/sqrt(2) for independent resonance errors (n_g = lambda^2/(L FSR) falls
 the mean of the two resonances gives 0.
 
 Run from src/ (main environment):  python review_analyses.py
-Writes results_review/data/review_analyses.json (log results_review/logs/review_analyses.log)
+Writes results/review/data/review_analyses.json (log results/review/logs/review_analyses.log)
 """
 import itertools
 import json
@@ -32,7 +32,7 @@ import noise_sourced
 import priors_search as ps
 
 REPO = ed.REPO
-OUT = os.path.join(REPO, 'results_review', 'data')
+OUT = os.path.join(REPO, 'results', 'review', 'data')
 LAM = 1.55e-6
 L = noise_sourced.L
 SETS = {'best': ['strip_TE_400', 'strip_TE_600', 'strip_TM_400', 'strip_TM_600'] +

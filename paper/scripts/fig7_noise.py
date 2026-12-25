@@ -3,7 +3,7 @@ priors, 1 pm unless stated): correlation rho between the n_eff and n_g errors of
 -1/sqrt(2) and 0.9), an unknown common wavelength-calibration offset and one known to 10 pm, temperature as a shared
 unknown, an independent temperature drift per structure (10 mK), ring-only readout, and MZIs read 3x worse than rings.
 
-Data: results_review/data/review_analyses.json (noise, mzi)."""
+Data: results/review/data/review_analyses.json (noise, mzi)."""
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -12,7 +12,7 @@ import style
 
 def main():
     style.setup()
-    R = style.load('results_review/data/review_analyses.json')
+    R = style.load('results/review/data/review_analyses.json')
     rows = [('baseline (independent errors)', lambda n: R['noise'][n]['base']),
             (r'$\rho(n_\mathrm{eff}, n_\mathrm{g})=-0.71$ (one FSR)', lambda n: R['noise'][n]['rho']['-0.707']),
             (r'$\rho=0.9$', lambda n: R['noise'][n]['rho']['0.900']),

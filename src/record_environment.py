@@ -3,7 +3,7 @@ Record the software environment, solver settings and random seeds, read from the
 source code (nothing typed by hand).
 
 Run from src/ (main environment):  python record_environment.py
-Writes results_final/data/environment.json and results_final/ENVIRONMENT.md
+Writes results/final/data/environment.json and results/final/ENVIRONMENT.md
 """
 import inspect
 import json
@@ -14,8 +14,8 @@ import sys
 from importlib import metadata
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_final')
-VENV = 'C:/Users/unmol/.venvs/femwell/Scripts/python.exe'
+OUT = os.path.join(REPO, 'results', 'final')
+VENV = os.environ.get('FEMWELL_PYTHON', 'C:/Users/unmol/.venvs/femwell/Scripts/python.exe')
 PKGS_MAIN = ['numpy', 'scipy', 'ElectroMagneticPython', 'matplotlib']
 PKGS_FEM = ['femwell', 'scikit-fem', 'numpy', 'scipy', 'gmsh', 'shapely', 'meshio']
 

@@ -1,7 +1,7 @@
 """
 Option 2: grid-shift-averaged finite-difference derivatives.
 
-The width scan (results_anisotropic/logs/diag_width_scan.log) showed that on
+The width scan (results/anisotropic/logs/diag_width_scan.log) showed that on
 EMpy's grid the slope dn_eff/dw depends on where the wall sits inside its cell
 (periodic in the wall position, period = one cell). A central difference
 therefore carries an error that is periodic in the offset between the

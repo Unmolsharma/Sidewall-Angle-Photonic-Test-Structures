@@ -12,7 +12,7 @@ independent Fisher computation straight from probe_db.json.
   sensitivity_db.json, rib_slab_sweep_db_femwell.json
 
 Run from src/:  python femwell_script_consistency.py
-Writes results_femwell/data/script_consistency.json
+Writes results/femwell/data/script_consistency.json
 """
 import json
 import os
@@ -23,8 +23,8 @@ import numpy as np
 from fisher_reanalysis import fisher_from_probes
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-D = os.path.join(REPO, 'results_femwell', 'data')
-LOGS = os.path.join(REPO, 'results_femwell', 'logs', 'original_scripts_on_femwell_db')
+D = os.path.join(REPO, 'results', 'femwell', 'data')
+LOGS = os.path.join(REPO, 'results', 'femwell', 'logs', 'original_scripts_on_femwell_db')
 TOL_JSON = 1e-9
 
 

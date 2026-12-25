@@ -4,10 +4,10 @@ rerun the whole pipeline there (derivatives -> Fisher/CRB -> search -> Monte Car
 and compare every regenerated file with the committed one.
 
 Every script finds the repository from its own location, so the copied scripts read and write only inside the
-tree. The tree (results_final/reproduction/tree) is not committed; the comparison is.
+tree. The tree (results/final/reproduction/tree) is not committed; the comparison is.
 
 Run from src/ (main environment):  python reproduce_all.py [--compare-only]
-Writes results_final/reproduction/{diff.json, steps.log}
+Writes results/final/reproduction/{diff.json, steps.log}
 """
 import csv
 import json
@@ -20,28 +20,28 @@ import sys
 import time
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = os.path.join(REPO, 'results_final', 'reproduction')
+BASE = os.path.join(REPO, 'results', 'final', 'reproduction')
 TREE = os.path.join(BASE, 'tree')
-VENV = 'C:/Users/unmol/.venvs/femwell/Scripts/python.exe'
+VENV = os.environ.get('FEMWELL_PYTHON', 'C:/Users/unmol/.venvs/femwell/Scripts/python.exe')   # femwell environment
 REL_TOL = 1e-9
-CACHES = ['results_femwell/cache/solves_r12.jsonl', 'results_femwell/cache/solves_r8.jsonl',
-          'results_etchdepth_femwell/cache/solves_r12.jsonl', 'results_montecarlo/cache/solves_r12.jsonl',
-          'results_montecarlo/fixedmesh/cache/solves_r12.jsonl', 'results_final/domain_check/cache/solves_r12.jsonl']
+CACHES = ['results/femwell/cache/solves_r12.jsonl', 'results/femwell/cache/solves_r8.jsonl',
+          'results/etchdepth_femwell/cache/solves_r12.jsonl', 'results/montecarlo/cache/solves_r12.jsonl',
+          'results/montecarlo/fixedmesh/cache/solves_r12.jsonl', 'results/final/domain_check/cache/solves_r12.jsonl']
 FROZEN = {
-    'results_priors_search/data/search.json': 'input of strips_angle_info.py; written by the pre-symmetry priors_search.py run, '
+    'results/priors_search/data/search.json': 'input of strips_angle_info.py; written by the pre-symmetry priors_search.py run, '
         'whose structure pool has since grown, so it cannot be regenerated as committed (its numbers are retired)',
-    'results_corrected/data/sensitivity_db.json': 'EMpy database of an earlier session (EMpy is not rerun); input of claims_checks.py',
-    'results_corrected/data/step_check.csv': 'EMpy step check of an earlier session; input of claims_checks.py',
-    'results_femwell/data/sensitivity_db.json': 'femwell database of an earlier session (femwell_postprocess.py also reads '
+    'results/corrected/data/sensitivity_db.json': 'EMpy database of an earlier session (EMpy is not rerun); input of claims_checks.py',
+    'results/corrected/data/step_check.csv': 'EMpy step check of an earlier session; input of claims_checks.py',
+    'results/femwell/data/sensitivity_db.json': 'femwell database of an earlier session (femwell_postprocess.py also reads '
         'EMpy-era files); input of claims_checks.py',
-    'results_final/data/citations.json': 'quotes extracted from the fetched PDFs, which are not in the repository (copyright)',
+    'results/final/data/citations.json': 'quotes extracted from the fetched PDFs, which are not in the repository (copyright)',
 }
 M = 'python'
 STEPS = [
     (M, 'step_check_all.py', {}),
     (M, 'sym_search.py', {'SYM_SEARCH_SLABS': '50,70,90,110,130,150'}),
-    (M, 'sym_search.py placeholder ../results_final/sym_search_placeholder/data', {}),
-    (M, 'sym_search.py 1pm ../results_final/sym_search_1pm/data', {}),
+    (M, 'sym_search.py placeholder ../results/final/sym_search_placeholder/data', {}),
+    (M, 'sym_search.py 1pm ../results/final/sym_search_1pm/data', {}),
     (M, 'strips_angle_info.py', {}),
     (M, 'montecarlo.py plan', {}),
     (M, 'montecarlo.py fit', {}),
@@ -63,23 +63,23 @@ STEPS = [
     (M, 'make_final_docs.py', {}),
 ]
 COMPARE = [   # regenerated files compared with the committed ones
-    'results_montecarlo/sym_search/data/step_check_all.csv',
-    *[f'results_montecarlo/sym_search/data/{f}' for f in ('priors.json', 'priors_table.csv', 'd_prior_sweep.json', 'search.json',
+    'results/montecarlo/sym_search/data/step_check_all.csv',
+    *[f'results/montecarlo/sym_search/data/{f}' for f in ('priors.json', 'priors_table.csv', 'd_prior_sweep.json', 'search.json',
                                                            'search_table.csv', 'slab_pairs.json', 'summary_tables.md')],
-    *[f'results_final/sym_search_{n}/data/{f}' for n in ('placeholder', '1pm')
+    *[f'results/final/sym_search_{n}/data/{f}' for n in ('placeholder', '1pm')
       for f in ('priors.json', 'priors_table.csv', 'd_prior_sweep.json', 'search.json', 'search_table.csv', 'slab_pairs.json', 'summary_tables.md')],
-    'results_montecarlo/data/strips_info.json', 'results_montecarlo/data/strips_info_perturbation.csv',
-    'results_montecarlo/data/mc_design.json', 'results_montecarlo/data/surrogates.json',
-    'results_montecarlo/data/surrogate_accuracy.json', 'results_montecarlo/data/surrogate_accuracy.csv',
-    'results_montecarlo/data/surrogate_accuracy_1pm.json',
-    'results_montecarlo/data/mc_results.json', 'results_montecarlo/data/mc_fits.csv',
-    'results_montecarlo/data/mc_results_1pm.json', 'results_montecarlo/data/mc_fits_1pm.csv', 'results_montecarlo/data/mc_valley.json',
-    'results_montecarlo/data/mc_valley_1pm.json', 'results_final/data/validation.json',
-    'results_montecarlo/robustness/data/robustness.json', 'results_montecarlo/robustness/data/robustness_1pm.json',
-    'results_montecarlo/noise_sourced/data/noise_sourced.json',
-    'results_final/data/crosscheck_fields.json', 'results_final/data/crosschecks.json',
-    'results_final/data/assumption_sensitivity.json', 'results_final/data/claims_checks.json',
-    'results_final/HEADLINE_NUMBERS.md', 'results_final/CLAIMS.md', 'results_final/ASSUMPTIONS.md',
+    'results/montecarlo/data/strips_info.json', 'results/montecarlo/data/strips_info_perturbation.csv',
+    'results/montecarlo/data/mc_design.json', 'results/montecarlo/data/surrogates.json',
+    'results/montecarlo/data/surrogate_accuracy.json', 'results/montecarlo/data/surrogate_accuracy.csv',
+    'results/montecarlo/data/surrogate_accuracy_1pm.json',
+    'results/montecarlo/data/mc_results.json', 'results/montecarlo/data/mc_fits.csv',
+    'results/montecarlo/data/mc_results_1pm.json', 'results/montecarlo/data/mc_fits_1pm.csv', 'results/montecarlo/data/mc_valley.json',
+    'results/montecarlo/data/mc_valley_1pm.json', 'results/final/data/validation.json',
+    'results/montecarlo/robustness/data/robustness.json', 'results/montecarlo/robustness/data/robustness_1pm.json',
+    'results/montecarlo/noise_sourced/data/noise_sourced.json',
+    'results/final/data/crosscheck_fields.json', 'results/final/data/crosschecks.json',
+    'results/final/data/assumption_sensitivity.json', 'results/final/data/claims_checks.json',
+    'results/final/HEADLINE_NUMBERS.md', 'results/final/CLAIMS.md', 'results/final/ASSUMPTIONS.md',
 ]
 NUM = re.compile(r'(?<![\w.])[-−+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?(?![\w])')
 
@@ -198,7 +198,7 @@ def compare():
 
 def sampling_check():
     """strips_info perturbation statistics: committed vs rerun, for the medians and 5-95% points (random draws)."""
-    f = 'results_montecarlo/data/strips_info.json'
+    f = 'results/montecarlo/data/strips_info.json'
     a = json.load(open(os.path.join(REPO, f), encoding='utf-8'))['perturbation']
     b = json.load(open(os.path.join(TREE, f), encoding='utf-8'))['perturbation']
     rel = {'nominal': [], 'median': [], 'p05': [], 'p95': []}

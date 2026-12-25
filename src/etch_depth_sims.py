@@ -25,7 +25,7 @@ Units: w, t, d in nm; a in degrees of deviation from vertical (existing
 convention: 0 = vertical sidewall, positive = top narrower). SWA = 90 - a,
 so d/dSWA = -d/da; precisions (std devs) are identical in magnitude.
 
-CLI (all outputs go to results_etch_depth/data/, never to data/):
+CLI (all outputs go to results/etch_depth/data/, never to data/):
     python etch_depth_sims.py ngcheck   # n_g method identity check
     python etch_depth_sims.py mesh      # mesh/domain convergence of derivatives
     python etch_depth_sims.py steps [--mesh M0]   # h/2, h, 2h for every rib
@@ -49,7 +49,7 @@ import fullvector_sensitivity as fv
 from rib_waveguide import epsfunc_factory_rib, make_rib_grid
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT_DATA = os.path.join(REPO, 'results_etch_depth', 'data')
+OUT_DATA = os.path.join(REPO, 'results', 'etch_depth', 'data')
 
 PARAMS = ('w', 't', 'a', 'd')
 # w, t, a steps are the existing project's (fullvector_sensitivity.sensitivities

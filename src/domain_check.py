@@ -10,7 +10,7 @@ production code is unchanged).
 
 Runs in the femwell virtual environment, from src/:
     C:/Users/unmol/.venvs/femwell/Scripts/python.exe domain_check.py [max_workers]
-Writes results_final/domain_check/cache/solves_r12.jsonl (keys 'domain|1.5|' + femwell_batch key), logs/domain_check.log
+Writes results/final/domain_check/cache/solves_r12.jsonl (keys 'domain|1.5|' + femwell_batch key), logs/domain_check.log
 """
 import json
 import os
@@ -26,12 +26,12 @@ import femwell_batch as fb
 from femwell.maxwell.waveguide import compute_modes
 from femwell.mesh import mesh_from_OrderedDict
 
-OUT = os.path.join(fb.REPO, 'results_final', 'domain_check')
+OUT = os.path.join(fb.REPO, 'results', 'final', 'domain_check')
 CACHE = os.path.join(OUT, 'cache', 'solves_r12.jsonl')
 SCALE = 1.5
 HX, HY = 1.4 * SCALE, 1.2 * SCALE
 UNITS = [('strip', 'TE', w, None) for w in (400, 450, 500, 550, 600)] + [('rib', 'TE', w, 50) for w in (300, 500)]
-SRC = [os.path.join(fb.REPO, 'results_femwell', 'cache', 'solves_r12.jsonl')]
+SRC = [os.path.join(fb.REPO, 'results', 'femwell', 'cache', 'solves_r12.jsonl')]
 
 
 def build(geom, w, t, a, slab, mesh):

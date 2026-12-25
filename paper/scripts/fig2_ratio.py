@@ -1,8 +1,8 @@
 """Fig. 2: angle/width ratio R = (dn_eff/da)/(dn_eff/dw)/(-h tan 1 deg) vs slab thickness for the ribs, with the
 strips (R = 1 by symmetry) and the closed-form R from the mode-field centroid.
 
-Data: results_montecarlo/sym_search/data/step_check_all.csv (raw femwell derivatives at step h, the file behind the
-step-check rows of HEADLINE_NUMBERS.md) and results_final/data/crosschecks.json (closed-form R)."""
+Data: results/montecarlo/sym_search/data/step_check_all.csv (raw femwell derivatives at step h, the file behind the
+step-check rows of HEADLINE_NUMBERS.md) and results/final/data/crosschecks.json (closed-form R)."""
 import csv
 import os
 
@@ -15,7 +15,7 @@ T, TAN1 = 220.0, np.tan(np.radians(1.0))
 
 
 def ratios():
-    rows = list(csv.DictReader(open(os.path.join(style.REPO, 'results_montecarlo/sym_search/data/step_check_all.csv'))))
+    rows = list(csv.DictReader(open(os.path.join(style.REPO, 'results/montecarlo/sym_search/data/step_check_all.csv'))))
     D = {}
     for r in rows:
         if r['output'] == 'neff' and r['param'] in ('w', 'a'):
@@ -31,7 +31,7 @@ def ratios():
 def main():
     style.setup()
     R = ratios()
-    xc = style.load('results_final/data/crosschecks.json')['closed_form_R']['units']
+    xc = style.load('results/final/data/crosschecks.json')['closed_form_R']['units']
     fig, ax = plt.subplots(figsize=(style.SINGLE, 2.45))
     widths = (300, 400, 500, 600)
     cols = plt.cm.cividis(np.linspace(0.05, 0.8, len(widths)))

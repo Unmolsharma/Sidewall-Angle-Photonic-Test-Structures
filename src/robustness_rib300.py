@@ -1,6 +1,6 @@
 """
 Robustness of the two headline CRBs to the rib 300 nm derivatives (whose femwell solves carry remeshing
-noise; see results_montecarlo/SUMMARY.md, step 3):
+noise; see results/montecarlo/SUMMARY.md, step 3):
   (a) best one-etch set, stage D, realistic priors: strip TE 400, TE 600, TM 400, TM 600 + rib
       300/400/500/600 nm, 90 nm slab (0.162 deg);
   (b) two-width set at the 50 nm slab, stage D, realistic priors: strip TE 400-600 + rib 300 + 500 nm
@@ -14,7 +14,7 @@ noise; see results_montecarlo/SUMMARY.md, step 3):
 
 Run from src/ (main environment):  python robustness_rib300.py [noise]
   noise: placeholder (default) or 1pm / 0.1pm (montecarlo.set_noise)
-Writes results_montecarlo/robustness/data/robustness.json, or robustness_<noise>.json for a sourced level
+Writes results/montecarlo/robustness/data/robustness.json, or robustness_<noise>.json for a sourced level
 (log logs/robustness.log)
 """
 import copy
@@ -26,8 +26,8 @@ import numpy as np
 import etchdepth_femwell_analysis as ed
 import priors_search as ps
 
-OUT = os.path.join(ed.REPO, 'results_montecarlo', 'robustness', 'data')
-FIXED = os.path.join(ed.REPO, 'results_montecarlo', 'fixedmesh', 'cache', 'solves_r12.jsonl')
+OUT = os.path.join(ed.REPO, 'results', 'montecarlo', 'robustness', 'data')
+FIXED = os.path.join(ed.REPO, 'results', 'montecarlo', 'fixedmesh', 'cache', 'solves_r12.jsonl')
 RM = ('ring', 'mzi')
 SETS = {
     'best_one_etch_D_realistic': ['strip_TE_400', 'strip_TE_600', 'strip_TM_400', 'strip_TM_600'] +

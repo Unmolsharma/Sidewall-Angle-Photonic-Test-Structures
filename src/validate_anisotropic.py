@@ -13,11 +13,11 @@ Checks (same tests and pass thresholds as validate_cellexact.py, plus n_g):
      thresholds strip/slot <= 1.5%, rib <= 1.0% (the ones the original checks
      accepted), applied to n_g as well
   5. switching back reproduces the earlier numbers: every original-averaging
-     and cell-exact value here vs results_corrected/data/validation.json, and
+     and cell-exact value here vs results/corrected/data/validation.json, and
      original strip TE/TM 500 vs data/sensitivity_db.json (pass: |diff| < 1e-9)
 
 Run from src/:  python validate_anisotropic.py
-Writes results_anisotropic/data/validation.json
+Writes results/anisotropic/data/validation.json
 """
 import os
 os.environ.setdefault('OMP_NUM_THREADS', '1')
@@ -36,7 +36,7 @@ from rib_validation import rib_eim_neff
 from validate_cellexact import STRIP_MESHES, RIB_MESHES, NARROW_RIB_MESHES, SLOT_MESHES, STRIP_FINE
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(REPO, 'results_anisotropic', 'data')
+OUT = os.path.join(REPO, 'results', 'anisotropic', 'data')
 AVGS = ('original', 'cell_exact', 'anisotropic')
 DLAM = 0.005
 WLS = (fv.WL0, fv.WL0 + DLAM, fv.WL0 - DLAM)
@@ -167,7 +167,7 @@ if __name__ == '__main__':
 
     # 5. switching back reproduces the earlier numbers
     print("\n5. reproduction of earlier runs")
-    with open(os.path.join(REPO, 'results_corrected', 'data', 'validation.json')) as f:
+    with open(os.path.join(REPO, 'results', 'corrected', 'data', 'validation.json')) as f:
         prev = json.load(f)
     worst = {}
     for avg in ('original', 'cell_exact'):
@@ -179,9 +179,9 @@ if __name__ == '__main__':
             diffs += [abs(a - b) for a, b in zip(c['values'], o['convergence'][f'{name} neff']['values'])]
         worst[avg] = max(diffs)
         ok = worst[avg] < 1e-9
-        print(f"   {avg:10s} vs results_corrected/data/validation.json: {len(diffs)} values, max |diff| = {worst[avg]:.1e}  (pass <1e-9: {ok})")
+        print(f"   {avg:10s} vs results/corrected/data/validation.json: {len(diffs)} values, max |diff| = {worst[avg]:.1e}  (pass <1e-9: {ok})")
         verdicts.append((f'{avg} averaging reproduces the previous run ({len(diffs)} n_eff values, |diff|<1e-9)', ok, f'{worst[avg]:.1e}'))
-    with open(os.path.join(REPO, 'data', 'sensitivity_db.json')) as f:
+    with open(os.path.join(REPO, 'results', 'original', 'data', 'sensitivity_db.json')) as f:
         db = {r['id']: r for r in json.load(f)}
     for pol, key in (('TE', 'strip_TE_500'), ('TM', 'strip_TM_500')):
         d = abs(db[f'strip_{pol}_500']['neff'] - out['original'][key])

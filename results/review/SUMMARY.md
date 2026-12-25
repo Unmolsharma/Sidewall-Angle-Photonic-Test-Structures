@@ -8,12 +8,12 @@ angle, in degrees.
 
 Scripts (main environment unless stated): `src/review_analyses.py`, `src/review_practical_context.py`,
 `src/literature_verify.py`, `src/make_literature.py`, `src/review_surrogate_check.py` (design / analyze),
-`src/review_surrogate_batch.py` (femwell environment), `src/review_feasibility.py`, `src/review_systematic.py`. All rows are also in `results_final/HEADLINE_NUMBERS.md`
+`src/review_surrogate_batch.py` (femwell environment), `src/review_feasibility.py`, `src/review_systematic.py`. All rows are also in `results/final/HEADLINE_NUMBERS.md`
 sections L-Z.
 
 ## 1. Correlated noise, calibration offset, temperature
 
-Data: `results_review/data/review_analyses.json` (key `noise`).
+Data: `results/review/data/review_analyses.json` (key `noise`).
 
 - Baseline: two-width 0.3891, best 0.139.
 - Correlation rho between the n_eff and n_g errors of one ring. Derived value -1/sqrt(2) (n_eff from one of the two
@@ -28,7 +28,7 @@ Data: `results_review/data/review_analyses.json` (key `noise`).
 
 ## 2. MZI readout and ring-only sets
 
-Data: `results_review/data/review_analyses.json` (key `mzi`).
+Data: `results/review/data/review_analyses.json` (key `mzi`).
 
 - Two-width set: rings only 0.3932; MZI at the derived noise 0.3891; MZI 3x noisier 0.3925; 10x noisier 0.3932.
 - Best set: rings only 0.1901; MZI 0.139; 3x 0.1815; 10x 0.1892.
@@ -40,7 +40,7 @@ Data: `results_review/data/review_analyses.json` (key `mzi`).
 
 ## 3. Per-structure departures from the shared parameters
 
-Data: `results_review/data/review_analyses.json` (key `variation`).
+Data: `results/review/data/review_analyses.json` (key `variation`).
 
 - Bias gain (RMS strip-angle bias per unit of independent per-structure offset): two-width 219.7 deg/deg and
   57.62 deg/nm; best 194.1 deg/deg and 74.41 deg/nm.
@@ -58,7 +58,7 @@ Data: `results_review/data/review_analyses.json` (key `variation`).
 
 ## 4. Practical value: resonance-prediction error
 
-Data: `results_review/data/review_analyses.json` (key `practical`), `results_review/data/practical_context.json`.
+Data: `results/review/data/review_analyses.json` (key `practical`), `results/review/data/practical_context.json`.
 
 - 1-sigma predicted-resonance error, all parameter uncertainties propagated, 1 pm: two-width set, strip TE 500 nm
   ring 0.4569 pm and rib 500 nm (50 nm slab) 0.7733 pm; best set, strip 0.5595 pm and rib 500 nm (90 nm slab)
@@ -71,7 +71,7 @@ Data: `results_review/data/review_analyses.json` (key `practical`), `results_rev
 
 ## 5. Literature
 
-Data: `results_review/data/literature_records.json`; output `paper/LITERATURE.md`, `paper/refs.bib`.
+Data: `results/review/data/literature_records.json`; output `paper/LITERATURE.md`, `paper/refs.bib`.
 
 - 50 verified entries (Crossref or arXiv record, OpenAlex abstract, patent page, or full text read). Not verified
   and not cited: the arXiv version of Klein et al. and an electrical sidewall-angle inference preprint (arXiv lookups
@@ -79,8 +79,8 @@ Data: `results_review/data/literature_records.json`; output `paper/LITERATURE.md
 
 ## 6. Femwell solves at perturbed geometries and Monte Carlo on femwell data
 
-Data: `results_review/data/surrogate_check_design.json`, `results_review/cache/solves_r12.jsonl`,
-`results_review/data/surrogate_check.json`.
+Data: `results/review/data/surrogate_check_design.json`, `results/review/cache/solves_r12.jsonl`,
+`results/review/data/surrogate_check.json`.
 
 - Design: 20 truths per set drawn from the CRLB covariance; 160 solves for the best set, 140 for the two-width set.
   All 300 solved (r12 mesh, 0 failed; battery-paused runs resumed from the cache on 2026-11-06/07). 500 fits per set:
@@ -95,7 +95,7 @@ Data: `results_review/data/surrogate_check_design.json`, `results_review/cache/s
 
 ## 7. Realistic local variation (one copy of each structure)
 
-Data: `results_review/data/feasibility.json` (key `variation`). Script: `src/review_feasibility.py`. Literature inputs: `results_final/data/citations.json`, `results_review/data/practical_context.json`.
+Data: `results/review/data/feasibility.json` (key `variation`). Script: `src/review_feasibility.py`. Literature inputs: `results/final/data/citations.json`, `results/review/data/practical_context.json`.
 
 Sources: width within-chip control better than 0.6 nm (Selvaraja et al., abstract); per-die std of width and thickness 1.26 and 0.30 nm and local maxima 3 and 0.5 nm between devices less than a few hundred microns apart (Xing et al., full text). These describe copies of one design. No verified measurement of a local sidewall-angle spread was found: **all angle levels are ASSUMED**; width levels below 0.6 nm and thickness 0.1 nm are ASSUMED.
 
@@ -119,7 +119,7 @@ Best set of 8, ring and MZI, shared-parameter bound 0.139 deg. CRLB (deg):
 
 ## 8. Replication: N copies of each structure, fitted jointly
 
-Data: `results_review/data/feasibility.json` (key `replication`).
+Data: `results/review/data/feasibility.json` (key `replication`).
 
 Shared process parameters, Gaussian offsets independent between copies. N for 1.5x and 2x refers to the shared-parameter bound of one copy.
 
@@ -150,7 +150,7 @@ A part of each offset common to all copies of a design does not average. Two-wid
 
 ## 9. Layout (linear gradient, ring pitch 50 um ASSUMED)
 
-Data: `results_review/data/feasibility.json` (key `layout`).
+Data: `results/review/data/feasibility.json` (key `layout`).
 
 Two-width set, offsets 0.3 nm, 0.3 deg, 0.1 nm, N = 16: angle bias per nm/mm of thickness gradient and bound with the gradients fitted:
 
@@ -160,7 +160,7 @@ Two-width set, offsets 0.3 nm, 0.3 deg, 0.1 nm, N = 16: angle bias per nm/mm of 
 
 ## 10. Common wavelength offset
 
-Data: `results_review/data/feasibility.json` (key `calibration`).
+Data: `results/review/data/feasibility.json` (key `calibration`).
 
 - Two-width set, ring and MZI: no offset 0.3891; unknown offset 1.0697; differential formulation 1.0697. Rings only: 0.39325; 1.0846; 1.0846.
 - The differential formulation equals the unknown-offset bound: differencing removes the same information.
@@ -170,7 +170,7 @@ Data: `results_review/data/feasibility.json` (key `calibration`).
 
 ## 11. Which structure causes the femwell gap of the best set
 
-Data: `results_review/data/feasibility_ablation.json`.
+Data: `results/review/data/feasibility_ablation.json`.
 
 500 fits per variant, same noise draws as section 6; intervals are 95% bootstrap.
 
@@ -185,7 +185,7 @@ Reading: the 300 nm rib data do not explain the gap. Part of it is present with 
 
 ## 12. Systematic width offsets (third review)
 
-Data: `results_review/data/systematic.json` (key `systematic`). Script: `src/review_systematic.py`.
+Data: `results/review/data/systematic.json` (key `systematic`). Script: `src/review_systematic.py`.
 
 Two-width set, ring and MZI. Width offset as a function of drawn width, x = (W - mean W)/100 nm, coefficients fitted with no prior or the prior std shown (nm). CRLB (deg):
 
@@ -211,7 +211,7 @@ Fitted systematic term plus random offsets 0.3 nm / 0.3 deg / 0.1 nm, copies nee
 
 ## 13. Replication with spatially correlated offsets
 
-Data: `results_review/data/systematic.json` (key `correlation`).
+Data: `results/review/data/systematic.json` (key `correlation`).
 
 rho(d) = exp(-d/L), L ASSUMED (no published correlation length found); cells of pitch s, one copy of each design per cell. Copies needed for 2x (1.5x); bound at N = 256 (deg):
 
@@ -246,7 +246,7 @@ Check: L = 0, N = 16 gives 1.113 deg, the independent-offset value.
 
 ## 14. Resonance prediction under local variation
 
-Data: `results_review/data/systematic.json` (key `prediction`).
+Data: `results/review/data/systematic.json` (key `prediction`).
 
 - strip_TE_500: ideal case 0.4569 pm; own local offsets 734.5 pm; process mean at N = 1, 34, 256: 329.3, 56.5, 20.61 pm; new device at N = 34: 736.7 pm.
 - rib_TE_500_slab50: ideal case 0.7733 pm; own local offsets 440.3 pm; process mean at N = 1, 34, 256: 356.6, 63.15, 23.17 pm; new device at N = 34: 444.8 pm.
