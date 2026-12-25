@@ -1,0 +1,11 @@
+{
+ "solver_vs_paper_cache": {
+  "n_geometries": 193,
+  "max_abs_neff_difference": 2.609024107869118e-13
+ },
+ "mirror_neff_abs_difference": {
+  "strip_TE_500": 5.1942561953843835e-06,
+  "strip_TM_500": 3.405093587094399e-06,
+  "strip_TE_600": 1.1189652164844688e-06
+ }
+}

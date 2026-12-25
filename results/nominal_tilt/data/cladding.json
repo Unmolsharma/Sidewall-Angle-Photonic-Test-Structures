@@ -1,0 +1,80 @@
+{
+ "0": {
+  "strips TE": {
+   "one oxide index": Infinity,
+   "separate, prior 1e-3 each": Infinity,
+   "separate, prior 1e-2 each": Infinity,
+   "separate, no prior": Infinity
+  },
+  "strips TE+TM": {
+   "one oxide index": Infinity,
+   "separate, prior 1e-3 each": Infinity,
+   "separate, prior 1e-2 each": Infinity,
+   "separate, no prior": Infinity
+  },
+  "best strips-only set": {
+   "one oxide index": Infinity,
+   "separate, prior 1e-3 each": Infinity,
+   "separate, prior 1e-2 each": Infinity,
+   "separate, no prior": Infinity
+  },
+  "two-width, slab 50": {
+   "one oxide index": 0.3997050309461428,
+   "separate, prior 1e-3 each": 0.40166533466429855,
+   "separate, prior 1e-2 each": 0.517054070526159,
+   "separate, no prior": 0.5734753385825184
+  }
+ },
+ "2": {
+  "strips TE": {
+   "one oxide index": 1.2137666266580571,
+   "separate, prior 1e-3 each": 1.1138128723935639,
+   "separate, prior 1e-2 each": 2.645496860734661,
+   "separate, no prior": 5.264402013625849
+  },
+  "strips TE+TM": {
+   "one oxide index": 0.06346894313976688,
+   "separate, prior 1e-3 each": 0.06346246317564076,
+   "separate, prior 1e-2 each": 0.06352155549684348,
+   "separate, no prior": 0.06352219357897929
+  },
+  "best strips-only set": {
+   "one oxide index": 0.06437887485874531,
+   "separate, prior 1e-3 each": 0.06441378331076601,
+   "separate, prior 1e-2 each": 0.06448894927972562,
+   "separate, no prior": 0.06448983310802331
+  },
+  "two-width, slab 50": {
+   "one oxide index": 0.31191664999021707,
+   "separate, prior 1e-3 each": 0.31819187089289597,
+   "separate, prior 1e-2 each": 0.47569469676620046,
+   "separate, no prior": 0.5791154408515171
+  }
+ },
+ "5": {
+  "strips TE": {
+   "one oxide index": 0.4750161505548941,
+   "separate, prior 1e-3 each": 0.4375362920589884,
+   "separate, prior 1e-2 each": 0.9877503013601838,
+   "separate, no prior": 1.9798503366300586
+  },
+  "strips TE+TM": {
+   "one oxide index": 0.02951315709626127,
+   "separate, prior 1e-3 each": 0.029665117915551122,
+   "separate, prior 1e-2 each": 0.029722213938238092,
+   "separate, no prior": 0.02972286554120727
+  },
+  "best strips-only set": {
+   "one oxide index": 0.030247561442965965,
+   "separate, prior 1e-3 each": 0.030867023259095756,
+   "separate, prior 1e-2 each": 0.031057578945093058,
+   "separate, no prior": 0.03105996321561727
+  },
+  "two-width, slab 50": {
+   "one oxide index": 0.21852118845563992,
+   "separate, prior 1e-3 each": 0.2225931170855506,
+   "separate, prior 1e-2 each": 0.40945263541231763,
+   "separate, no prior": 0.5986631499892737
+  }
+ }
+}

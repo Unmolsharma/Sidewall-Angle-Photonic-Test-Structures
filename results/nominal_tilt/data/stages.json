@@ -1,0 +1,162 @@
+{
+ "0": {
+  "strips TE": {
+   "C, no priors": Infinity,
+   "C, realistic priors": Infinity,
+   "D, no priors": Infinity,
+   "D, realistic priors": Infinity
+  },
+  "strips TE+TM": {
+   "C, no priors": Infinity,
+   "C, realistic priors": Infinity,
+   "D, no priors": Infinity,
+   "D, realistic priors": Infinity
+  },
+  "best strips-only set": {
+   "C, no priors": Infinity,
+   "C, realistic priors": Infinity,
+   "D, no priors": Infinity,
+   "D, realistic priors": Infinity
+  },
+  "one rib 500, slab 70": {
+   "C, no priors": Infinity,
+   "C, realistic priors": 25.00846980817273,
+   "D, no priors": Infinity,
+   "D, realistic priors": 25.018535902781906
+  },
+  "two-width, slab 50": {
+   "C, no priors": 0.3903131463953119,
+   "C, realistic priors": 0.3900937671267896,
+   "D, no priors": 0.42076942944599793,
+   "D, realistic priors": 0.3997050309461428
+  }
+ },
+ "2": {
+  "strips TE": {
+   "C, no priors": 0.3470476550379452,
+   "C, realistic priors": 0.3470476550379452,
+   "D, no priors": 3.1896678467958015,
+   "D, realistic priors": 1.2137666266580571
+  },
+  "strips TE+TM": {
+   "C, no priors": 0.025197318694960346,
+   "C, realistic priors": 0.025197318694960346,
+   "D, no priors": 0.06479150520860295,
+   "D, realistic priors": 0.06346894313976688
+  },
+  "best strips-only set": {
+   "C, no priors": 0.025577027481246253,
+   "C, realistic priors": 0.025577027481246253,
+   "D, no priors": 0.06570095796901501,
+   "D, realistic priors": 0.06437887485874531
+  },
+  "one rib 500, slab 70": {
+   "C, no priors": 0.3470476550379316,
+   "C, realistic priors": 0.3470297846691387,
+   "D, no priors": 3.18966784679671,
+   "D, realistic priors": 1.2106735274405005
+  },
+  "two-width, slab 50": {
+   "C, no priors": 0.2566822153832046,
+   "C, realistic priors": 0.2566076429066418,
+   "D, no priors": 0.35163695505862863,
+   "D, realistic priors": 0.31191664999021707
+  }
+ },
+ "3": {
+  "strips TE": {
+   "C, no priors": 0.2192300081641116,
+   "C, realistic priors": 0.2192300081641116,
+   "D, no priors": 2.0132639295706185,
+   "D, realistic priors": 0.8073692948734913
+  },
+  "strips TE+TM": {
+   "C, no priors": 0.017202408047065892,
+   "C, realistic priors": 0.017202408047065892,
+   "D, no priors": 0.045730913314070726,
+   "D, realistic priors": 0.04474806770395619
+  },
+  "best strips-only set": {
+   "C, no priors": 0.017473730090428706,
+   "C, realistic priors": 0.017473730090428706,
+   "D, no priors": 0.046513102724470685,
+   "D, realistic priors": 0.045523803194619974
+  },
+  "one rib 500, slab 70": {
+   "C, no priors": 0.21923000816409058,
+   "C, realistic priors": 0.21922700582435262,
+   "D, no priors": 2.013263929571875,
+   "D, realistic priors": 0.8061765044387952
+  },
+  "two-width, slab 50": {
+   "C, no priors": 0.18954537643376254,
+   "C, realistic priors": 0.18951269665068227,
+   "D, no priors": 0.3220085157677558,
+   "D, realistic priors": 0.275788364332588
+  }
+ },
+ "5": {
+  "strips TE": {
+   "C, no priors": 0.11565936805043764,
+   "C, realistic priors": 0.11565936805043764,
+   "D, no priors": 1.1213810513808704,
+   "D, realistic priors": 0.4750161505548941
+  },
+  "strips TE+TM": {
+   "C, no priors": 0.01071801920532084,
+   "C, realistic priors": 0.01071801920532084,
+   "D, no priors": 0.030219158510345154,
+   "D, realistic priors": 0.02951315709626127
+  },
+  "best strips-only set": {
+   "C, no priors": 0.010904197682700649,
+   "C, realistic priors": 0.010904197682700649,
+   "D, no priors": 0.030971335932793758,
+   "D, realistic priors": 0.030247561442965965
+  },
+  "one rib 500, slab 70": {
+   "C, no priors": 0.1156593680504382,
+   "C, realistic priors": 0.11565923591160968,
+   "D, no priors": 1.121381051381077,
+   "D, realistic priors": 0.474643235955486
+  },
+  "two-width, slab 50": {
+   "C, no priors": 0.11040755435493797,
+   "C, realistic priors": 0.11039997217689261,
+   "D, no priors": 0.2710452965132909,
+   "D, realistic priors": 0.21852118845563992
+  }
+ },
+ "8": {
+  "strips TE": {
+   "C, no priors": 0.0595220316974084,
+   "C, realistic priors": 0.0595220316974084,
+   "D, no priors": 0.5847445768899308,
+   "D, realistic priors": 0.2856407663497639
+  },
+  "strips TE+TM": {
+   "C, no priors": 0.0068834270022905195,
+   "C, realistic priors": 0.0068834270022905195,
+   "D, no priors": 0.020590326546740142,
+   "D, realistic priors": 0.020080654122659514
+  },
+  "best strips-only set": {
+   "C, no priors": 0.007022624318890535,
+   "C, realistic priors": 0.007022624318890535,
+   "D, no priors": 0.021433658352129084,
+   "D, realistic priors": 0.020890799795793797
+  },
+  "one rib 500, slab 70": {
+   "C, no priors": 0.05952203169740567,
+   "C, realistic priors": 0.05952203008291133,
+   "D, no priors": 0.5847445768899476,
+   "D, realistic priors": 0.2855182241972205
+  },
+  "two-width, slab 50": {
+   "C, no priors": 0.05874185140960113,
+   "C, realistic priors": 0.05874040801824188,
+   "D, no priors": 0.21071796372092605,
+   "D, realistic priors": 0.16184966713945959
+  }
+ }
+}

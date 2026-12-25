@@ -1,0 +1,22 @@
+[2026-12-25 03:31:07] free RAM 12.0 GB, ~0.8 GB per worker -> 6 workers
+[2026-12-25 03:31:07] 217 tasks, 0 cached, 217 to run, 6 workers
+[2026-12-25 03:32:38] 25 solved, 187 queued, 5 in flight, 1.5 min elapsed, ~11 min left, free RAM 8.9 GB
+[2026-12-25 03:33:51] 50 solved, 162 queued, 5 in flight, 2.7 min elapsed, ~9 min left, free RAM 6.7 GB
+[2026-12-25 03:34:54] 75 solved, 137 queued, 5 in flight, 3.8 min elapsed, ~7 min left, free RAM 8.3 GB
+[2026-12-25 03:36:15] 100 solved, 112 queued, 5 in flight, 5.1 min elapsed, ~6 min left, free RAM 5.8 GB
+[2026-12-25 03:37:39] 125 solved, 87 queued, 5 in flight, 6.5 min elapsed, ~5 min left, free RAM 9.8 GB
+[2026-12-25 03:38:52] 150 solved, 64 queued, 3 in flight, 7.7 min elapsed, ~3 min left, free RAM 8.3 GB
+[2026-12-25 03:40:25] free RAM 2.4 GB: tight, dropping to 1 worker
+[2026-12-25 03:41:10] free RAM 11.5 GB, ~0.8 GB per worker -> 3 workers
+[2026-12-25 03:41:10] 217 tasks, 171 cached, 46 to run, 3 workers
+[2026-12-25 03:45:25] free RAM 11.8 GB, ~0.8 GB per worker -> 4 workers
+[2026-12-25 03:45:25] 217 tasks, 189 cached, 28 to run, 4 workers
+[2026-12-25 03:47:23] FAILED moved|r8|1|rib|TE|300|50|a0=5|+0.000000,+0.000000,+0.000000,+2.000000,+0.000000,+0.000000|9: MemoryError()
+[2026-12-25 03:47:23] FAILED moved|r8|1|rib|TE|300|50|a0=5|+0.000000,+0.000000,+0.000000,-2.000000,+0.000000,+0.000000|9: MemoryError()
+[2026-12-25 03:48:45] free RAM 2.1 GB: tight, dropping to 1 worker
+[2026-12-25 03:48:57] FAILED moved|r8|1|rib|TE|500|50|a0=5|+0.000000,-2.000000,+0.000000,+0.000000,+0.000000,+0.000000|9: MemoryError((3148375,), dtype('float64'))
+[2026-12-25 03:53:13] 25 solved, 0 queued, 0 in flight, 7.8 min elapsed, ~0 min left, free RAM 3.3 GB
+[2026-12-25 03:53:14] finished: 25 solved this run, 3 failed
+[2026-12-25 03:54:12] free RAM 11.9 GB, ~0.8 GB per worker -> 2 workers
+[2026-12-25 03:54:13] 217 tasks, 214 cached, 3 to run, 2 workers
+[2026-12-25 03:55:17] finished: 3 solved this run, 0 failed

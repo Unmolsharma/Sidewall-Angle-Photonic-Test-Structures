@@ -1,0 +1,9 @@
+[2026-12-25 03:45:25] free RAM 11.8 GB, ~0.8 GB per worker -> 4 workers
+[2026-12-25 03:45:25] 217 tasks, 189 cached, 28 to run, 4 workers
+malloc fails for local dworkptr[].[2026-12-25 03:47:23] FAILED moved|r8|1|rib|TE|300|50|a0=5|+0.000000,+0.000000,+0.000000,+2.000000,+0.000000,+0.000000|9: MemoryError()
+[2026-12-25 03:47:23] FAILED moved|r8|1|rib|TE|300|50|a0=5|+0.000000,+0.000000,+0.000000,-2.000000,+0.000000,+0.000000|9: MemoryError()
+[2026-12-25 03:48:45] free RAM 2.1 GB: tight, dropping to 1 worker
+[2026-12-25 03:48:57] FAILED moved|r8|1|rib|TE|500|50|a0=5|+0.000000,-2.000000,+0.000000,+0.000000,+0.000000,+0.000000|9: MemoryError((3148375,), dtype('float64'))
+[2026-12-25 03:53:13] 25 solved, 0 queued, 0 in flight, 7.8 min elapsed, ~0 min left, free RAM 3.3 GB
+Not enough memory to perform factorization.
+[2026-12-25 03:53:14] finished: 25 solved this run, 3 failed

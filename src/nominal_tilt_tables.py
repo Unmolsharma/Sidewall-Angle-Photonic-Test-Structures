@@ -2,6 +2,7 @@
 Tables of the nominal-tilt study and their provenance record.
 Run from src/ (main environment):
     python nominal_tilt_tables.py tables   -> results/nominal_tilt/TABLES.md  (every number read from data/*.json)
+    python nominal_tilt_tables.py report   -> results/nominal_tilt/REPORT.md from report_template.md
     python nominal_tilt_tables.py headline -> results/nominal_tilt/HEADLINE_NUMBERS.md (one row per number, with its source)
     python nominal_tilt_tables.py audit    -> results/nominal_tilt/audit/AUDIT.md (REPORT.md and HEADLINE_NUMBERS.md, with the
                                               tracing rules of provenance_audit.py)
@@ -87,12 +88,95 @@ def tables():
         L.append(table(['set', 'data', 'bound', 'RMS error', 'RMS / bound', 'mean', 'fits', 'failed', 'at bound', 'model error RMS (sigma)'],
                        [[s, m, g(d['bound'], 4), g(d[m]['rms_error'], 4), g(d[m]['rms_over_bound']), g(d[m]['mean']), str(d[m]['n']), str(d[m]['failed']), str(d[m]['at_bound']), g(d[m]['model_error_rms_sigma'])]
                         for s, d in mc['cases'].items() for m in ('moved', 'remesh')]))
+    sg = J('stages.json')
+    if sg:
+        L += ['## T11. Stages and priors, ring only (deg)', '']
+        ks = list(sg['5']['strips TE'])
+        L.append(table(['a0', 'set'] + ks, [[a, n] + [g(e[k]) for k in ks] for a, d in sg.items() for n, e in d.items()]))
     L += ['## T10. Angle column beyond the width column, X/a0 (n_eff per deg^2)', '']
     ks = ['1', '2', '3', '5', '8']
     L.append(table(['strip', 'predicted from a0 = 0 curvature'] + [f'a0 = {k}' for k in ks] + ['X at a0 = 0 (per deg)'],
                    [[short([u]), f"{e['predicted_X_per_deg_of_a0']:.2e}"] + [f"{e['X_over_a0'][k]:.2e}" if k in e['X_over_a0'] else '' for k in ks] + [f"{e['X'].get('0', float('nan')):.1e}"] for u, e in sy.items()]))
     with open(os.path.join(c.OUT, 'TABLES.md'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(L))
+
+
+def report():
+    """REPORT.md = report_template.md with its @@TABLES@@ filled from data/*.json."""
+    st, rb, se, ro, pr, sl, bb, mc, sg = (J(f'{n}.json') for n in ('strips', 'ribs', 'search', 'robust', 'predict', 'slabs', 'broadband', 'mc', 'stages'))
+    cl = J('cladding.json')
+    fs = json.load(open(os.path.join(c.REPO, 'results', 'review', 'data', 'feasibility.json')))
+    V = st['variants']
+    B = lambda a, k, r='ring': g(V[a]['h']['bounds'][k][r])
+    two = lambda a, s='50', r='ring': g(rb[a]['h']['two_width'][s][r])
+    R = lambda a, n: ro[a].get(n, {}).get('ring')
+    rob = lambda n, f, none='∞': [none if a == '0' and n != 'two' else f(R(a, n)) for a in A]
+    f2 = fs['replication']['two']['ring_mzi']
+    H = [['Strips, TE only', '∞', '∞'] + [B(a, 'TE') for a in A[1:]],
+         ['Strips, TM only', '∞', '∞'] + [B(a, 'TM') for a in A[1:]],
+         ['**Strips, TE+TM (ten)**', '∞', '∞'] + [f"**{B(a, 'TE+TM')}**" for a in A[1:]],
+         ['Strips, TE+TM, ring+MZI', '∞', '∞'] + [B(a, 'TE+TM', 'ring_mzi') for a in A[1:]],
+         ['Best strips-only set of eight', '∞', '∞'] + [g(se[a]['strips_only|ring']['8']['a_deg']) for a in A[1:]],
+         ['One rib (500 nm, 70 nm slab), ring+MZI', '25.2'] + [g(rb[a]['h']['one_rib']['rib_TE_500_slab70']['ring_mzi']) for a in A],
+         ['**Two-width rib set (50 nm slab)**', '0.393'] + [f'**{two(a)}**' for a in A],
+         ['Two-width rib set, ring+MZI', '0.389'] + [two(a, r='ring_mzi') for a in A],
+         ['Best set of eight found with ribs', '0.19'] + [g(se[a]['overall_with_rib|ring']['8']['a_deg']) if 'overall_with_rib|ring' in se[a] else 'not run' for a in A],
+         ['Two-width, one copy, local variation', g(fs['replication']['two']['ring']['scenarios']['moderate']['bound']['1'])] + rob('two', lambda e: g(e['local']['1'])),
+         ['Strip set, one copy, local variation', '∞'] + rob('strips', lambda e: g(e['local']['1'])),
+         ['Two-width, copies for 2x / 1.5x its own bound', f"{fs['replication']['two']['ring']['scenarios']['moderate']['N_2']} / {fs['replication']['two']['ring']['scenarios']['moderate']['N_1p5']}"] + rob('two', lambda e: f"{e['N_2x_own']} / {e['N_1p5x_own']}"),
+         ['Strip set, copies for 2x / 1.5x its own bound', '-'] + rob('strips', lambda e: f"{e['N_2x_own']} / {e['N_1p5x_own']}", '-'),
+         ['Two-width, copies for 1 deg / 0.778 deg', '-'] + rob('two', lambda e: f"{e['N_for_1_deg']} / {e['N_for_0p778_deg']}"),
+         ['Strip set, copies for 1 deg / 0.778 deg', '-'] + rob('strips', lambda e: f"{e['N_for_1_deg']} / {e['N_for_0p778_deg']}", 'never'),
+         ['Two-width, unknown calibration offset', g(fs['calibration']['two']['ring']['offset_unknown'])] + rob('two', lambda e: g(e['calibration_offset_unknown'])),
+         ['Strip set, unknown calibration offset', '∞'] + rob('strips', lambda e: g(e['calibration_offset_unknown'])),
+         ['Rib resonance error, both walls tilt 1 deg (pm)', '-711'] + [f"{pr[a]['rib_TE_500_slab90']['fit width']['both_tilt_pm']:.0f}" for a in A],
+         ['Two-width, broadband readout', '-'] + [g(bb[a]['two-width, slab 50']['free']) if a in bb else 'not run' for a in A],
+         ['Strips TE+TM, broadband readout', '-'] + [('∞' if a == '0' else g(bb[a]['strips TE+TM']['free'])) if a in bb else 'not run' for a in A]]
+    T = {'HEAD': table(['Bound or number', 'paper (0 deg)', '0 deg', '2 deg', '3 deg', '5 deg', '8 deg'], H)}
+    T['CLAIM'] = table(['Set (ring only)', 'a0 (deg)', 'claimed', 'this study', 'verdict'],
+                       [[n, a, cv, v, 'confirmed'] for n, a, cv, v in (('Strips TE', '2', '1.21', B('2', 'TE')), ('Strips TE', '5', '0.48', B('5', 'TE')), ('Strips TE+TM', '2', '0.064', B('2', 'TE+TM')),
+                        ('Strips TE+TM', '5', '0.030', B('5', 'TE+TM')), ('Two-width ribs', '2', '0.31', two('2')), ('Two-width ribs', '5', '0.22', two('5')))]
+                       + [[f'Strips {k}{", ring+MZI" if r == "ring_mzi" else ""}', '5', '-', B('5', k, r), 'new'] for k, r in (('TM', 'ring'), ('TE', 'ring_mzi'), ('TM', 'ring_mzi'), ('TE+TM', 'ring_mzi'))])
+    rt = lambda k, us, n: ' / '.join(f"{V['5']['h'][k][u]:.{n}f}" for u in us)
+    T['RATIO'] = table(['', 'claimed', 'this study, n_eff', 'this study, n_g'],
+                       [['TE', '0.999 / 1.004 / 1.008 / 1.010 / 1.012', rt('ratio_neff', c.TE, 4), rt('ratio_ng', c.TE, 4)], ['TM', '1.041 / 1.028 / 1.010 / 0.981 / 0.919', rt('ratio_neff', c.TM, 4), rt('ratio_ng', c.TM, 4)]])
+    ks = ['TE', 'TM', 'TE+TM', 'TE no 600', 'TM no 600', 'TE+TM no 600']
+    T['CHECKS'] = table(['Variant'] + ks, [[n] + [g(b['bounds'][k]['ring']) for k in ks] for n, b in V['5'].items()])
+    x, w, t, n6 = (se['5'][k] for k in ('strips_only|ring', 'overall_with_rib|ring', 'strips_only_TE|ring', 'strips_only_no600|ring'))
+    T['SEARCH'] = table(['Size', 'best strips-only', 'set', 'best set containing a rib', 'strips-only, no 600 nm', 'TE strips only'],
+                        [[k, g(x[k]['a_deg']), short(x[k]['set']), g(w[k]['a_deg']) if k in w else '-', g(n6[k]['a_deg']) if k in n6 else '-', g(t[k]['a_deg']) if k in t else '-'] for k in map(str, range(2, 9))])
+    s5, t5, t0 = R('5', 'strips'), R('5', 'two'), R('0', 'two')
+    rows = [('Shared parameters', lambda e: g(e['shared'])), ('Local variation, one copy', lambda e: g(e['local']['1'])), ('16 copies', lambda e: g(e['local']['16'])), ('64 copies', lambda e: g(e['local']['64'])),
+            ('Copies for 2x / 1.5x own bound', lambda e: f"{e['N_2x_own']} / {e['N_1p5x_own']}"), ('Copies for 1 deg', lambda e: str(e['N_for_1_deg'])),
+            ('Linear width offset, fitted', lambda e: g(e['systematic']['lin_all']['none'])), ('Quadratic width offset, fitted', lambda e: g(e['systematic']['quad_all']['none'])),
+            ('Free offset per structure', lambda e: g(e['systematic']['per_design']['none'])), ('Offset per structure, prior 0.1 nm', lambda e: g(e['systematic']['per_design']['0.1'])),
+            ('Rib-to-strip offset, free', lambda e: g(e['systematic']['rib_offset']['none']) if 'rib_offset' in e['systematic'] else 'n/a'),
+            ('TM-to-TE width offset, free', lambda e: g(e['systematic']['TM_vs_TE_offset']['none']) if 'TM_vs_TE_offset' in e['systematic'] else 'n/a'),
+            ('Unknown calibration offset', lambda e: g(e['calibration_offset_unknown']))] + [(f'Independent error {q} pm per ring', (lambda q: lambda e: g(e['independent_ring_error_pm'][q]))(q)) for q in ('1', '5', '10', '50')]
+    T['ROBUST'] = table(['Ring only, deg unless a count', 'two-width, 0 deg', 'two-width, 5 deg', 'strips, 5 deg'], [[n, f(t0), f(t5), f(s5)] for n, f in rows])
+    T['MC'] = table(['Set', 'femwell data', 'bound', 'RMS error', '95% interval', 'RMS / bound', 'mean error', 'fits', 'failed'],
+                    [[{'strips': 'best strips-only', 'two': 'two-width'}[k], {'moved': 'moved nodes', 'remesh': 'remeshed'}[m], g(d['bound']), g(d[m]['rms_error']), ' to '.join(g(q) for q in d[m]['rms_ci95_truth_bootstrap']), g(d[m]['rms_over_bound']), g(d[m]['mean']), str(d[m]['n']), str(d[m]['failed'])]
+                     for k, d in mc['cases'].items() for m in ('moved', 'remesh')])
+    names = ['one rib 500, slab 50', 'one rib 500, slab 90', 'two-width, slab 50', 'strips TE', 'strips TE+TM', 'best strips-only set']
+    col = ['known', 'free', 'free, h/2', 'free, mesh r8', 'free, ring error 10 pm']
+    T['BB'] = table(['a0', 'set', 'dispersion known', 'dispersion unknown', 'same, half step', 'same, finer mesh', 'same, 10 pm error per ring'],
+                    [[a, n] + [g(bb[a][n].get(k)) for k in col] for a in ('0', '5') for n in names])
+    T['PRED'] = table(['a0 (deg)', 'fitted width (nm)', 'strip only tilts', 'rib only tilts', 'both tilt', 'both tilt, 50 nm slab', 'both tilt, width and thickness fitted'],
+                      [[a, f"{e['fitted']['w']:.2f}"] + [f"{e[k]:.0f}" for k in ('strip_only_tilts_pm', 'rib_only_tilts_pm', 'both_tilt_pm')] + [f"{pr[a]['rib_TE_500_slab50']['fit width']['both_tilt_pm']:.0f}", f"{pr[a]['rib_TE_500_slab90']['fit width and thickness']['both_tilt_pm']:.0f}"]
+                       for a in A for e in [pr[a]['rib_TE_500_slab90']['fit width']]])
+    T['SLAB'] = table(['Slab (nm)'] + list(sl), [['bound (deg)'] + [g(e['two_width']['ring']) for e in sl.values()]])
+    T['CLAD'] = table(['a0', 'set', 'one oxide index (paper)', 'separate, prior 1e-3 each', 'separate, prior 1e-2 each', 'separate, no prior'],
+                      [[a, n] + [g(e[k]) for k in ('one oxide index', 'separate, prior 1e-3 each', 'separate, prior 1e-2 each', 'separate, no prior')] for a, d in cl.items() for n, e in d.items()])
+    r = c.load()
+    T['NSOLVE'] = str(len(r))
+    s = open(os.path.join(c.OUT, 'report_template.md'), encoding='utf-8').read()
+    for k, v in T.items():
+        s = s.replace(f'@@{k}@@', v.rstrip())
+    s = '<!-- generated by src/nominal_tilt_tables.py report from report_template.md; do not edit -->\n' + s
+    with open(os.path.join(c.OUT, 'REPORT.md'), 'w', encoding='utf-8') as f:
+        f.write(s)
+    import re
+    print('unfilled:', re.findall('@@[A-Z]+@@', s), 'solver hours', round(sum(x['seconds'] for x in r.values()) / 3600, 2))
 
 
 def headline():
@@ -106,6 +190,8 @@ def headline():
             ('mc.json', 'nominal_tilt_mc.py fit', 'F. Monte Carlo on femwell data', lambda k: k[0] == 'cases' and k[2] != 'units'),
             ('broadband.json', 'nominal_tilt_broadband.py', 'G. Broadband readout (deg)', lambda k: 'resonances per ring' not in k),
             ('predict.json', 'nominal_tilt_sets.py predict', 'H. Resonance error from unmodelled tilt (pm per deg)', lambda k: True),
+            ('stages.json', 'nominal_tilt_sets.py stages', 'J. Stages C and D with and without priors, ring only (deg)', lambda k: True),
+            ('cladding.json', 'nominal_tilt_sets.py cladding', 'K. Separate buried-oxide and cladding indices, ring only (deg)', lambda k: True),
             ('slabs.json', 'nominal_tilt_sets.py slabs', 'I. Slab sweep at 5 deg (deg)', lambda k: True)]
     L = ['<!-- generated by src/nominal_tilt_tables.py headline; do not edit -->', '# Headline numbers: nominal sidewall tilt', '',
          'Companion of `results/final/HEADLINE_NUMBERS.md` (left unchanged). Same noise, priors and stage D; a0 is the nominal sidewall angle in '
@@ -157,4 +243,4 @@ def audit():
 
 
 if __name__ == '__main__':
-    {'tables': tables, 'headline': headline, 'audit': audit}[sys.argv[1]]()
+    {'tables': tables, 'report': report, 'headline': headline, 'audit': audit}[sys.argv[1]]()

@@ -1,0 +1,21 @@
+strip_TE_400 surrogate test rms (sigma_neff, sigma_ng) [1.10442042 0.05048456]
+strip_TE_450 surrogate test rms (sigma_neff, sigma_ng) [1.30101985 0.00724391]
+strip_TE_600 surrogate test rms (sigma_neff, sigma_ng) [0.33409032 0.00051617]
+strip_TM_400 surrogate test rms (sigma_neff, sigma_ng) [1.74165124e-03 3.04105061e-05]
+strip_TM_450 surrogate test rms (sigma_neff, sigma_ng) [1.44257677e-03 5.13728402e-05]
+strip_TM_500 surrogate test rms (sigma_neff, sigma_ng) [1.03522135e-03 2.98605312e-05]
+strip_TM_550 surrogate test rms (sigma_neff, sigma_ng) [1.29459202e-03 2.65599976e-05]
+strip_TM_600 surrogate test rms (sigma_neff, sigma_ng) [1.06387408e-03 3.14378496e-05]
+strip_TE_500 surrogate test rms (sigma_neff, sigma_ng) [0.61934002 0.00072016]
+strip_TE_550 surrogate test rms (sigma_neff, sigma_ng) [3.84655683e-01 3.76576136e-04]
+rib_TE_300_slab50 surrogate test rms (sigma_neff, sigma_ng) [1.50236087 0.01212797]
+rib_TE_500_slab50 surrogate test rms (sigma_neff, sigma_ng) [0.51220455 0.00322556]
+strips moved 0.030247561442965965 {'n': 2000, 'rms_error': 0.02976887730836563, 'std': 0.02970057965969869, 'mean': -0.002121953414776016, 'failed': 0, 'at_bound': 0, 'ambiguous': 0, 'rms_over_bound': 0.984174455335749, 'model_error_rms_sigma': 0.09708869089913003, 'rms_ci95_truth_bootstrap': array([0.02872592, 0.03084784]), 'per_truth_bias_std': 0.0033497353969462866}
+strips remesh 0.030247561442965965 {'n': 2000, 'rms_error': 0.030015866278299053, 'std': 0.02991268028781617, 'mean': -0.002575105950562946, 'failed': 0, 'at_bound': 0, 'ambiguous': 0, 'rms_over_bound': 0.9923400382175009, 'model_error_rms_sigma': 0.12688319282212354, 'rms_ci95_truth_bootstrap': array([0.02898973, 0.03102047]), 'per_truth_bias_std': 0.004962920472820974}
+two moved 0.21852118845563992 {'n': 2000, 'rms_error': 0.21732932966190815, 'std': 0.2159662446693309, 'mean': -0.024777800631600382, 'failed': 0, 'at_bound': 0, 'ambiguous': 1, 'rms_over_bound': 0.9945457975853279, 'model_error_rms_sigma': 0.19203195314648697, 'rms_ci95_truth_bootstrap': array([0.21082143, 0.22402876]), 'per_truth_bias_std': 0.02543996012891248}
+two remesh 0.21852118845563992 {'n': 2000, 'rms_error': 0.21702613373096805, 'std': 0.21589733843743963, 'mean': -0.022627147593407677, 'failed': 0, 'at_bound': 0, 'ambiguous': 0, 'rms_over_bound': 0.993158307735566, 'model_error_rms_sigma': 0.4001680218917422, 'rms_ci95_truth_bootstrap': array([0.21072914, 0.2236008 ]), 'per_truth_bias_std': 0.027084731350821154}
+wrote mc.json
+
+real	4m48.300s
+user	0m0.030s
+sys	0m0.015s

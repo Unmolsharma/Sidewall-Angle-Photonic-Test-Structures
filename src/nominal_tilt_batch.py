@@ -9,6 +9,7 @@ geometry (femwell_batch.build / shapes) and mode choice are those of femwell_bat
 A task is (method, mesh, dom, geom, pol, W, slab, a0, delta, band):
   method  'moved'  mesh of the nominal tilted geometry with its nodes moved onto the perturbed geometry (main method)
           'remesh' each perturbed geometry meshed on its own (as in femwell_batch.py)
+          'clad'   the nox step is applied to the cladding only (buried oxide kept at 1.44)
   mesh    r12 | r8;  dom: 1 | 1.5 (domain scale, as in domain_check.py)
   delta   (w nm, t nm, a deg, s nm, nsi 1e-3, nox 1e-3) departures from (W, 220, a0, slab, 3.48, 1.44)
   band    3: 1.55 and +-5 nm;  9: also 1.50 ... 1.60 um in 20 nm steps (broadband readout)
@@ -130,7 +131,9 @@ def solve(task):
     g1 = (g0[0] + d[0] / 1000, 0.22 + d[1] / 1000, a0 + d[2], s0 + d[3] / 1000)
     n_si, n_ox = fb.N_SI + d[4] * 1e-3, fb.N_OX + d[5] * 1e-3
     gm = g0 if method == 'moved' else g1
-    basis0, eps = build(geom, gm[0], gm[1], gm[2], gm[3], mesh, n_si, n_ox, dom)
+    basis0, eps = build(geom, gm[0], gm[1], gm[2], gm[3], mesh, n_si, fb.N_OX if method == 'clad' else n_ox, dom)
+    if method == 'clad':
+        eps[basis0.get_dofs(elements='clad')] = n_ox ** 2
     area = 1.0
     if method == 'moved':
         m = basis0.mesh
@@ -217,6 +220,7 @@ def group(name):
         'slabs5': lambda: many(SLABS_J, [5]),
         'bb_half': lambda: many(STRIPS, [5], factors=(0.5,), band=9) + many(STRIPS[:5], [0], factors=(0.5,), band=9) + many(RIBS_C[:2], [0, 5], factors=(0.5,), band=9),
         'bb_r8': lambda: many(STRIPS, [5], mesh='r8', band=9) + many(STRIPS[:5], [0], mesh='r8', band=9) + many(RIBS_C[:2], [0, 5], mesh='r8', band=9),
+        'clad': lambda: many(STRIPS + RIBS_C[:2], [5, 2, 0], method='clad', params=['nox']),
         'mc': lambda: mc_tasks('mc_design.json'),
     }[name]()
 

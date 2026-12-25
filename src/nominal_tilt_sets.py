@@ -199,6 +199,50 @@ def predict():
     c.dump('predict.json', out)
 
 
+def stages():
+    """Stages C and D, with and without the realistic priors (ring only): does the strip result rest on the priors?"""
+    rows = c.load()
+    S = {'strips TE': c.TE, 'strips TE+TM': STRIPS, 'best strips-only set': best_strips(), 'one rib 500, slab 70': c.TE + [rib(500, 70)], 'two-width, slab 50': c.TWO}
+    out = {}
+    for a0 in done(rows):
+        c.use(*c.dset(rows, sorted(set(sum(S.values(), []))), a0, imposed=(a0 == 0)))
+        for name, units in S.items():
+            for st in ('C', 'D'):
+                params, bl = rf.blocks(units, c.RING, stage=st)
+                W = [rf.whiten(b['J'], b['S']) for b in bl]
+                for lab, pr in (('no priors', {}), ('realistic priors', None)):
+                    v = ed.marginal_std(np.vstack(W + rf.prior_rows(params, pr)), params.index('a'))
+                    out.setdefault(str(a0), {}).setdefault(name, {})[f'{st}, {lab}'] = v
+            print(a0, name, {k: round(v, 4) for k, v in out[str(a0)][name].items()}, flush=True)
+    c.dump('stages.json', out)
+
+
+def cladding():
+    """Ring-only bounds when the buried oxide and the cladding have separate unknown indices (nominally equal)."""
+    rows = c.load()
+    S = {'strips TE': c.TE, 'strips TE+TM': STRIPS, 'best strips-only set': best_strips(), 'two-width, slab 50': c.TWO}
+    out = {}
+    for a0 in (0, 2, 5):
+        us = sorted(set(sum(S.values(), [])))
+        D, NG = c.dset(rows, us, a0, imposed=(a0 == 0))
+        c.use(D, NG)
+        for name, units in S.items():
+            params, bl = rf.blocks(units, c.RING)
+            j = params.index('nox')
+            J, e = [], {'one oxide index': rf.bound(params, bl)}
+            for b in bl:
+                cl = c.deriv(rows, b['uid'], a0, method='clad')['nox']
+                J.append(rf.whiten(np.column_stack([np.delete(b['J'], j, 1), b['J'][:, j] - cl, cl]), b['S']))
+            q = params[:j] + params[j + 1:]
+            for lab, sg in (('separate, prior 1e-3 each', 1.0), ('separate, prior 1e-2 each', 10.0), ('separate, no prior', None)):
+                pr = [np.r_[r, 0, 0] for r in rf.prior_rows(q, dict(d=2.0, nsi=0.1))]
+                pr += [np.eye(len(q) + 2)[len(q) + i] / sg for i in (0, 1)] if sg else []
+                e[lab] = ed.marginal_std(np.vstack(J + pr), q.index('a'))
+            out.setdefault(str(a0), {})[name] = e
+            print(a0, name, {k: round(v, 4) for k, v in e.items()}, flush=True)
+    c.dump('cladding.json', out)
+
+
 def slabs():
     rows = c.load()
     out = {}
@@ -213,5 +257,5 @@ def slabs():
 
 
 if __name__ == '__main__':
-    for w in sys.argv[1:] or ['ribs', 'search', 'robust', 'predict', 'slabs']:
-        {'ribs': ribs, 'search': search, 'robust': robust, 'predict': predict, 'slabs': slabs}[w]()
+    for w in sys.argv[1:] or ['ribs', 'search', 'robust', 'predict', 'slabs', 'stages', 'cladding']:
+        {'ribs': ribs, 'search': search, 'robust': robust, 'predict': predict, 'slabs': slabs, 'stages': stages, 'cladding': cladding}[w]()
