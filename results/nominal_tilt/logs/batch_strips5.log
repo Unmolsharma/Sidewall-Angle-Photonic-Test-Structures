@@ -1,0 +1,7 @@
+[2026-12-25 02:10:49] free RAM 8.3 GB, ~0.8 GB per worker -> 5 workers
+[2026-12-25 02:10:49] 110 tasks, 0 cached, 110 to run, 5 workers
+[2026-12-25 02:11:43] 25 solved, 84 queued, 1 in flight, 0.9 min elapsed, ~3 min left, free RAM 6.4 GB
+[2026-12-25 02:12:29] 50 solved, 57 queued, 3 in flight, 1.7 min elapsed, ~2 min left, free RAM 6.9 GB
+[2026-12-25 02:13:12] 75 solved, 31 queued, 4 in flight, 2.4 min elapsed, ~1 min left, free RAM 6.4 GB
+[2026-12-25 02:14:02] 100 solved, 6 queued, 4 in flight, 3.2 min elapsed, ~0 min left, free RAM 7.7 GB
+[2026-12-25 02:14:24] finished: 110 solved this run, 0 failed
