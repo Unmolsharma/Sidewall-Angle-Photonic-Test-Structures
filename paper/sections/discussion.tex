@@ -5,15 +5,18 @@
 
 \begin{itemize}
 \item \textit{Know the rough tilt first.} If the process leaves walls 3 to \qty{15}{\degree} from vertical, use strips. If
-they are near \qty{2}{\degree}, strips need ten or more copies. At vertical walls they fail. Two rib widths on a thin slab
+they are near \qty{2}{\degree}, strips need ten or more copies. Good processes may have tilts below \qty{5}{\degree}, where more
+copies are needed (Table~\ref{tab:main}). At vertical walls strips fail. Two rib widths on a thin slab
 are then the alternative, but their realistic error is several degrees.
-\item \textit{Use the narrowest and the widest strip, both in TE and TM.} Four rings (400 and \qty{600}{nm}) hold most of
-the information. Add intermediate widths to test the trends with width.
+\item \textit{Use the narrowest and the widest strip, both in TE and TM.} Four measurements (400 and \qty{600}{nm}) hold
+most of the information. Add intermediate widths to test the trends with width.
+\item \textit{Read TE and TM from one ring} if its coupler works in both polarizations. This halves the number of rings.
 \item \textit{Make at least three to ten copies,} spread so that their local offsets are independent, and read them in
 independent sweeps.
 \item \textit{Measure the group index over several FSRs.} In the realistic case it limits the angle more than the position
 of a single resonance does.
-\item \textit{Take one cross-section per process} to bound the bow, footing and rounding to about \qty{2}{nm}.
+\item \textit{Take one cross-section} to fix the absolute angle and to bound the bow, footing and rounding to about \qty{2}{nm}, then use
+the rings to map the angle (Section~\ref{sec:map}).
 \end{itemize}
 Bend loss is acceptable up to moderate tilts. In a ring of \qty{100}{\micro m} length the worst case, TM at \qty{400}{nm},
 loses \qty{0.35}{dB/cm} at a tilt of \qty{5}{\degree}, \qty{1.3}{dB/cm} at \qty{10}{\degree} and \qty{5.4}{dB/cm} at
@@ -23,9 +26,9 @@ loses \qty{0.35}{dB/cm} at a tilt of \qty{5}{\degree}, \qty{1.3}{dB/cm} at \qty{
 \subsection{Relation to earlier optical extraction}
 \label{sec:prior}
 
-Zhang \textit{et~al.}~\cite{zhang2024} report an angle within \qty{0.8}{\degree} of STEM. That number and our realistic error
-of \qty{1.9}{\degree} for one copy are not comparable. Theirs is the difference between one estimate and one reference for a single
-design. Ours is the expected one-sigma error over many chips, with the unknowns of Section~\ref{sec:unknowns} included.
+Zhang \textit{et~al.}~\cite{zhang2024} report an angle within \qty{0.8}{\degree} of STEM. That number and our
+\qty{1.9}{\degree} for one copy are not comparable: theirs is one estimate against one reference, ours the expected one-sigma
+error over many chips.
 
 A single rib cross-section also raises the question of this paper. We took the published rib, \qty{461}{nm} wide (taken at
 the slab top) and \qty{197.4}{nm} high on a \qty{68.2}{nm} slab with walls \qty{14.4}{\degree} from vertical, and assumed TE,
@@ -35,21 +38,21 @@ height, slab and angle together: a change of \qty{5}{\degree} in angle is hidden
 prior ranges of the parameters or additional structures must then supply the missing information. This concerns what one
 cross-section can tell, not whether the published angle is right.
 
-\subsection{What an ignored tilt costs}
+\subsection{When the rib has its own angle}
 
-The \qty{-711}{pm} of Section~\ref{sec:intro} is for a \qty{500}{nm} rib on a \qty{90}{nm} slab when the strip and rib walls
-both tilt by \qty{1}{\degree} from vertical and the width is fitted to strip rings with the angle held fixed. It is not
-universal. If only the strip walls tilt, which is possible because the two etches are separate steps, the error is
-\qty{-1333}{pm}; if only the rib walls tilt, it is \qty{+623}{pm}. About a tilt of \qty{5}{\degree} the case with both walls
-gives \qty{-740}{pm}.
+The \qty{-711}{pm} of Section~\ref{sec:intro} is for a \qty{500}{nm} rib on a \qty{90}{nm} slab, with strip and rib walls both tilting
+by \qty{1}{\degree} from vertical.
+If only the strip walls tilt, which is possible because the two etches are
+separate steps, the error is \qty{-1333}{pm}; if only the rib walls tilt, it is \qty{+623}{pm}. About a tilt of \qty{5}{\degree} the
+case with both walls gives \qty{-740}{pm}.
 
 \subsection{Relation to physical metrology}
 
 Cross-sections and AFM measure the profile directly at a few sites and remain the reference for any optical
 extraction~\cite{orji2018,yoo2022}. Scatterometry is fast but model-based~\cite{raymond2005}, and its targets are designed
 with the same Fisher-information tools used here~\cite{klein2025,silver2007}. Strip rings measure the effect of the angle on
-the guided modes, which is what a circuit depends on, wherever a ring fits. They complement a cross-section; they do not
-replace it, because they need the wall shape.
+the guided modes, wherever a ring fits. They complement a cross-section; they do not replace it, because they need the wall
+shape.
 
 \subsection{Limitations}
 
@@ -57,8 +60,11 @@ replace it, because they need the wall shape.
 \item All results are simulations. No device was fabricated or measured, and the bounds are best cases.
 \item The wall shapes are simple: one bow, one footing and one rounding, equal on both walls, with a fixed length. Roughness
 and asymmetric walls are not included.
-\item The local variation, above all the \qty{0.3}{\degree} spread of the angle, and the priors are assumed. Copies are
-taken as independent; correlated offsets would change the number needed.
+\item The local variation and the priors are assumed. The \qty{0.3}{\degree} spread of the angle is the least certain input, but
+for the strips the thickness spread matters most. Copies are taken as independent; correlated offsets would change the number
+needed.
+\item Mapping assumes the same wall shape on every die, which is untested. Predicting a rib from strips assumes that both have
+the same angle, which need not hold for a separate etch.
 \item The sign of the tilt cannot be measured with strips.
 \item A \qty{1}{pm} readout is optimistic for the index precision. Published index errors are larger
 (Section~\ref{sec:theory}). In the realistic case this matters through $\ngr$.

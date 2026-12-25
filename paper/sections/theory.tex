@@ -53,9 +53,10 @@ This is exact and holds for any wall height, width, polarization or wavelength. 
 \label{eq:slope}
 \end{equation}
 The first term is a width change, the same for every strip, and carries no angle information. The second term is the angle
-signal. It vanishes at $\theta=0$ and grows in proportion to the tilt. Strips can separate angle from width when the ratio
+signal. It vanishes at $\theta=0$ and grows in proportion to the tilt while the tilt is small; at larger tilts the higher terms
+of \eqref{eq:even} matter. Strips can separate angle from width when the ratio
 of $c$ to $\partial\neff/\partial w_m$ differs between them, that is, when $R$ is not the same for all strips. Two
-consequences follow. The bound on the angle falls roughly as $1/\theta$, because strips measure $\theta^2$. And strips
+consequences follow. At small tilts the bound on the angle falls roughly as $1/\theta$, because strips measure $\theta^2$. And strips
 cannot tell the sign of the tilt: a wall leaning in and its mirror image leaning out give the same index. (For etched walls
 the sign is normally known.)
 
@@ -75,13 +76,15 @@ $\boldsymbol{\Sigma}$, the Fisher information matrix is
 J_{kj}=\frac{\partial f_k}{\partial p_j},
 \label{eq:fisher}
 \end{equation}
-where $\boldsymbol{\Lambda}$ holds the Gaussian priors. The Cram\'er--Rao lower bound (CRLB) on the strip angle
-is~\cite{kay1993}
+where $\boldsymbol{\Lambda}$ holds the Gaussian priors. The bound on the strip angle
+is
 \begin{equation}
 \sth\ge\sqrt{\left[\mathbf{F}^{-1}\right]_{\theta\theta}}.
 \label{eq:crlb}
 \end{equation}
-It is the smallest one-sigma error of an unbiased fit, so it is a best case. When $\mathbf{F}$ is singular along a direction
+Without priors this is the Cram\'er--Rao bound of an unbiased fit~\cite{kay1993}. Here some unknowns have Gaussian priors and
+others have none, so it is a Bayesian (hybrid) Cram\'er--Rao bound: in the linear model, the smallest root-mean-square error
+over the noise and over the chips that the priors describe. It is a best case, and it is only as good as the priors. When $\mathbf{F}$ is singular along a direction
 with a component on $\theta$, we call the angle unidentifiable ($\sth=\infty$).
 
 The noise is set by the precision $\sigma_\lambda$ with which a resonance can be located. Janz \textit{et~al.}\ report that
@@ -116,7 +119,7 @@ $\ell=\qty{20}{nm}$. Ribs have their own three.
 \item Local variation: every ring has its own random offset of \qty{0.3}{nm} in width, \qty{0.1}{nm} in thickness and
 \qty{0.3}{\degree} in angle.
 \end{itemize}
-Repeating every ring $N$ times (``copies'') averages the local variation and the readout error, but not the shared
+Repeating every ring $N$ times (``copies''; ten copies of the ten rings are 100 rings) averages the local variation and the readout error, but not the shared
 unknowns. The copies of structure $i$ enter through their mean, with covariance
 $(\mathbf{S}_i+\mathbf{D}_i\mathbf{R}\mathbf{D}_i^{\mathsf T})/N$, where $\mathbf{S}_i$ is the readout noise, $\mathbf{R}$
 the covariance of the local offsets and $\mathbf{D}_i$ the sensitivities to them.

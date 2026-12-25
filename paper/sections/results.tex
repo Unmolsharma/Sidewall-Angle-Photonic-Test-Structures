@@ -1,14 +1,21 @@
 \section{Strips and Ribs Against Tilt}
 \label{sec:results}
 
+The tables and Figs.~\ref{fig:tilt}--\ref{fig:copies} show bounds. A real fit can do worse: at \qty{5}{\degree} the fitted error of one
+copy is \qty{1.9}{\degree}, where the bound is \qty{1.5}{\degree} (Section~\ref{sec:fits}).
+
 \subsection{Strips are blind only at vertical walls}
 
 At vertical walls the simulated $R$ is 1 within \qty{0.1}{\percent} for all ten strips, as symmetry requires. At
 \qty{5}{\degree} it is not (Fig.~\ref{fig:ratio}). A factor common to all strips would still be hidden, so what counts is the
-spread. For TE, $R$ runs only from 0.999 to 1.012 between 400 and \qty{600}{nm}. For TM it runs from 1.040 to 0.918. The TM
-signal is larger because tilted walls couple TM and TE modes, an effect known from tapers~\cite{dai2015}, and this coupling is
-strongest in the widest strip, whose TM mode ($\neff=1.818$) is nearest to the next TE mode ($1.640$). There is no mode
-crossing in the range studied at \qty{5}{\degree}.
+spread between strips. For TE, $R$ runs only from 0.999 to 1.012 between 400 and \qty{600}{nm}. For TM it runs from 1.040 to 0.918. The larger
+TM signal is consistent with mode mixing: tilted walls couple TM and TE modes, an effect known from
+tapers~\cite{dai2015}, and in the widest strip the TM mode ($\neff=1.818$) is nearest to the next TE mode ($1.640$). There is no
+mode crossing at \qty{5}{\degree}.
+
+The signal grows in proportion to the tilt only while the tilt is small. For the \qty{600}{nm} TM strip $R$ falls to 0.918 at
+\qty{5}{\degree} and then levels off (0.916 at \qty{10}{\degree}), while $R$ of the narrower TM strips still
+rises (Fig.~\ref{fig:ratio}(b)). This too is consistent with mixing with the nearby TE mode; we did not prove it.
 
 \begin{figure}[!t]
 \centering
@@ -23,7 +30,7 @@ Fig.~\ref{fig:tilt}(a) and Table~\ref{tab:main} show the bound in the ideal case
 vertical walls, \qty{0.063}{\degree} at a tilt of \qty{2}{\degree} and \qty{0.030}{\degree} at \qty{5}{\degree}. The
 two-width rib set goes from \qty{0.40}{\degree} at vertical walls to \qty{0.22}{\degree} at \qty{5}{\degree}. TM rings are
 essential: five TE strips alone give \qty{0.48}{\degree} at \qty{5}{\degree}. Without the \qty{600}{nm} strips the TE and TM
-set still gives \qty{0.061}{\degree}. These are ideal straight-wall bounds. They show that the information is there, not
+set gives \qty{0.061}{\degree}: the \qty{600}{nm} TM strip has the largest contrast in $R$ with the \qty{400}{nm} TM strip. These are ideal straight-wall bounds. They show that the information is there, not
 what a real chip would deliver.
 
 \begin{figure*}[!t]
@@ -68,10 +75,11 @@ Third, adding the two ribs to the ten strips improves the realistic one-copy val
 We searched all sets of up to eight structures among the ten strips and the ribs at \qty{5}{\degree} in the ideal case.
 From three structures up, the best set contains only strips, and the best set that includes a rib only equals the best strip
 set with one structure fewer. In the realistic case we searched all subsets of the ten strips (Table~\ref{tab:sets}). Three
-rings, TE at \qty{400}{nm} and TM at 400 and \qty{600}{nm}, already determine the angle, and four rings come within
+measurements, TE at \qty{400}{nm} and TM at 400 and \qty{600}{nm}, already determine the angle, and four come within
 \qty{13}{\percent} of all ten: 400 and \qty{600}{nm}, each in TE and TM. Without \qty{600}{nm} strips the one-copy value
-rises to \qty{2.51}{\degree}. The useful contrast is between the narrowest and the widest strip and between the polarizations.
-More widths are still worthwhile, because the model assumes trends linear in width and only extra widths can test that.
+rises to \qty{2.51}{\degree}, because the contrast between the narrowest and the widest TM strip is lost.
+Ten copies of all ten are 100 rings; ten copies of these four are 40, with a bound of \qty{0.64}{\degree} instead of
+\qty{0.58}{\degree}. More widths are still worthwhile, because the model assumes trends linear in width and only extra widths can test that.
 
 \begin{table}[!t]
 \caption{Best strip sets by size at a tilt of \qty{5}{\degree}, realistic case, from an exhaustive search over the ten
@@ -81,7 +89,7 @@ strips. Bounds in degrees; the sets are the optima for one copy.}
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}clcc@{}}
 \toprule
-Rings & Set (widths in nm) & 1 copy & 10 copies \\
+No. & Set (widths in nm) & 1 copy & 10 copies \\
 \midrule
 3 & TE 400; TM 400, 600 & 2.15 & 0.96 \\
 4 & TE 400, 600; TM 400, 600 & 1.73 & 0.64 \\
@@ -127,14 +135,14 @@ the angle spread and \qty{1.52}{\degree} without the width spread. For the two-w
 doubled alone, one copy of the strips would give \qty{1.77}{\degree}. In the rough case, with all three spreads doubled, one,
 ten and thirty copies give 2.19, 0.79 and \qty{0.54}{\degree}.
 
-\begin{figure*}[!t]
+\begin{figure}[!t]
 \centering
 \includegraphics{fig5_copies}
 \caption{Realistic angle bound versus the number of copies of each ring, at tilts of (a)~\qty{5}{\degree} and
 (b)~\qty{2}{\degree}. Copies average local variation and, except for the dashed curve, the readout error. They do not
 average wall shape, dispersion or trends. The dotted line marks \qty{1}{\degree}.}
 \label{fig:copies}
-\end{figure*}
+\end{figure}
 
 Copies help quickly at first and then less (Fig.~\ref{fig:copies}), because wall shape and trends are shared by all of them.
 For the strips, three copies reach \qty{1}{\degree} at a tilt of \qty{5}{\degree} and twelve at \qty{2}{\degree}. With any
@@ -155,6 +163,10 @@ and an independent error of \num{1.4e-3} per ring, the level quoted by Zhang \te
 \qty{3.63}{\degree}; if it is three times smaller the value falls to \qty{1.08}{\degree}, close to the \qty{1.01}{\degree}
 of a perfect $\ngr$. The FSR should therefore be measured over several resonances.
 
+\textit{TE and TM from one ring.} If both polarizations are read from the same ring, they share its local offsets and half the
+rings are needed. The bounds do not suffer: the four measurements on two rings give 1.64 and \qty{0.61}{\degree} for 1 and 10
+copies (20 rings), and all ten on five rings 1.51 and \qty{0.58}{\degree}. The coupler must then work in both polarizations.
+
 The ring length enters in the same way as the $\neff$ error. A length error worth \qty{50}{pm} of resonance per ring, the same
 in every copy, raises the realistic values only from 1.53, 0.58 and \qty{0.43}{\degree} to 1.55, 0.64 and
 \qty{0.51}{\degree} for 1, 10 and 30 copies. In the ideal case it is far more damaging: \qty{10}{pm} raises the bound of the
@@ -166,19 +178,58 @@ these strips nothing in the ideal case, but it doubles the bound of the two-widt
 
 Our baseline uses one FSR per ring. Reading all 14 to 18 resonances between 1500 and \qty{1600}{nm}, with offset, slope and
 curvature of both material indices unknown, lowers the ideal bound of the ten strips at \qty{5}{\degree} to
-\qty{0.007}{\degree}, and with a \qty{10}{pm} length error per ring to \qty{0.026}{\degree}. It does not help strips at
-vertical walls, where the symmetry holds at every wavelength. We did not combine it with wall shape and local variation, so
-we give it as an extension, not as a result for real chips. Its likely benefit is the better group index.
+\qty{0.007}{\degree}, and with a \qty{10}{pm} length error per ring to \qty{0.026}{\degree}. It does not help at vertical walls.
+We did not combine it with wall shape and local variation, so it is an extension, not a result for real chips.
 
 \subsection{Nonlinear fits}
 \label{sec:fits}
 
-The bounds hold for an ideal fit of a nearly linear model. We tested this with nonlinear fits of simulated data at a tilt of
-\qty{5}{\degree}, with every local offset fitted as an unknown (Appendix~\ref{app:fits}). With wall shape and local variation
-unknown, one copy of the ten strips scatters by \qty{1.51}{\degree} on finite-element data (95\% interval 1.33 to
-\qty{1.68}{\degree}), against a bound of \qty{1.36}{\degree}. In the full realistic case the fitted error is
-\qty{1.87}{\degree} for one copy, 22\% above the bound of \qty{1.53}{\degree}. Typical fits follow the bound, but a few
-large errors raise the average. With ten copies the fitted error is \qty{0.56}{\degree} and the bound
-\qty{0.58}{\degree}, so ten copies reach it. We therefore quote \qty{1.9}{\degree} for one copy and \qty{0.6}{\degree}
-for ten as the realistic error at \qty{5}{\degree}. The other values in this paper are bounds; for a single copy the real
-error will be larger. The two-width set, whose bound is \qty{6.56}{\degree}, stays far behind.
+The bounds hold for a nearly linear model. We tested them with nonlinear fits of simulated data at a tilt of \qty{5}{\degree}
+(Appendix~\ref{app:fits}). In the full realistic case the fitted error is \qty{1.87}{\degree} for one copy, 22\% above the
+bound of \qty{1.53}{\degree}: typical fits follow the bound, but a few large errors raise the average. With ten copies the
+fitted error is \qty{0.56}{\degree} and the bound \qty{0.58}{\degree}, so ten copies reach it. We therefore quote
+\qty{1.9}{\degree} for one copy and \qty{0.6}{\degree} for ten. The other values in this paper are bounds; for a single copy
+the real error will be larger. We did not fit the two-width set, whose bound is \qty{6.56}{\degree}.
+
+\subsection{When is measuring better than assuming?}
+\label{sec:why}
+
+We predicted another TE device of \qty{500}{nm} width on the same die from the ten strips at \qty{5}{\degree}, in two ways: with
+the angle fitted, and with the angle held at a handbook value that may be wrong (Fig.~\ref{fig:why}).
+
+\begin{figure}[!t]
+\centering
+\includegraphics{fig6_why}
+\caption{Error (one sigma) of the predicted resonance of (a)~a strip and (b)~a rib on a \qty{50}{nm} slab, against the error of the
+handbook angle, at a tilt of \qty{5}{\degree} in the realistic case. Solid and dotted: angle fixed. Dashed and dash-dotted: angle
+fitted. ``Etch error'': the etch depth is known to \qty{2}{nm} only. Linear model. Note the different scales. The
+device's own local variation and, for the rib, its own wall shape are not included.}
+\label{fig:why}
+\end{figure}
+
+For the strip it makes little difference. A wrong handbook angle costs \qty{51}{pm} per degree with one copy and \qty{37}{pm} with ten,
+on top of an error of 0.36 and \qty{0.11}{nm} that remains when the handbook is right. For a rib with the wall angle and
+width offset of the strips it costs 638 and \qty{680}{pm} per degree. If the handbook is wrong by \qty{3}{\degree}, the rib is predicted to
+\qty{2.29}{nm} with the angle fixed and to \qty{1.10}{nm} with the angle fitted from ten copies.
+
+The rule is simple. In the linear model fitting wins once the handbook angle is wrong by more than the bound on the fitted angle: \qty{1.5}{\degree} for one copy and
+\qty{0.58}{\degree} for ten. Below that, assuming is better. For one copy the threshold is probably higher, since its fits
+do not reach the bound.
+
+Other errors can hide the gain. The rib moves by \qty{667}{pm} per nanometer of etch depth, so an error of \qty{2}{nm} adds
+\qty{1.33}{nm}. The rib's own wall shape adds \qty{1.38}{nm} with our priors, and the local variation of the predicted device
+adds \qty{0.82}{nm} for the strip and \qty{0.47}{nm} for the rib. These do not depend on how the angle is found.
+
+The two ways can also be combined. With the handbook angle as a prior of \qty{2}{\degree}, the bound is 1.21 and
+\qty{0.56}{\degree} for 1 and 10 copies, against 1.53 and \qty{0.58}{\degree} without it. With ten copies the rings, not the
+handbook, supply the answer.
+
+\subsection{Mapping the angle across a wafer}
+\label{sec:map}
+
+The natural use is a map. One cross-section calibrates the wall shape and the absolute angle, and the rings then follow the
+angle from die to die. If the wall shape, the indices, their dispersion and the trends with width are the same on every die,
+they cancel in the difference between a die and the wafer average. With only width, thickness and angle free on each die, the bound on this
+relative angle at \qty{5}{\degree} is 1.05, 0.33 and \qty{0.19}{\degree} for 1, 10 and 30 copies, in the limit of many dies. The
+assumption that the wall shape stays the same across the wafer is untested. If the shape changes from die to die, the change is read partly as
+an angle.

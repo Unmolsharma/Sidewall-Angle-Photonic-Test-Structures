@@ -1,15 +1,15 @@
 \begin{abstract}
-Silicon photonic devices work by interference, so nanometer-scale errors in the waveguide cross-section shift their
-behavior. Foundries monitor width and thickness with optical test structures such as ring resonators, but usually assume the
-sidewall angle. We ask when ordinary strip rings can measure it. The angle is hidden from oxide-clad
-strips only when the walls are vertical. Mirror symmetry makes the mode index an even function of the angle, so the
-angle signal grows with the tilt. At the tilts that real etches
-leave, strip rings of several widths, read in both polarizations, determine the angle without a rib etch. Finite-element
-simulations and Fisher information give an ideal straight-wall bound of
-\qty{0.03}{\degree} at a \qty{5}{\degree} tilt. With unknown wall shape, material dispersion and local variation, the
-realistic fitted error is \qty{1.9}{\degree} for one copy and \qty{0.6}{\degree} for ten. Near \qty{2}{\degree} one copy is not
-useful, and near vertical walls two rib widths are needed instead. The practical limits are local variation, wall shape
-and the precision of the group index. All results are simulations.
+Foundries monitor waveguide width and thickness with optical test structures such as ring resonators, but usually assume the
+sidewall angle. The fitted width hides a wrong angle for strips, but the error returns when other devices, such as ribs, are
+predicted. We ask when ordinary strip rings can measure the angle. It is hidden from oxide-clad strips only when the walls are
+vertical: mirror symmetry makes the mode index an even function of the angle, so the signal is absent there and grows with
+the tilt. In finite-element simulations at a \qty{5}{\degree} tilt, strip rings of several widths read in both polarizations
+have an ideal straight-wall bound of \qty{0.03}{\degree}. With wall shape, material dispersion and local variation unknown,
+the fitted error is \qty{1.9}{\degree} for one copy of ten rings and \qty{0.6}{\degree} for ten copies, which is 100 rings.
+Four measurements in ten copies come close with 40 rings, or 20 if both polarizations share a ring. Measuring beats assuming a
+handbook angle once that angle is wrong by more than the bound. Near \qty{2}{\degree} one copy is not useful. At vertical
+walls strips fail; two rib widths restore a finite bound, but their realistic error is several degrees. Bounds are Bayesian
+Cram\'er--Rao bounds. All results are simulations.
 \end{abstract}
 
 \begin{IEEEkeywords}
