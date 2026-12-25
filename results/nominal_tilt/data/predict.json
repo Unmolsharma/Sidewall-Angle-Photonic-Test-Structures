@@ -1,0 +1,222 @@
+{
+ "0": {
+  "rib_TE_500_slab90": {
+   "fit width": {
+    "fitted": {
+     "w": -3.839724354387525
+    },
+    "strip_only_tilts_pm": -1333.3497186517754,
+    "rib_only_tilts_pm": 622.8872658349209,
+    "both_tilt_pm": -710.4624528168546,
+    "residual_chi2": 5.169957714546945e-26
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.839724354387525,
+     "t": -1.3439069028166145e-16
+    },
+    "strip_only_tilts_pm": -1333.3497186517757,
+    "rib_only_tilts_pm": 622.8872658349209,
+    "both_tilt_pm": -710.4624528168548,
+    "residual_chi2": 3.101935185682906e-25
+   }
+  },
+  "rib_TE_500_slab50": {
+   "fit width": {
+    "fitted": {
+     "w": -3.839724354387525
+    },
+    "strip_only_tilts_pm": -1849.4712046958566,
+    "rib_only_tilts_pm": 1240.7726451867957,
+    "both_tilt_pm": -608.6985595090609,
+    "residual_chi2": 5.169957714546945e-26
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.839724354387525,
+     "t": -1.3439069028166145e-16
+    },
+    "strip_only_tilts_pm": -1849.4712046958568,
+    "rib_only_tilts_pm": 1240.7726451867957,
+    "both_tilt_pm": -608.6985595090612,
+    "residual_chi2": 3.101935185682906e-25
+   }
+  }
+ },
+ "2": {
+  "rib_TE_500_slab90": {
+   "fit width": {
+    "fitted": {
+     "w": -3.83900729428656
+    },
+    "strip_only_tilts_pm": -1351.245630715902,
+    "rib_only_tilts_pm": 629.5871827503719,
+    "both_tilt_pm": -721.6584479655302,
+    "residual_chi2": 99.1703485220755
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.8244097636844736,
+     "t": -0.008587328337153406
+    },
+    "strip_only_tilts_pm": -1362.4173585281367,
+    "rib_only_tilts_pm": 629.5871827503719,
+    "both_tilt_pm": -732.8301757777648,
+    "residual_chi2": 8.302746370832594
+   }
+  },
+  "rib_TE_500_slab50": {
+   "fit width": {
+    "fitted": {
+     "w": -3.83900729428656
+    },
+    "strip_only_tilts_pm": -1893.9913627200565,
+    "rib_only_tilts_pm": 1270.7184938818139,
+    "both_tilt_pm": -623.2728688382426,
+    "residual_chi2": 99.1703485220755
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.8244097636844736,
+     "t": -0.008587328337153406
+    },
+    "strip_only_tilts_pm": -1902.88795768494,
+    "rib_only_tilts_pm": 1270.7184938818139,
+    "both_tilt_pm": -632.1694638031261,
+    "residual_chi2": 8.302746370832594
+   }
+  }
+ },
+ "3": {
+  "rib_TE_500_slab90": {
+   "fit width": {
+    "fitted": {
+     "w": -3.841434665660932
+    },
+    "strip_only_tilts_pm": -1361.1756946389305,
+    "rib_only_tilts_pm": 633.546595044143,
+    "both_tilt_pm": -727.6290995947875,
+    "residual_chi2": 244.24959982452654
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.8194488164221707,
+     "t": -0.013391218230336134
+    },
+    "strip_only_tilts_pm": -1378.8926598122712,
+    "rib_only_tilts_pm": 633.546595044143,
+    "both_tilt_pm": -745.3460647681281,
+    "residual_chi2": 20.806546430772826
+   }
+  },
+  "rib_TE_500_slab50": {
+   "fit width": {
+    "fitted": {
+     "w": -3.841434665660932
+    },
+    "strip_only_tilts_pm": -1918.040090346926,
+    "rib_only_tilts_pm": 1287.1155071168782,
+    "both_tilt_pm": -630.9245832300478,
+    "residual_chi2": 244.24959982452654
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.8194488164221707,
+     "t": -0.013391218230336134
+    },
+    "strip_only_tilts_pm": -1932.3004631544673,
+    "rib_only_tilts_pm": 1287.1155071168782,
+    "both_tilt_pm": -645.184956037589,
+    "residual_chi2": 20.806546430772826
+   }
+  }
+ },
+ "5": {
+  "rib_TE_500_slab90": {
+   "fit width": {
+    "fitted": {
+     "w": -3.851895386858154
+    },
+    "strip_only_tilts_pm": -1383.2807595560405,
+    "rib_only_tilts_pm": 642.8708432254062,
+    "both_tilt_pm": -740.4099163306342,
+    "residual_chi2": 832.2190899694409
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.814602581701878,
+     "t": -0.024399585766711404
+    },
+    "strip_only_tilts_pm": -1416.637487230531,
+    "rib_only_tilts_pm": 642.8708432254062,
+    "both_tilt_pm": -773.7666440051247,
+    "residual_chi2": 74.7546771024305
+   }
+  },
+  "rib_TE_500_slab50": {
+   "fit width": {
+    "fitted": {
+     "w": -3.851895386858154
+    },
+    "strip_only_tilts_pm": -1969.9919530833763,
+    "rib_only_tilts_pm": 1323.0513877203464,
+    "both_tilt_pm": -646.9405653630299,
+    "residual_chi2": 832.2190899694409
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.814602581701878,
+     "t": -0.024399585766711404
+    },
+    "strip_only_tilts_pm": -1997.4110933136856,
+    "rib_only_tilts_pm": 1323.0513877203464,
+    "both_tilt_pm": -674.3597055933392,
+    "residual_chi2": 74.7546771024305
+   }
+  }
+ },
+ "8": {
+  "rib_TE_500_slab90": {
+   "fit width": {
+    "fitted": {
+     "w": -3.881596116909532
+    },
+    "strip_only_tilts_pm": -1422.1424838051478,
+    "rib_only_tilts_pm": 660.4601490988575,
+    "both_tilt_pm": -761.6823347062902,
+    "residual_chi2": 2955.8069391945955
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.819857312791609,
+     "t": -0.045224849703093456
+    },
+    "strip_only_tilts_pm": -1486.9626533428354,
+    "rib_only_tilts_pm": 660.4601490988575,
+    "both_tilt_pm": -826.5025042439779,
+    "residual_chi2": 282.25686035250783
+   }
+  },
+  "rib_TE_500_slab50": {
+   "fit width": {
+    "fitted": {
+     "w": -3.881596116909532
+    },
+    "strip_only_tilts_pm": -2058.246353715777,
+    "rib_only_tilts_pm": 1385.5696006394735,
+    "both_tilt_pm": -672.6767530763034,
+    "residual_chi2": 2955.8069391945955
+   },
+   "fit width and thickness": {
+    "fitted": {
+     "w": -3.819857312791609,
+     "t": -0.045224849703093456
+    },
+    "strip_only_tilts_pm": -2113.191167285794,
+    "rib_only_tilts_pm": 1385.5696006394735,
+    "both_tilt_pm": -727.6215666463206,
+    "residual_chi2": 282.25686035250783
+   }
+  }
+ }
+}

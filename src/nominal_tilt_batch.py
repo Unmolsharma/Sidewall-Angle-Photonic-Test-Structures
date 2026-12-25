@@ -215,6 +215,8 @@ def group(name):
         'ribs_a0': lambda: many(RIBS_C, [2, 3, 8]),
         'ribs70': lambda: many([('rib', 'TE', w, 70) for w in (300, 500)], [0, 2, 3, 8]),
         'slabs5': lambda: many(SLABS_J, [5]),
+        'bb_half': lambda: many(STRIPS, [5], factors=(0.5,), band=9) + many(STRIPS[:5], [0], factors=(0.5,), band=9) + many(RIBS_C[:2], [0, 5], factors=(0.5,), band=9),
+        'bb_r8': lambda: many(STRIPS, [5], mesh='r8', band=9) + many(STRIPS[:5], [0], mesh='r8', band=9) + many(RIBS_C[:2], [0, 5], mesh='r8', band=9),
         'mc': lambda: mc_tasks('mc_design.json'),
     }[name]()
 

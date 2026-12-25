@@ -25,16 +25,16 @@ L = 100.0             # um
 PRI = dict(d=2.0, nsi=0.1, nox=1.0)
 
 
-def curves(rows, u, a0, imposed, deg, f=1.0):
+def curves(rows, u, a0, imposed, deg, f=1.0, mesh='r12'):
     x = (WL - 1.55) / 0.05
     fit = lambda y: np.polynomial.Polynomial.fit(x, y, deg, domain=[-1, 1])
-    n0 = fit(np.array(c.solve_row(rows, u, a0, band=9)['n']))
+    n0 = fit(np.array(c.solve_row(rows, u, a0, band=9, mesh=mesh)['n']))
     D = {}
     for p in c.P:
         if p == 's' and u.startswith('strip'):
             continue
         h = f * c.H[p]
-        up, dn = (np.array(c.solve_row(rows, u, a0, {p: s * h}, band=9)['n']) for s in (1, -1))
+        up, dn = (np.array(c.solve_row(rows, u, a0, {p: s * h}, band=9, mesh=mesh)['n']) for s in (1, -1))
         D[p] = (up - dn) / (2 * h)
     if 's' in D:
         D['t_d'] = D['t'] + D['s']
@@ -64,14 +64,14 @@ def ring_rows(n0, D, uid):
     return out, xm, lm * n0(xm) / ng / (1.55 * n0(0) / (n0(0) - 1.55 * n0.deriv()(0) / 0.05))
 
 
-def bound(rows, units, a0, disp='free', imposed=False, deg=5, f=1.0, ring_err_pm=0.0):
+def bound(rows, units, a0, disp='free', imposed=False, deg=5, f=1.0, ring_err_pm=0.0, mesh='r12'):
     base = ['w', 't', 'a', 'd', 'ar', 'nsi', 'nox']
     extra = [] if disp == 'known' else ['nsi1', 'nsi2', 'nox1', 'nox2']
     pars = base + extra
     J = []
     nres = {}
     for u in units:
-        n0, D = curves(rows, u, a0, imposed, deg, f)
+        n0, D = curves(rows, u, a0, imposed, deg, f, mesh)
         r, x, e = ring_rows(n0, D, u)
         nres[u] = len(x)
         for m in ('nsi', 'nox'):
@@ -106,11 +106,16 @@ def main():
             e['free, polynomial degree 4'] = bound(rows, units, a0, 'free', imposed=(a0 == 0), deg=4)[0]
             if a0 == 0:
                 e['free, strip relation not imposed (numerical floor)'] = bound(rows, units, a0, 'free')[0]
+            for lab, kw in (('free, h/2', dict(f=0.5)), ('free, mesh r8', dict(mesh='r8'))):
+                try:
+                    e[lab] = bound(rows, units, a0, 'free', imposed=(a0 == 0), **kw)[0]
+                except KeyError:
+                    e[lab] = None
             for q in (1, 5, 10, 50):
                 e[f'free, ring error {q} pm'] = bound(rows, units, a0, 'free', imposed=(a0 == 0), ring_err_pm=q)[0]
             e['resonances per ring'] = bound(rows, units, a0)[1]
             out.setdefault(str(a0), {})[name] = e
-            print(a0, name, {k: (v if isinstance(v, dict) else round(v, 5)) for k, v in e.items()}, flush=True)
+            print(a0, name, {k: (v if isinstance(v, dict) else v if v is None else round(v, 5)) for k, v in e.items()}, flush=True)
     c.dump('broadband.json', out)
 
 

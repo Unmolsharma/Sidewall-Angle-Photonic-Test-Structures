@@ -55,7 +55,11 @@ def main():
             r = c.solve_row(rows, u, a0)
             modes[f'{a0}|{u}'] = dict(n_eff=r['n'][0], n_g=float(c.nng(r['n'])[1]), te_fraction=r['te_fraction'][0], nearest_modes=r['modes_1550'],
                                       min_area_ratio=r['min_area_ratio'])
-    c.dump('strips.json', dict(kappa_nm_per_deg=c.KAPPA, variants=res, modes=modes))
+    # strips measure the square of the angle: sigma(a^2) = 2 a0 sigma(a0); its square root is the tilt distinguishable from 0
+    small = {str(a): {k: dict(sigma_a2_deg2=2 * a * res[str(a)]['h']['bounds'][k]['ring'], detectable_tilt_deg=float(np.sqrt(2 * a * res[str(a)]['h']['bounds'][k]['ring'])))
+                      for k in ('TE', 'TE+TM')} for a in main_ if a}
+    print(small)
+    c.dump('strips.json', dict(small_angle=small, kappa_nm_per_deg=c.KAPPA, variants=res, modes=modes))
     for a0, d in res.items():
         for name, b in d.items():
             print(f'\na0={a0} [{name}]')

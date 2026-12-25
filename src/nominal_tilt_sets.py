@@ -19,6 +19,11 @@ RO = (('ring', c.RING), ('ring_mzi', c.MZI))
 MOD = (0.3, 0.1, 0.3)            # w nm, t nm, angle deg (the paper's 'moderate' local variation)
 
 
+def done(rows):
+    """Nominal angles whose strip solves at step h are complete (a partial batch can be analysed)."""
+    return [a for a in ANGLES if len(available(rows, STRIPS, a)) == len(STRIPS)]
+
+
 def rib(w, s):
     return f'rib_TE_{w}_slab{s}'
 
@@ -46,7 +51,7 @@ def ribs():
     rows = c.load()
     out = {}
     ribs_all = [rib(w, s) for s in (50, 70, 90) for w in (300, 400, 500, 600)]
-    for a0 in ANGLES:
+    for a0 in done(rows):
         us = available(rows, ribs_all, a0)
         for name, kw in {'h': {}, 'h/2': dict(f=0.5), '2h': dict(f=2.0), 'remeshed h': dict(method='remesh'), 'mesh r8': dict(mesh='r8'),
                          'domain x1.5': dict(dom=1.5)}.items():
@@ -100,7 +105,7 @@ def exhaustive(D, pool, readouts, kmax=8, keep=lambda s: True):
 def search():
     rows = c.load()
     out = {}
-    for a0 in ANGLES:
+    for a0 in done(rows):
         res = {}
         us = available(rows, [rib(w, s) for s in (50, 90) for w in (300, 400, 500, 600)], a0)
         D = c.dset(rows, STRIPS + us, a0, imposed=(a0 == 0))[0]
@@ -128,7 +133,7 @@ def best_strips(a0=5):
 def robust():
     rows = c.load()
     out = dict(best_strips=best_strips(), two_width=c.TWO)
-    for a0 in (0, 5):
+    for a0 in done(rows):
         sets = {'two': c.TWO}
         if a0:
             sets.update(strips=out['best_strips'], strips_TE=c.TE)
@@ -175,7 +180,7 @@ def predict():
     angle held at nominal, per degree of unmodelled tilt. error = predicted - true, linear in the angle (as in the paper)."""
     rows = c.load()
     out = {}
-    for a0 in ANGLES:
+    for a0 in done(rows):
         for dev in (rib(500, 90), rib(500, 50)):
             D, NG = c.dset(rows, c.TE + [dev], a0, imposed=(a0 == 0))
             sn, sg = c.fv.SIGMA_NEFF, c.fv.SIGMA_NG
