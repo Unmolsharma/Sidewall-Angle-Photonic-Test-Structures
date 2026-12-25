@@ -1,0 +1,19 @@
+[2026-12-25 13:14:57] free RAM 7.5 GB, ~0.8 GB per worker -> 4 workers
+[2026-12-25 13:14:57] 272 tasks, 0 cached, 272 to run, 4 workers
+[2026-12-25 13:17:36] 25 solved, 244 queued, 3 in flight, 2.6 min elapsed, ~26 min left, free RAM 12.3 GB
+[2026-12-25 13:18:52] free RAM 13.0 GB, ~0.4 GB per worker -> 9 workers
+[2026-12-25 13:18:52] 272 tasks, 45 cached, 227 to run, 9 workers
+[2026-12-25 13:20:57] 25 solved, 197 queued, 5 in flight, 2.1 min elapsed, ~16 min left, free RAM 11.8 GB
+[2026-12-25 13:22:47] 50 solved, 170 queued, 7 in flight, 3.9 min elapsed, ~13 min left, free RAM 11.1 GB
+[2026-12-25 13:25:53] 75 solved, 144 queued, 8 in flight, 7.0 min elapsed, ~13 min left, free RAM 8.8 GB
+[2026-12-25 13:28:30] 100 solved, 119 queued, 8 in flight, 9.6 min elapsed, ~11 min left, free RAM 10.9 GB
+[2026-12-25 13:30:27] 125 solved, 95 queued, 7 in flight, 11.6 min elapsed, ~9 min left, free RAM 10.4 GB
+[2026-12-25 13:32:46] 150 solved, 69 queued, 8 in flight, 13.9 min elapsed, ~6 min left, free RAM 9.1 GB
+[2026-12-25 13:33:48] 175 solved, 45 queued, 7 in flight, 14.9 min elapsed, ~4 min left, free RAM 9.9 GB
+[2026-12-25 13:34:12] 200 solved, 19 queued, 8 in flight, 15.3 min elapsed, ~1 min left, free RAM 9.6 GB
+[2026-12-25 13:34:20] FAILED moved|r12|1|rib|TE|300|50|a0=15|+0.000000,+0.000000,+0.000000,+2.000000,+0.000000,+0.000000|3: MemoryError((1118144,), dtype('float64'))
+[2026-12-25 13:34:56] 225 solved, 0 queued, 1 in flight, 16.1 min elapsed, ~0 min left, free RAM 7.0 GB
+[2026-12-25 13:35:00] finished: 226 solved this run, 1 failed
+[2026-12-25 13:40:44] free RAM 10.7 GB, ~0.4 GB per worker -> 2 workers
+[2026-12-25 13:40:44] 272 tasks, 271 cached, 1 to run, 2 workers
+[2026-12-25 13:42:36] finished: 1 solved this run, 0 failed

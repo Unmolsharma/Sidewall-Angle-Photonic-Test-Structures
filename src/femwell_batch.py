@@ -184,6 +184,13 @@ def on_ac():
 
 
 BATTERY_FLOOR = None  # None: pause whenever on battery; a percentage: run on battery down to it
+FINISH_BEFORE_PAUSE = False   # True: at the floor, let the running solves finish and save them before pausing
+
+
+def allow_battery(floor=15):
+    """Option: skip the AC check and run on battery down to `floor` percent, then finish, save and pause."""
+    global BATTERY_FLOOR, FINISH_BEFORE_PAUSE
+    BATTERY_FLOOR, FINISH_BEFORE_PAUSE = floor, True
 
 
 def power_ok():
@@ -251,7 +258,7 @@ def run(tasks, cache, logpath, workers, gb_per_worker, solver=None, keyer=None):
                 ok, pct = power_ok()
                 if not ok:
                     n_done += _collect_ready(inflight, cache, failed, logpath)
-                    pool = _pause(pool, inflight, todo, pct, workers, logpath)
+                    pool = _pause(pool, inflight, todo, pct, workers, logpath, cache, failed)
             while todo and len(inflight) < (1 if tight else workers):
                 fg = free_gb()
                 if (fg < gb_per_worker + 2) != tight:
@@ -284,11 +291,14 @@ def _collect_ready(inflight, cache, failed, logpath):
     return n
 
 
-def _pause(pool, inflight, todo, pct, workers, logpath):
+def _pause(pool, inflight, todo, pct, workers, logpath, cache=None, failed=None):
     """Power below the limit: stop the running solves (they are re-queued, not lost), wait for power, and
     return a fresh pool. Applies to solves already in flight, so a long solve cannot drain the battery."""
-    log(f'on battery ({pct}%{f", floor {BATTERY_FLOOR}%" if BATTERY_FLOOR is not None else ""}): stopping '
-        f'{len(inflight)} running solve(s) and re-queueing them; re-checking every 5 min', logpath)
+    log(f'on battery ({pct}%{f", floor {BATTERY_FLOOR}%" if BATTERY_FLOOR is not None else ""}): '
+        f'{"finishing" if FINISH_BEFORE_PAUSE else "stopping and re-queueing"} {len(inflight)} running solve(s), then pausing; re-checking every 5 min', logpath)
+    while FINISH_BEFORE_PAUSE and inflight:
+        _collect_ready(inflight, cache, failed, logpath)
+        time.sleep(1)
     pool.terminate()
     pool.join()
     todo[:0] = [t for t, _ in inflight.values()]

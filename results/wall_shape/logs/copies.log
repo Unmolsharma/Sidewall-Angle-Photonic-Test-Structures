@@ -1,0 +1,9 @@
+5 ten strips TE+TM {'shape prior 2 nm + local variation': (3, 15, 0.039), 'realistic': (3, 17, 0.087)}
+5 five strips TE {'shape prior 2 nm + local variation': (3407, 110750, 0.34), 'realistic': (None, None, 1.066)}
+5 best eight strips {'shape prior 2 nm + local variation': (3, 15, 0.042), 'realistic': (3, 18, 0.09)}
+5 two-width {'shape prior 2 nm + local variation': (216, 67184, 0.319), 'realistic': (401315, None, 0.81)}
+2 ten strips TE+TM {'shape prior 2 nm + local variation': (10, 66, 0.103), 'realistic': (12, 83, 0.179)}
+2 five strips TE {'shape prior 2 nm + local variation': (137668, 941366, 0.491), 'realistic': (None, None, 1.557)}
+2 best eight strips {'shape prior 2 nm + local variation': (10, 67, 0.11), 'realistic': (13, 90, 0.187)}
+2 two-width {'shape prior 2 nm + local variation': (866, 557275, 0.432), 'realistic': (None, None, 1.353)}
+wrote copies.json

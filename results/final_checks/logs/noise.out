@@ -1,0 +1,17 @@
+5 ten strips TE+TM 1 {'ideal': 0.03, 'realistic, 1': 1.527, 'realistic, 10': 0.582, 'realistic, 30': 0.434}
+5 ten strips TE+TM 4 {'ideal': 0.093, 'realistic, 1': 3.631, 'realistic, 10': 1.278, 'realistic, 30': 0.826}
+5 ten strips TE+TM 10 {'ideal': 0.156, 'realistic, 1': 4.919, 'realistic, 10': 1.916, 'realistic, 30': 1.351}
+5 ten strips TE+TM 100 {'ideal': 1.116, 'realistic, 1': 5.504, 'realistic, 10': 2.262, 'realistic, 30': 1.753}
+5 two-width 1 {'ideal': 0.219, 'realistic, 1': 6.556, 'realistic, 10': 3.313, 'realistic, 30': 2.764}
+5 two-width 4 {'ideal': 0.65, 'realistic, 1': 7.855, 'realistic, 10': 3.625, 'realistic, 30': 2.984}
+5 two-width 10 {'ideal': 1.236, 'realistic, 1': 8.635, 'realistic, 10': 3.934, 'realistic, 30': 3.2}
+5 two-width 100 {'ideal': 7.196, 'realistic, 1': 12.453, 'realistic, 10': 9.465, 'realistic, 30': 7.358}
+2 ten strips TE+TM 1 {'ideal': 0.063, 'realistic, 1': 3.18, 'realistic, 10': 1.065, 'realistic, 30': 0.681}
+2 ten strips TE+TM 4 {'ideal': 0.205, 'realistic, 1': 7.804, 'realistic, 10': 2.677, 'realistic, 30': 1.655}
+2 ten strips TE+TM 10 {'ideal': 0.356, 'realistic, 1': 10.887, 'realistic, 10': 4.137, 'realistic, 30': 2.84}
+2 ten strips TE+TM 100 {'ideal': 2.62, 'realistic, 1': 12.367, 'realistic, 10': 4.953, 'realistic, 30': 3.72}
+2 two-width 1 {'ideal': 0.312, 'realistic, 1': 6.761, 'realistic, 10': 3.544, 'realistic, 30': 2.976}
+2 two-width 4 {'ideal': 1.144, 'realistic, 1': 9.48, 'realistic, 10': 4.213, 'realistic, 30': 3.385}
+2 two-width 10 {'ideal': 2.581, 'realistic, 1': 10.682, 'realistic, 10': 4.749, 'realistic, 30': 3.791}
+2 two-width 100 {'ideal': 9.9, 'realistic, 1': 14.621, 'realistic, 10': 11.076, 'realistic, 30': 8.823}
+wrote noise.json

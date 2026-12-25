@@ -9,10 +9,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FEMWELL = os.environ.get('FEMWELL_PYTHON', 'C:/Users/unmol/.venvs/femwell/Scripts/python.exe')
-SCRIPTS = [('fig1_sections.py', FEMWELL), ('fig2_ratio.py', sys.executable), ('fig3_stages.py', sys.executable),
-           ('fig4_montecarlo.py', sys.executable), ('fig5_slab.py', sys.executable),
-           ('fig6_variation.py', sys.executable), ('fig7_noise.py', sys.executable),
-           ('fig8_replication.py', sys.executable), ('make_tables.py', sys.executable)]
+SCRIPTS = [('fig1_sections.py', FEMWELL)] + [(f, sys.executable) for f in ('fig2_ratio.py', 'fig3_tilt.py', 'fig4_shape.py', 'fig5_copies.py', 'fig6_why.py')]
 
 if __name__ == '__main__':
     env = dict(os.environ, PYTHONIOENCODING='utf-8')

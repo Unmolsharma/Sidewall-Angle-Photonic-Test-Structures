@@ -41,7 +41,7 @@ averaging was added to `epsfunc_factory`.
   case-insensitive name collision. The correct install is
   `pip install ElectromagneticPython`, which provides the `EMpy` import. Flagging
   this because a naive `pip install EMpy` silently installs the wrong package.
-- The original script had a hardcoded output path (`/home/claude/...`), a
+- The original script had a hardcoded output path, a
   leftover from a different (Linux/cloud) environment. Changed to a relative
   path so the script runs standalone on this Windows machine.
 - Re-ran the untouched TE-only baseline first, before changing anything, to

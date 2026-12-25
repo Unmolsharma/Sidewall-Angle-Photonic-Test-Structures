@@ -1,0 +1,20 @@
+[2026-12-25 02:47:14] free RAM 10.6 GB, ~0.8 GB per worker -> 6 workers
+[2026-12-25 02:47:14] 440 tasks, 0 cached, 440 to run, 6 workers
+[2026-12-25 02:47:39] 25 solved, 410 queued, 5 in flight, 0.4 min elapsed, ~7 min left, free RAM 9.0 GB
+[2026-12-25 02:47:55] 50 solved, 386 queued, 4 in flight, 0.7 min elapsed, ~5 min left, free RAM 8.6 GB
+[2026-12-25 02:48:12] 75 solved, 360 queued, 5 in flight, 1.0 min elapsed, ~5 min left, free RAM 9.3 GB
+[2026-12-25 02:48:30] 100 solved, 335 queued, 5 in flight, 1.3 min elapsed, ~4 min left, free RAM 9.0 GB
+[2026-12-25 02:48:51] 125 solved, 311 queued, 4 in flight, 1.6 min elapsed, ~4 min left, free RAM 9.4 GB
+[2026-12-25 02:49:07] 150 solved, 287 queued, 3 in flight, 1.9 min elapsed, ~4 min left, free RAM 9.0 GB
+[2026-12-25 02:49:24] 175 solved, 260 queued, 5 in flight, 2.2 min elapsed, ~3 min left, free RAM 9.0 GB
+[2026-12-25 02:49:43] 200 solved, 235 queued, 5 in flight, 2.5 min elapsed, ~3 min left, free RAM 8.6 GB
+[2026-12-25 02:50:02] 225 solved, 211 queued, 4 in flight, 2.8 min elapsed, ~3 min left, free RAM 9.4 GB
+[2026-12-25 02:50:21] 250 solved, 185 queued, 5 in flight, 3.1 min elapsed, ~2 min left, free RAM 9.3 GB
+[2026-12-25 02:50:38] 275 solved, 160 queued, 5 in flight, 3.4 min elapsed, ~2 min left, free RAM 9.3 GB
+[2026-12-25 02:50:54] 300 solved, 136 queued, 4 in flight, 3.7 min elapsed, ~2 min left, free RAM 9.3 GB
+[2026-12-25 02:51:12] 325 solved, 110 queued, 5 in flight, 4.0 min elapsed, ~1 min left, free RAM 8.8 GB
+[2026-12-25 02:51:31] 350 solved, 86 queued, 4 in flight, 4.3 min elapsed, ~1 min left, free RAM 9.1 GB
+[2026-12-25 02:51:49] 375 solved, 60 queued, 5 in flight, 4.6 min elapsed, ~1 min left, free RAM 9.3 GB
+[2026-12-25 02:52:06] 400 solved, 35 queued, 5 in flight, 4.9 min elapsed, ~0 min left, free RAM 9.5 GB
+[2026-12-25 02:52:25] 425 solved, 10 queued, 5 in flight, 5.2 min elapsed, ~0 min left, free RAM 9.0 GB
+[2026-12-25 02:52:37] finished: 440 solved this run, 0 failed

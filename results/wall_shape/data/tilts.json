@@ -1,0 +1,314 @@
+{
+ "tilt": {
+  "ten strips TE+TM": {
+   "0": {
+    "shape known": Infinity,
+    "dispersion slopes free": Infinity,
+    "local variation": Infinity,
+    "shape prior 2 nm": Infinity,
+    "shape prior 2 nm + local variation": Infinity,
+    "realistic, 1 copy": Infinity,
+    "realistic, 10 copies": Infinity,
+    "realistic, 30 copies": Infinity
+   },
+   "2": {
+    "shape known": 0.06346894313976688,
+    "dispersion slopes free": 0.06600099518557367,
+    "local variation": 2.4916019075424574,
+    "shape prior 2 nm": 0.3705713381884645,
+    "shape prior 2 nm + local variation": 2.8162080360883315,
+    "realistic, 1 copy": 3.179759234502493,
+    "realistic, 10 copies": 1.0646635517149756,
+    "realistic, 30 copies": 0.681132681262375
+   },
+   "3": {
+    "shape known": 0.04474806770395619,
+    "dispersion slopes free": 0.046612644489713334,
+    "local variation": 1.7312084427367225,
+    "shape prior 2 nm": 0.35220395329768056,
+    "shape prior 2 nm + local variation": 2.015025865388432,
+    "realistic, 1 copy": 2.2775095940617427,
+    "realistic, 10 copies": 0.7940055541804535,
+    "realistic, 30 copies": 0.5392033674505584
+   },
+   "5": {
+    "shape known": 0.02951315709626127,
+    "dispersion slopes free": 0.030827100089553437,
+    "local variation": 1.0975035767164874,
+    "shape prior 2 nm": 0.3439652022946795,
+    "shape prior 2 nm + local variation": 1.3584885123174304,
+    "realistic, 1 copy": 1.5270126165081035,
+    "realistic, 10 copies": 0.5818106559063295,
+    "realistic, 30 copies": 0.43432443842065854
+   },
+   "8": {
+    "shape known": 0.020080654122659514,
+    "dispersion slopes free": 0.02099344502267861,
+    "local variation": 0.6986561333009006,
+    "shape prior 2 nm": 0.32843817297884276,
+    "shape prior 2 nm + local variation": 0.9525332318353288,
+    "realistic, 1 copy": 1.0500218908103194,
+    "realistic, 10 copies": 0.4629409389193035,
+    "realistic, 30 copies": 0.38066677451010195
+   }
+  },
+  "five strips TE": {
+   "0": {
+    "shape known": Infinity,
+    "dispersion slopes free": Infinity,
+    "local variation": Infinity,
+    "shape prior 2 nm": Infinity,
+    "shape prior 2 nm + local variation": Infinity,
+    "realistic, 1 copy": Infinity,
+    "realistic, 10 copies": Infinity,
+    "realistic, 30 copies": Infinity
+   },
+   "2": {
+    "shape known": 1.2137666266580571,
+    "dispersion slopes free": 1.62308230064208,
+    "local variation": 9.182402693023109,
+    "shape prior 2 nm": 1.4058230330649613,
+    "shape prior 2 nm + local variation": 11.466413824937385,
+    "realistic, 1 copy": 256.0140019320863,
+    "realistic, 10 copies": 92.80734020758054,
+    "realistic, 30 copies": 63.758616610564275
+   },
+   "3": {
+    "shape known": 0.8073692948734913,
+    "dispersion slopes free": 1.08979655011892,
+    "local variation": 5.897522222141504,
+    "shape prior 2 nm": 0.9593025011874227,
+    "shape prior 2 nm + local variation": 7.435765145286131,
+    "realistic, 1 copy": 170.0896343519735,
+    "realistic, 10 copies": 62.219869591273785,
+    "realistic, 30 copies": 43.35441887462392
+   },
+   "5": {
+    "shape known": 0.4750161505548941,
+    "dispersion slopes free": 0.6621785589975893,
+    "local variation": 3.328403553660664,
+    "shape prior 2 nm": 0.6124487145158718,
+    "shape prior 2 nm + local variation": 4.283142449850923,
+    "realistic, 1 copy": 96.68023736270348,
+    "realistic, 10 copies": 35.65821243051118,
+    "realistic, 30 copies": 25.158684546310557
+   },
+   "8": {
+    "shape known": 0.2856407663497639,
+    "dispersion slopes free": 0.4134729871951699,
+    "local variation": 1.925949549695694,
+    "shape prior 2 nm": 0.44241726010891097,
+    "shape prior 2 nm + local variation": 2.561086736262346,
+    "realistic, 1 copy": 50.93984088853541,
+    "realistic, 10 copies": 18.532935130630918,
+    "realistic, 30 copies": 12.785400494308895
+   }
+  },
+  "best eight strips": {
+   "0": {
+    "shape known": Infinity,
+    "dispersion slopes free": Infinity,
+    "local variation": Infinity,
+    "shape prior 2 nm": Infinity,
+    "shape prior 2 nm + local variation": Infinity,
+    "realistic, 1 copy": Infinity,
+    "realistic, 10 copies": Infinity,
+    "realistic, 30 copies": Infinity
+   },
+   "2": {
+    "shape known": 0.06437887485874531,
+    "dispersion slopes free": 0.06701410611601792,
+    "local variation": 2.567923100774865,
+    "shape prior 2 nm": 0.3721922739177658,
+    "shape prior 2 nm + local variation": 2.8538807756576134,
+    "realistic, 1 copy": 3.2757435039984464,
+    "realistic, 10 copies": 1.0993782004485826,
+    "realistic, 30 copies": 0.7004004792610494
+   },
+   "3": {
+    "shape known": 0.045523803194619974,
+    "dispersion slopes free": 0.04748320097805752,
+    "local variation": 1.7853243324904124,
+    "shape prior 2 nm": 0.3535610296841217,
+    "shape prior 2 nm + local variation": 2.039889362322033,
+    "realistic, 1 copy": 2.3507477956750598,
+    "realistic, 10 copies": 0.8180932387596599,
+    "realistic, 30 copies": 0.5517665864100444
+   },
+   "5": {
+    "shape known": 0.030247561442965965,
+    "dispersion slopes free": 0.03166224620456944,
+    "local variation": 1.1320326895482928,
+    "shape prior 2 nm": 0.34701040376172976,
+    "shape prior 2 nm + local variation": 1.3720193639726277,
+    "realistic, 1 copy": 1.580200542510287,
+    "realistic, 10 copies": 0.596084041854259,
+    "realistic, 30 copies": 0.4408965137566773
+   },
+   "8": {
+    "shape known": 0.020890799795793797,
+    "dispersion slopes free": 0.02192291016317922,
+    "local variation": 0.7202070608729011,
+    "shape prior 2 nm": 0.3326016390929753,
+    "shape prior 2 nm + local variation": 0.958783585541196,
+    "realistic, 1 copy": 1.0865701250746196,
+    "realistic, 10 copies": 0.47020106409664236,
+    "realistic, 30 copies": 0.38353602665196784
+   }
+  },
+  "two-width": {
+   "0": {
+    "shape known": 0.3997050309461428,
+    "dispersion slopes free": 0.7033576904700783,
+    "local variation": 4.483701096762697,
+    "shape prior 2 nm": 1.1165032204026435,
+    "shape prior 2 nm + local variation": 4.815074083028133,
+    "realistic, 1 copy": 6.811998811237886,
+    "realistic, 10 copies": 3.6520846930205453,
+    "realistic, 30 copies": 3.0898459294718186
+   },
+   "2": {
+    "shape known": 0.31191664999021707,
+    "dispersion slopes free": 0.617182185590736,
+    "local variation": 3.7852587456772615,
+    "shape prior 2 nm": 0.9049953548593608,
+    "shape prior 2 nm + local variation": 4.43874421542835,
+    "realistic, 1 copy": 6.760682406683449,
+    "realistic, 10 copies": 3.5437042786982897,
+    "realistic, 30 copies": 2.97644653293642
+   },
+   "3": {
+    "shape known": 0.275788364332588,
+    "dispersion slopes free": 0.5566484850429545,
+    "local variation": 3.309765137411695,
+    "shape prior 2 nm": 0.7506261807436482,
+    "shape prior 2 nm + local variation": 4.048488051647994,
+    "realistic, 1 copy": 6.714884942246654,
+    "realistic, 10 copies": 3.4765061216836433,
+    "realistic, 30 copies": 2.9117523390314197
+   },
+   "5": {
+    "shape known": 0.21852118845563992,
+    "dispersion slopes free": 0.44902688076017944,
+    "local variation": 2.4825917351692914,
+    "shape prior 2 nm": 0.5447088731306543,
+    "shape prior 2 nm + local variation": 3.2197628721974,
+    "realistic, 1 copy": 6.555980594526151,
+    "realistic, 10 copies": 3.3131148761001303,
+    "realistic, 30 copies": 2.7637993501083034
+   },
+   "8": {
+    "shape known": 0.16184966713945959,
+    "dispersion slopes free": 0.33210361419306456,
+    "local variation": 1.6777274465402414,
+    "shape prior 2 nm": 0.41145072719251297,
+    "shape prior 2 nm + local variation": 2.280822063374373,
+    "realistic, 1 copy": 6.066268454119645,
+    "realistic, 10 copies": 2.9861947729270386,
+    "realistic, 30 copies": 2.4813095506477825
+   }
+  }
+ },
+ "prior": {
+  "ten strips TE+TM": {
+   "0.01": {
+    "shared": 0.02969444508495204,
+    "local": 1.097523057160407
+   },
+   "0.03": {
+    "shared": 0.031069268249162132,
+    "local": 1.097678822482764
+   },
+   "0.1": {
+    "shared": 0.041384218889874605,
+    "local": 1.099440922841924
+   },
+   "0.2": {
+    "shared": 0.05665823214712661,
+    "local": 1.1051263073311335
+   },
+   "0.3": {
+    "shared": 0.07078269206294759,
+    "local": 1.1142013075220565
+   },
+   "0.5": {
+    "shared": 0.10027330026357685,
+    "local": 1.140294627771242
+   },
+   "1": {
+    "shared": 0.18047956487154643,
+    "local": 1.2240907771129255
+   },
+   "2": {
+    "shared": 0.3439652022946795,
+    "local": 1.3584885123174304
+   },
+   "3": {
+    "shared": 0.4985810332508544,
+    "local": 1.449217617091434
+   },
+   "5": {
+    "shared": 0.7641465210698521,
+    "local": 1.6164074203166643
+   },
+   "10": {
+    "shared": 1.174394632476521,
+    "local": 2.1539803224670013
+   },
+   "20": {
+    "shared": 1.4555146908999965,
+    "local": 3.5136916390362884
+   }
+  },
+  "two-width": {
+   "0.01": {
+    "shared": 0.21855885133078456,
+    "local": 2.4826152465958327
+   },
+   "0.03": {
+    "shared": 0.21885976539579322,
+    "local": 2.482803325096756
+   },
+   "0.1": {
+    "shared": 0.22223494593522405,
+    "local": 2.484941104281338
+   },
+   "0.2": {
+    "shared": 0.23278559399548138,
+    "local": 2.4919678078778977
+   },
+   "0.3": {
+    "shared": 0.24868765629600129,
+    "local": 2.503608331200403
+   },
+   "0.5": {
+    "shared": 0.2895768300767578,
+    "local": 2.5402796523822664
+   },
+   "1": {
+    "shared": 0.3950328471257432,
+    "local": 2.7015156058375145
+   },
+   "2": {
+    "shared": 0.5447088731306543,
+    "local": 3.2197628721974
+   },
+   "3": {
+    "shared": 0.6627401466142537,
+    "local": 3.8281135412572604
+   },
+   "5": {
+    "shared": 0.9018826497281761,
+    "local": 4.968355952464434
+   },
+   "10": {
+    "shared": 1.568189866727515,
+    "local": 7.217810208911177
+   },
+   "20": {
+    "shared": 2.989613132149848,
+    "local": 10.948698354212981
+   }
+  }
+ }
+}

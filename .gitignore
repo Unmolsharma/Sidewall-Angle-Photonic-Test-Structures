@@ -25,6 +25,7 @@ archive/paper/**/*.log
 archive/paper/**/*.out
 paper/main.pdf
 paper_overleaf.zip
+paper_arxiv.zip
 
 # full-text PDFs of cited papers (copyright; never committed)
 literature_pdfs/

@@ -9,6 +9,7 @@ Run from src/ (main environment):  python make_literature.py
 import html
 import json
 import os
+import re
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REC = os.path.join(REPO, 'results', 'review', 'data', 'literature_records.json')
@@ -19,14 +20,34 @@ MANUAL = {
     'kay1993': dict(type='book', authors=['Steven M. Kay'], title='Fundamentals of Statistical Signal Processing, Volume I: Estimation Theory',
                     venue='Prentice Hall, Upper Saddle River, NJ', year=1993, doi=None, isbn='0133457117',
                     status='VERIFIED (library catalogue and publisher listing, ISBN 0133457117)', topic='design'),
-    'janz2023': dict(type='preprint', authors=['S. Janz', 'S. Dedyulin', 'D.-X. Xu', 'M. Vachon', 'S. Wang', 'R. Cheriton', 'J. Weber'],
-                     title='Measurement Accuracy in Silicon Photonic Ring Resonator Thermometers: Identifying and Mitigating Intrinsic Impairments',
-                     venue='arXiv:2306.15643', year=2023, doi='10.48550/arXiv.2306.15643',
-                     status='VERIFIED (full text read; quotes in results/final/CITATIONS.md)', topic='noise'),
+    # Publisher's version (Opt. Express layout, p. 551) read in the NRC Publications Archive on 2026-12-25; its introduction says
+    # "Wavelength changes down to 1 pm or less can be routinely measured using calibrated tunable lasers".
+    'janz2023': dict(type='journal-article', authors=['S. Janz', 'S. Dedyulin', 'D.-X. Xu', 'M. Vachon', 'S. Wang', 'R. Cheriton', 'J. Weber'],
+                     title='Measurement accuracy in silicon photonic ring resonator thermometers: identifying and mitigating intrinsic impairments',
+                     venue='Optics Express', volume='32', issue='1', page='551-575', year=2024, doi='10.1364/OE.499055',
+                     status='VERIFIED (published version read; 1 pm statement in its introduction)', topic='noise'),
+    'wang2026': dict(type='journal-article', authors=['Fuling Wang', 'Hao You', 'Xiao Xu', 'Liuge Du', 'Chonglei Sun', 'Jia Zhao'],
+                     title='DNN-assisted waveguide width extraction via optical measurement of a single low-order Mach-Zehnder interferometer',
+                     venue='Scientific Reports', volume='16', issue='1', page='12260', year=2026, doi='10.1038/s41598-026-41085-2',
+                     status='VERIFIED (Crossref record; full text read at Europe PMC, PMC13079818)', topic='extraction'),
+    'simsek2026': dict(type='preprint', authors=['Ergun Simsek', 'Shao-Chien Ou', 'Gregory Moille', 'Kartik Srinivasan'],
+                       title='Microring Resonator Dispersion Metrology with Neural Networks', venue='arXiv:2601.19669', year=2026,
+                       doi='10.48550/arXiv.2601.19669', status='VERIFIED (full text read, v1)', topic='extraction'),
+    'shahwar2024': dict(type='journal-article', authors=['Dura Shahwar', 'Hoon Hahn Yoon', 'Suvi-Tuuli Akkanen', 'Diao Li', 'Sidra tul Muntaha', 'Matteo Cherchi',
+                                                         'Timo Aalto', 'Zhipei Sun'],
+                        title='Polarization management in silicon photonics', venue='npj Nanophotonics', volume='1', issue='1', page='35', year=2024,
+                        doi='10.1038/s44310-024-00033-6', status='VERIFIED (Crossref record; publisher version read at the VTT research portal)', topic='sidewall'),
     'leviton2008': dict(type='preprint', authors=['Douglas B. Leviton', 'Bradley J. Frey'],
                         title='Temperature-dependent absolute refractive index measurements of synthetic fused silica',
                         venue='arXiv:0805.0091', year=2008, doi='10.48550/arXiv.0805.0091',
                         status='VERIFIED (full text read; quotes in results/final/CITATIONS.md)', topic='noise'),
+    'tian2021': dict(type='journal-article', authors=['Hao Tian', 'Junqiu Liu', 'Anat Siddharth', 'Rui Ning Wang', 'Terence Blésin', 'Jijun He', 'Tobias J. Kippenberg', 'Sunil A. Bhave'],
+                     title='Magnetic-free silicon nitride integrated optical isolator', venue='Nature Photonics', volume='15', issue='11', page='828-836', year=2021,
+                     doi='10.1038/s41566-021-00882-z', status='VERIFIED (Crossref record; arXiv:2104.01158 read for the sidewall-angle passage)', topic='sidewall'),
+    'mittal2022': dict(type='journal-article', authors=['Vinita Mittal', 'Krishna C. Balram'],
+                       title='Using electrical resistance asymmetries to infer the geometric shapes of foundry patterned nanophotonic structures',
+                       venue='Optics Express', volume='30', issue='18', page='33288', year=2022, doi='10.1364/oe.460803',
+                       status='VERIFIED (Crossref record; arXiv:2204.03591 read)', topic='sidewall'),
     # The DOI 10.6028/NIST.SP.260-137 resolves to the 1998 SP for the original SRM 2519 (1530-1560 nm), not to SRM 2519a, so
     # the 2519a certificate itself (the source of every value we quote) is cited instead (checked 2026-11-16).
     'nist2519a': dict(type='report', authors=['{{National Institute of Standards and Technology}}'],
@@ -63,8 +84,6 @@ BIBFIX = {
     'frey2006': dict(venue='Proc. SPIE, Optomechanical Technologies for Astronomy'),
     'femwell': dict(year=2025),                                               # PyPI: femwell 0.1.12 uploaded 2025-01-06
     'empy': dict(authors=['Lorenzo Bolla'], year=2026),                       # PyPI: ElectroMagneticPython 2.2.3, author L. Bolla, uploaded 2026-01-31
-    # Crossref: the preprint appeared as Opt. Express 32(1), 551 (issued 2023-12-19). The quoted values were read in arXiv v1.
-    'janz2023': dict(note='Published in Optics Express, vol. 32, no. 1, pp. 551, 2024, doi:10.1364/OE.499055'),
 }
 
 # (summary, cite for, relation to our work)
@@ -83,9 +102,17 @@ A = {
                 'Again width and thickness; motivates our question of which readouts add independent information (we find the MZI phase is parallel to the ring n_eff).'),
     'butt2024': ('Extracts core thickness, width offset and core and cladding indices of silicon nitride waveguides with unbalanced MZIs '
                  'across a 300 mm wafer, with relative standard deviations of 0.3% (2.6 nm) for the width offset and 0.5% (1.1 nm) for the '
-                 'thickness, and verifies the maps by predicting other devices.',
+                 'thickness, and verifies the maps by predicting other devices. Assumes perfectly vertical sidewalls (publisher page read).',
                  'wafer-scale multi-parameter extraction and its use for prediction',
                  'Closest in spirit to our parameter set (geometry plus indices); four parameters, no sidewall angle, SiN rather than SOI.'),
+    'wang2026': ('Extracts the width of SOI strips from one low-order MZI with a neural network trained on simulations with vertical walls and '
+                 '220 nm height. One degree less sidewall angle makes the extracted width about 3.8 nm too small; extraction of height and angle is '
+                 'named as an extension.', 'width error per degree of tilt', 'Same trade between width and angle as our 3.84 nm per degree; the angle itself is left open.'),
+    'simsek2026': ('Neural networks that predict ring width and height and the material model from the simulated integrated dispersion of silicon '
+                   'nitride microrings; errors below 1 nm without noise.', 'ring metrology from many resonances', 'Width and height only.'),
+    'shahwar2024': ('Review of polarization management in silicon photonics. In the part on geometry-induced birefringence it says that small changes of '
+                    'sidewall angle or etch depth change the birefringence and that a sidewall angle above 85 degrees is generally required.',
+                    'typical sidewall angle asked of a process', 'Supports the remark that good processes may have tilts below 5 degrees.'),
     'dwivedi2015': ('Measures n_eff and its thermo-optic coefficient over the C-band with three MZIs, accounting for fabrication variability, '
                     'with wafer-scale maps for 450, 600 and 800 nm wide waveguides.',
                     'MZI-based index and dispersion extraction',
@@ -99,19 +126,19 @@ A = {
                     'wafer- and die-scale resonance spread; TE/TM extraction of width and thickness',
                     'Gives the scale against which a 711 pm/deg angle error can be compared; extraction again without the angle.'),
     'zhang2024': ('Extracts n_eff and n_g of SOI rib waveguides (450 x 200 nm, 70 nm slab) from two racetrack rings of different perimeter, '
-                  'with ~1e-3 uncertainty, and estimates the cross-section, which agrees with STEM.',
+                  'with ~1e-3 uncertainty, and estimates width, height, slab and sidewall angle of one design (75.6 deg, within 0.8 deg of STEM). Fab data in the paper: 75-85 deg.',
                   'rib-waveguide index extraction with two racetracks; cross-section check against STEM',
-                  'A rib with a slab, as in our proposal, but the angle is not extracted.'),
+                  'Estimates the angle of a rib optically, without an uncertainty for it. We ask when the data alone determine the angle, and with strips only.'),
     'lu2017': ('Extracts waveguide width and height with sub-nanometre accuracy from racetrack resonators, maps their wafer statistics, and '
                'feeds spatially correlated variations into a layout-aware Monte Carlo circuit simulation.',
                'racetrack-based width/height extraction; correlated variability models',
-               'One of the closest: extraction from resonators assuming the structures share the extracted parameters. We show the angle is invisible to such strips and quantify how the shared-parameter assumption limits an angle extraction.'),
+               'One of the closest: extraction from resonators assuming the structures share the extracted parameters. We show when such strips can see the angle and quantify how the shared-parameter assumption limits an angle extraction.'),
     'nrc2026': ('Patent application: determines waveguide geometry from multiple consecutive resonances of one ring of known cavity length by '
                 'constrained regression. Its background states that methods using several devices must assume they share the same width '
                 'and thickness variations, which "is recognized as often not satisfied", and it treats a non-negligible sidewall angle as '
                 'an input to the index model.',
                 'single-ring geometry extraction; the shared-variation assumption stated as a known weakness',
-                'Closest to our finding on local variation: it avoids multi-device fitting for the same reason our variation analysis exposes. It does not extract the angle.'),
+                'Closest to our finding on local variation: it avoids multi-device fitting for the same reason our variation analysis exposes. It takes the angle as an input.'),
     'xing2023': ('Extracts a granular map of line width and thickness on a silicon photonics wafer and separates layout- and '
                  'location-dependent systematic variation from random variation with a hierarchical model; systematic contributions dominate '
                  'and die-scale line-width variation correlates with pattern density.',
@@ -149,7 +176,13 @@ A = {
     'dai2015': ('Analyses mode hybridization in tapered SOI nanowires with angled sidewalls: the TM fundamental mode converts to '
                 'higher-order TE modes along a taper, with a conversion ratio that can approach 100% for an adiabatic taper.',
                 'the optical effect of a non-vertical sidewall (vertical asymmetry, mode hybridization)',
-                'Shows that the angle acts through the vertical asymmetry it creates; a symmetric strip has none, which is why strips cannot see it to first order.'),
+                'Shows that the angle acts through the vertical asymmetry it creates; a strip with vertical walls has none, which is why strips are blind there and not at a tilt.'),
+    'tian2021': ('Silicon nitride isolator driven by acoustic waves between TE and TM ring modes. Compares the TE/TM difference in free '
+                 'spectral range with simulations against sidewall angle; the angle itself comes from SEM.',
+                 'TE/TM mode spectra related to sidewall angle in rings',
+                 'Closest use of TE/TM ring spectra together with the sidewall angle; the angle is an input there, not a result.'),
+    'mittal2022': ('Infers shapes of foundry-patterned silicon structures from electrical resistance, checked against cross-sections; little sensitivity to the angle.',
+                   'non-optical estimate of etch depth and sidewall angle', 'Alternative route to the profile.'),
     'yoo2022': ('Measures sidewall roughness of vertical and undercut structures with 3D-AFM, with die-level reproducibility better than 2% '
                 'relative standard deviation over 13 dies.',
                 'physical sidewall metrology (3D-AFM) and its throughput',
@@ -232,10 +265,21 @@ def tex(s):
     return s
 
 
+# IEEEtran lowers the case of article titles, so names, acronyms and formulas are put in braces.
+PROTECT = {'3-D', 'Mach', 'Zehnder', 'Python', 'Gmsh', 'Fisher', 'Maxwell', 'I'}
+
+
+def protect(t):
+    def f(m):
+        w = m.group(0)
+        return '{' + w + '}' if w in PROTECT or sum(ch.isupper() for ch in w) > 1 else w
+    return t if '{' in t else re.sub(r'\b[A-Za-z0-9]+(?:-D)?\b', f, t.replace('AIM Photonics', 'AIM~Photonics').replace('3\u2010D', '3-D')).replace('{AIM}~Photonics', '{AIM Photonics}')
+
+
 def bib(key, r):
     au = ' and '.join(tex(x) for x in (r.get('authors') or []))
     t = r.get('type') or ''
-    f = dict(author=au, title='{' + tex(r.get('title')) + '}', year=r.get('year'))
+    f = dict(author=au, title='{' + protect(tex(r.get('title'))) + '}', year=r.get('year'))
     if t in ('journal-article',):
         kind = 'article'
         f.update(journal=tex(r.get('venue')), volume=r.get('volume'), number=r.get('issue'), pages=(r.get('page') or '').replace('-', '--'))
@@ -299,9 +343,8 @@ def main():
     for k in CLOSEST:
         if k in ok:
             L.append(f'- **{k}**: {cite(ok[k])}. *How ours differs:* {A[k][2]}')
-    L += ['', 'All five extract width, thickness (and, in Butt et al., material indices) from rings or interferometers and hold the '
-          'sidewall angle at an assumed value or leave it out. None asks whether the angle is identifiable, which structures make it '
-          'identifiable, or how the shared-parameter assumption limits it; those are the questions of this paper.', '']
+    L += ['', 'All five extract width and thickness (Butt et al. also material indices) from rings or interferometers. Zhang et al. also estimate the '
+          'sidewall angle of one rib; the others hold it at an assumed value or leave it out.', '']
     for t, title in TOPICS:
         L += [f'## {title}', '']
         for k, v in ok.items():

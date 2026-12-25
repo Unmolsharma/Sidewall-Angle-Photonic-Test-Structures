@@ -1,12 +1,14 @@
 \section{Conclusion}
 \label{sec:conclusion}
 
-For a test-chip designer, the results say that strip monitors alone cannot deliver the sidewall angle, that rib rings
-of two widths can, and that the chip then depends on how consistently its structures are made. To first order,
-oxide-clad strips are blind to the angle, because mirror symmetry turns a tilt into a width change. A single rib from a
-separate etch is insufficient, since its own depth and angle use up its information. A second rib width restores
-identifiability: with shared process parameters and a \qty{1}{pm} readout, simulations indicate a bound of
-\qty{0.39}{\degree}, reached by nonlinear fits. Fabrication consistency is the practical limit: with local offsets of
-\qty{0.3}{nm}, \qty{0.3}{\degree} and \qty{0.1}{nm}, one copy gives \qty{4.4}{\degree}, and 34 or 61 copies per
-structure return the bound to twice or 1.5 times its ideal value. Whether a real process keeps its rib-to-strip and
-rib-to-rib offsets small enough is the open experimental question.
+The sidewall angle of an oxide-clad strip is hidden from optical test structures only when the walls are vertical. Mirror
+symmetry makes the mode index an even function of the angle, so the signal is zero there and grows with the tilt. In our
+simulations at a tilt of \qty{5}{\degree}, strip rings of several widths, read in TE and TM, determine the angle without a rib
+etch. The ideal straight-wall bound is \qty{0.03}{\degree}, but with wall shape, dispersion, trends and local variation unknown
+the fitted error is \qty{1.9}{\degree} for one copy of the ten rings and \qty{0.6}{\degree} for ten copies (100 rings). Four
+measurements in ten copies come close with 40 rings, or 20 if TE and TM share a ring. Near \qty{2}{\degree} one copy is not useful. At
+vertical walls strips fail; two rib widths restore a finite bound, but their realistic error is several degrees. Measuring beats
+assuming once the handbook angle is wrong by more than the bound, and it matters for ribs that share the strip's angle, not for
+strips. The natural use is a map that starts from one cross-section, if the wall shape is the same across the wafer. The
+practical limits are local variation, wall shape and the precision of the group index. How much the angle varies between neighboring waveguides is not
+known, and measuring it is the first task for a test chip.

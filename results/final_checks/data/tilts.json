@@ -1,0 +1,642 @@
+{
+ "bounds": {
+  "ten strips TE+TM": {
+   "0": {
+    "shape known": Infinity,
+    "shape prior 2 nm": Infinity,
+    "shape prior 5 nm": Infinity,
+    "local variation": Infinity,
+    "shape prior 2 nm + local variation": Infinity,
+    "dispersion slopes free": Infinity,
+    "realistic, 1 copy": Infinity,
+    "realistic, 10 copies": Infinity,
+    "realistic, 30 copies": Infinity,
+    "rough local variation, 1": Infinity,
+    "rough local variation, 10": Infinity,
+    "rough local variation, 30": Infinity,
+    "readout not averaged, 1": Infinity,
+    "readout not averaged, 10": Infinity,
+    "readout not averaged, 30": Infinity,
+    "copies_for_1_deg_realistic": null
+   },
+   "2": {
+    "shape known": 0.06346894313976688,
+    "shape prior 2 nm": 0.3705713381884645,
+    "shape prior 5 nm": 0.8576910113736075,
+    "local variation": 2.4916019075424574,
+    "shape prior 2 nm + local variation": 2.8162080360883315,
+    "dispersion slopes free": 0.06600099518557367,
+    "realistic, 1 copy": 3.179759234502493,
+    "realistic, 10 copies": 1.0646635517149756,
+    "realistic, 30 copies": 0.681132681262375,
+    "rough local variation, 1": 4.703531109192788,
+    "rough local variation, 10": 1.5625362064448756,
+    "rough local variation, 30": 0.9520622147383039,
+    "readout not averaged, 1": 3.179759234502493,
+    "readout not averaged, 10": 2.2770349735746973,
+    "readout not averaged, 30": 2.0605545182304703,
+    "copies_for_1_deg_realistic": 12
+   },
+   "3": {
+    "shape known": 0.04474806770395619,
+    "shape prior 2 nm": 0.35220395329768056,
+    "shape prior 5 nm": 0.7736434964544732,
+    "local variation": 1.7312084427367225,
+    "shape prior 2 nm + local variation": 2.015025865388432,
+    "dispersion slopes free": 0.046612644489713334,
+    "realistic, 1 copy": 2.2775095940617427,
+    "realistic, 10 copies": 0.7940055541804535,
+    "realistic, 30 copies": 0.5392033674505584,
+    "rough local variation, 1": 3.3482560786030913,
+    "rough local variation, 10": 1.138965626989542,
+    "rough local variation, 30": 0.7190643730898842,
+    "readout not averaged, 1": 2.2775095940617427,
+    "readout not averaged, 10": 1.628960584480678,
+    "readout not averaged, 30": 1.4757332786533865,
+    "copies_for_1_deg_realistic": 6
+   },
+   "5": {
+    "shape known": 0.02951315709626127,
+    "shape prior 2 nm": 0.3439652022946795,
+    "shape prior 5 nm": 0.7641465210698521,
+    "local variation": 1.0975035767164874,
+    "shape prior 2 nm + local variation": 1.3584885123174304,
+    "dispersion slopes free": 0.030827100089553437,
+    "realistic, 1 copy": 1.5270126165081035,
+    "realistic, 10 copies": 0.5818106559063295,
+    "realistic, 30 copies": 0.43432443842065854,
+    "rough local variation, 1": 2.194341837389266,
+    "rough local variation, 10": 0.7933122720871095,
+    "rough local variation, 30": 0.5372555214890878,
+    "readout not averaged, 1": 1.5270126165081035,
+    "readout not averaged, 10": 1.1020355350563888,
+    "readout not averaged, 30": 1.0024416932816025,
+    "copies_for_1_deg_realistic": 3
+   },
+   "8": {
+    "shape known": 0.020080654122659514,
+    "shape prior 2 nm": 0.32843817297884276,
+    "shape prior 5 nm": 0.6888820757376426,
+    "local variation": 0.6986561333009006,
+    "shape prior 2 nm + local variation": 0.9525332318353288,
+    "dispersion slopes free": 0.02099344502267861,
+    "realistic, 1 copy": 1.0500218908103194,
+    "realistic, 10 copies": 0.4629409389193035,
+    "realistic, 30 copies": 0.38066677451010195,
+    "rough local variation, 1": 1.4435240138933503,
+    "rough local variation, 10": 0.5872758338080144,
+    "rough local variation, 30": 0.4373901248169506,
+    "readout not averaged, 1": 1.0500218908103194,
+    "readout not averaged, 10": 0.7808049664343353,
+    "readout not averaged, 30": 0.7167866484885618,
+    "copies_for_1_deg_realistic": 2
+   },
+   "10": {
+    "shape known": 0.016315454119417,
+    "shape prior 2 nm": 0.31321212137078375,
+    "shape prior 5 nm": 0.609861963070635,
+    "local variation": 0.549126291306608,
+    "shape prior 2 nm + local variation": 0.8000043818678595,
+    "dispersion slopes free": 0.017021836896959984,
+    "realistic, 1 copy": 0.8694491861003986,
+    "realistic, 10 copies": 0.4240298681743411,
+    "realistic, 30 copies": 0.36405762049152446,
+    "rough local variation, 1": 1.1606538155199149,
+    "rough local variation, 10": 0.5162264344544176,
+    "rough local variation, 30": 0.4053812567160906,
+    "readout not averaged, 1": 0.8694491861003986,
+    "readout not averaged, 10": 0.6630393417057097,
+    "readout not averaged, 30": 0.613237966023899,
+    "copies_for_1_deg_realistic": 1
+   },
+   "15": {
+    "shape known": 0.0098505406436659,
+    "shape prior 2 nm": 0.28943303428927686,
+    "shape prior 5 nm": 0.5271588001894786,
+    "local variation": 0.332191384987628,
+    "shape prior 2 nm + local variation": 0.5739537553884647,
+    "dispersion slopes free": 0.010154044952653495,
+    "realistic, 1 copy": 0.611770814917276,
+    "realistic, 10 copies": 0.3727313341753511,
+    "realistic, 30 copies": 0.33849174319669045,
+    "rough local variation, 1": 0.7700102925276281,
+    "rough local variation, 10": 0.4221203370407649,
+    "rough local variation, 30": 0.36123229903503984,
+    "readout not averaged, 1": 0.611770814917276,
+    "readout not averaged, 10": 0.49723600611454727,
+    "readout not averaged, 30": 0.4689989248790223,
+    "copies_for_1_deg_realistic": 1
+   }
+  },
+  "two-width": {
+   "0": {
+    "shape known": 0.3997050309461428,
+    "shape prior 2 nm": 1.1165032204026435,
+    "shape prior 5 nm": 2.3701741058837915,
+    "local variation": 4.483701096762697,
+    "shape prior 2 nm + local variation": 4.815074083028133,
+    "dispersion slopes free": 0.7033576904700783,
+    "realistic, 1 copy": 6.811998811237886,
+    "realistic, 10 copies": 3.6520846930205453,
+    "realistic, 30 copies": 3.0898459294718186,
+    "rough local variation, 1": 8.476222192021849,
+    "rough local variation, 10": 4.455306388351089,
+    "rough local variation, 30": 3.667329401093077,
+    "readout not averaged, 1": 6.811998811237886,
+    "readout not averaged, 10": 4.429464656215294,
+    "readout not averaged, 30": 3.868344212432408,
+    "copies_for_1_deg_realistic": null
+   },
+   "2": {
+    "shape known": 0.31191664999021707,
+    "shape prior 2 nm": 0.9049953548593608,
+    "shape prior 5 nm": 1.4014642628630445,
+    "local variation": 3.7852587456772615,
+    "shape prior 2 nm + local variation": 4.43874421542835,
+    "dispersion slopes free": 0.617182185590736,
+    "realistic, 1 copy": 6.760682406683449,
+    "realistic, 10 copies": 3.5437042786982897,
+    "realistic, 30 copies": 2.97644653293642,
+    "rough local variation, 1": 8.794259945751406,
+    "rough local variation, 10": 4.501006227777366,
+    "rough local variation, 30": 3.6111637304876907,
+    "readout not averaged, 1": 6.760682406683449,
+    "readout not averaged, 10": 4.078971770572293,
+    "readout not averaged, 30": 3.5276821594129046,
+    "copies_for_1_deg_realistic": null
+   },
+   "3": {
+    "shape known": 0.275788364332588,
+    "shape prior 2 nm": 0.7506261807436482,
+    "shape prior 5 nm": 1.1140358277010631,
+    "local variation": 3.309765137411695,
+    "shape prior 2 nm + local variation": 4.048488051647994,
+    "dispersion slopes free": 0.5566484850429545,
+    "realistic, 1 copy": 6.714884942246654,
+    "realistic, 10 copies": 3.4765061216836433,
+    "realistic, 30 copies": 2.9117523390314197,
+    "rough local variation, 1": 8.983264710735433,
+    "rough local variation, 10": 4.513429179954333,
+    "rough local variation, 30": 3.568825810208062,
+    "readout not averaged, 1": 6.714884942246654,
+    "readout not averaged, 10": 3.9034934601025237,
+    "readout not averaged, 30": 3.3631690133875503,
+    "copies_for_1_deg_realistic": null
+   },
+   "5": {
+    "shape known": 0.21852118845563992,
+    "shape prior 2 nm": 0.5447088731306543,
+    "shape prior 5 nm": 0.9018826497281761,
+    "local variation": 2.4825917351692914,
+    "shape prior 2 nm + local variation": 3.2197628721974,
+    "dispersion slopes free": 0.44902688076017944,
+    "realistic, 1 copy": 6.555980594526151,
+    "realistic, 10 copies": 3.3131148761001303,
+    "realistic, 30 copies": 2.7637993501083034,
+    "rough local variation, 1": 9.369433072500858,
+    "rough local variation, 10": 4.491491885318184,
+    "rough local variation, 30": 3.446522369484671,
+    "readout not averaged, 1": 6.555980594526151,
+    "readout not averaged, 10": 3.564000338456217,
+    "readout not averaged, 30": 3.0549165239309195,
+    "copies_for_1_deg_realistic": 401315
+   },
+   "8": {
+    "shape known": 0.16184966713945959,
+    "shape prior 2 nm": 0.41145072719251297,
+    "shape prior 5 nm": 0.799839954261672,
+    "local variation": 1.6777274465402414,
+    "shape prior 2 nm + local variation": 2.280822063374373,
+    "dispersion slopes free": 0.33210361419306456,
+    "realistic, 1 copy": 6.066268454119645,
+    "realistic, 10 copies": 2.9861947729270386,
+    "realistic, 30 copies": 2.4813095506477825,
+    "rough local variation, 1": 9.638765609868646,
+    "rough local variation, 10": 4.247901495597572,
+    "rough local variation, 30": 3.1343618182121302,
+    "readout not averaged, 1": 6.066268454119645,
+    "readout not averaged, 10": 3.086356906570968,
+    "readout not averaged, 30": 2.6408711380220438,
+    "copies_for_1_deg_realistic": 87437
+   },
+   "10": {
+    "shape known": 0.13591551301752228,
+    "shape prior 2 nm": 0.36764270590913767,
+    "shape prior 5 nm": 0.7650759936947972,
+    "local variation": 1.346416946745868,
+    "shape prior 2 nm + local variation": 1.8693346730977494,
+    "dispersion slopes free": 0.2754094441001141,
+    "realistic, 1 copy": 5.565633773401953,
+    "realistic, 10 copies": 2.7199693846627633,
+    "realistic, 30 copies": 2.2468197672409524,
+    "rough local variation, 1": 9.28975797128975,
+    "rough local variation, 10": 3.9085177678361345,
+    "rough local variation, 30": 2.8319484778973933,
+    "readout not averaged, 1": 5.565633773401953,
+    "readout not averaged, 10": 2.7942837630064106,
+    "readout not averaged, 30": 2.3959514238771487,
+    "copies_for_1_deg_realistic": 29751
+   },
+   "15": {
+    "shape known": 0.09159451082296174,
+    "shape prior 2 nm": 0.31116548285368845,
+    "shape prior 5 nm": 0.7079192665329431,
+    "local variation": 0.8796850990748463,
+    "shape prior 2 nm + local variation": 1.2720166275163234,
+    "dispersion slopes free": 0.17183223581038856,
+    "realistic, 1 copy": 4.007450511123932,
+    "realistic, 10 copies": 1.9540764189143713,
+    "realistic, 30 copies": 1.5462122103875804,
+    "rough local variation, 1": 6.432814341322223,
+    "rough local variation, 10": 2.644946578029634,
+    "rough local variation, 30": 1.8704043753052606,
+    "readout not averaged, 1": 4.007450511123932,
+    "readout not averaged, 10": 2.163406299925486,
+    "readout not averaged, 30": 1.877127603025736,
+    "copies_for_1_deg_realistic": 702
+   }
+  },
+  "five strips TE": {
+   "0": {
+    "shape known": Infinity,
+    "shape prior 2 nm": Infinity,
+    "shape prior 5 nm": Infinity,
+    "local variation": Infinity,
+    "shape prior 2 nm + local variation": Infinity,
+    "dispersion slopes free": Infinity,
+    "realistic, 1 copy": Infinity,
+    "realistic, 10 copies": Infinity,
+    "realistic, 30 copies": Infinity,
+    "rough local variation, 1": Infinity,
+    "rough local variation, 10": Infinity,
+    "rough local variation, 30": Infinity,
+    "readout not averaged, 1": Infinity,
+    "readout not averaged, 10": Infinity,
+    "readout not averaged, 30": Infinity,
+    "copies_for_1_deg_realistic": null
+   },
+   "2": {
+    "shape known": 1.2137666266580571,
+    "shape prior 2 nm": 1.4058230330649613,
+    "shape prior 5 nm": 1.6774868703576367,
+    "local variation": 9.182402693023109,
+    "shape prior 2 nm + local variation": 11.466413824937385,
+    "dispersion slopes free": 1.62308230064208,
+    "realistic, 1 copy": 256.0140019320863,
+    "realistic, 10 copies": 92.80734020758054,
+    "realistic, 30 copies": 63.758616610564275,
+    "rough local variation, 1": 427.52383309239383,
+    "rough local variation, 10": 139.66079382424059,
+    "rough local variation, 30": 85.52670633843589,
+    "readout not averaged, 1": 256.0140019320863,
+    "readout not averaged, 10": 107.83953027840057,
+    "readout not averaged, 30": 81.07420158713299,
+    "copies_for_1_deg_realistic": null
+   },
+   "3": {
+    "shape known": 0.8073692948734913,
+    "shape prior 2 nm": 0.9593025011874227,
+    "shape prior 5 nm": 1.245194076733235,
+    "local variation": 5.897522222141504,
+    "shape prior 2 nm + local variation": 7.435765145286131,
+    "dispersion slopes free": 1.08979655011892,
+    "realistic, 1 copy": 170.0896343519735,
+    "realistic, 10 copies": 62.219869591273785,
+    "realistic, 30 copies": 43.35441887462392,
+    "rough local variation, 1": 291.32177216595,
+    "rough local variation, 10": 95.4838592518447,
+    "rough local variation, 30": 58.84038078479377,
+    "readout not averaged, 1": 170.0896343519735,
+    "readout not averaged, 10": 70.20003123868295,
+    "readout not averaged, 30": 52.72391751385298,
+    "copies_for_1_deg_realistic": null
+   },
+   "5": {
+    "shape known": 0.4750161505548941,
+    "shape prior 2 nm": 0.6124487145158718,
+    "shape prior 5 nm": 0.9736928954361627,
+    "local variation": 3.328403553660664,
+    "shape prior 2 nm + local variation": 4.283142449850923,
+    "dispersion slopes free": 0.6621785589975893,
+    "realistic, 1 copy": 96.68023736270348,
+    "realistic, 10 copies": 35.65821243051118,
+    "realistic, 30 copies": 25.158684546310557,
+    "rough local variation, 1": 168.98054791720162,
+    "rough local variation, 10": 55.572075906127296,
+    "rough local variation, 30": 34.46934884760544,
+    "readout not averaged, 1": 96.68023736270348,
+    "readout not averaged, 10": 39.33419912831408,
+    "readout not averaged, 30": 29.536586506418743,
+    "copies_for_1_deg_realistic": null
+   },
+   "8": {
+    "shape known": 0.2856407663497639,
+    "shape prior 2 nm": 0.44241726010891097,
+    "shape prior 5 nm": 0.854996665455008,
+    "local variation": 1.925949549695694,
+    "shape prior 2 nm + local variation": 2.561086736262346,
+    "dispersion slopes free": 0.4134729871951699,
+    "realistic, 1 copy": 50.93984088853541,
+    "realistic, 10 copies": 18.532935130630918,
+    "realistic, 30 copies": 12.785400494308895,
+    "rough local variation, 1": 83.71313013798142,
+    "rough local variation, 10": 27.41557543470251,
+    "rough local variation, 30": 16.885199062960424,
+    "readout not averaged, 1": 50.93984088853541,
+    "readout not averaged, 10": 21.764890588167997,
+    "readout not averaged, 30": 16.473610208617696,
+    "copies_for_1_deg_realistic": 163940
+   },
+   "10": {
+    "shape known": 0.22053940043265938,
+    "shape prior 2 nm": 0.3920840915772122,
+    "shape prior 5 nm": 0.8200746349688743,
+    "local variation": 1.4771554696471976,
+    "shape prior 2 nm + local variation": 2.008930070145824,
+    "dispersion slopes free": 0.3239286674338059,
+    "realistic, 1 copy": 34.44601213601786,
+    "realistic, 10 copies": 12.305846893476785,
+    "realistic, 30 copies": 8.296261399027705,
+    "rough local variation, 1": 52.53229946072683,
+    "rough local variation, 10": 17.159878425828648,
+    "rough local variation, 30": 10.534458720114928,
+    "readout not averaged, 1": 34.44601213601786,
+    "readout not averaged, 10": 15.82247855311944,
+    "readout not averaged, 30": 12.105000453724848,
+    "copies_for_1_deg_realistic": 44157
+   },
+   "15": {
+    "shape known": 0.12740574026921314,
+    "shape prior 2 nm": 0.32950970104689964,
+    "shape prior 5 nm": 0.7582860360598066,
+    "local variation": 0.918207331288201,
+    "shape prior 2 nm + local variation": 1.313430199756461,
+    "dispersion slopes free": 0.1858326721936605,
+    "realistic, 1 copy": 12.647635690128801,
+    "realistic, 10 copies": 4.423414430969642,
+    "realistic, 30 copies": 2.965365976828301,
+    "rough local variation, 1": 16.29741119708125,
+    "rough local variation, 10": 5.4231529140665105,
+    "rough local variation, 30": 3.444655925700995,
+    "readout not averaged, 1": 12.647635690128801,
+    "readout not averaged, 10": 7.614327872564974,
+    "readout not averaged, 30": 6.137930676220243,
+    "copies_for_1_deg_realistic": 3197
+   }
+  }
+ },
+ "strip_ratio_neff_ng": {
+  "0": {
+   "strip_TE_400": [
+    0.9998880175824973,
+    1.0005996896331433
+   ],
+   "strip_TE_450": [
+    0.999885402215812,
+    0.9999550428619154
+   ],
+   "strip_TE_500": [
+    0.9999164671447411,
+    0.9999096753390266
+   ],
+   "strip_TE_550": [
+    0.9999269871960987,
+    0.9998802909559265
+   ],
+   "strip_TE_600": [
+    0.9999409929834226,
+    0.9998818933416456
+   ],
+   "strip_TM_400": [
+    0.9999707059628422,
+    1.0012338502648086
+   ],
+   "strip_TM_450": [
+    1.0000102526351276,
+    1.0012271983950376
+   ],
+   "strip_TM_500": [
+    1.0000930819249536,
+    1.0014200989946893
+   ],
+   "strip_TM_550": [
+    1.0002352134185124,
+    1.002298803539929
+   ],
+   "strip_TM_600": [
+    1.000970396887512,
+    1.0085535869508504
+   ]
+  },
+  "2": {
+   "strip_TE_400": [
+    0.9982729546446193,
+    0.9653046843129184
+   ],
+   "strip_TE_450": [
+    1.000098971257696,
+    0.9820874218850923
+   ],
+   "strip_TE_500": [
+    1.001414774251122,
+    0.987261603962329
+   ],
+   "strip_TE_550": [
+    1.0023834766647943,
+    0.9900122736096624
+   ],
+   "strip_TE_600": [
+    1.0031154804344609,
+    0.9917749763032561
+   ],
+   "strip_TM_400": [
+    1.0129818310571015,
+    1.0153487732803825
+   ],
+   "strip_TM_450": [
+    1.0076981473041728,
+    1.0081054570015504
+   ],
+   "strip_TM_500": [
+    0.9999284346025786,
+    0.9946278895684374
+   ],
+   "strip_TM_550": [
+    0.986427442372889,
+    0.9617674942042874
+   ],
+   "strip_TM_600": [
+    0.9546208184973515,
+    0.8339454592387965
+   ]
+  },
+  "5": {
+   "strip_TE_400": [
+    0.9991870094718047,
+    0.8793278575254373
+   ],
+   "strip_TE_450": [
+    1.0041950582143637,
+    0.9541916397456854
+   ],
+   "strip_TE_500": [
+    1.0077260443020652,
+    0.9703427336319608
+   ],
+   "strip_TE_550": [
+    1.0102988994097497,
+    0.9782326741964404
+   ],
+   "strip_TE_600": [
+    1.0122424570719784,
+    0.9831318764687349
+   ],
+   "strip_TM_400": [
+    1.0399598399752017,
+    1.0444804325547263
+   ],
+   "strip_TM_450": [
+    1.0275413143289942,
+    1.0283401338445413
+   ],
+   "strip_TM_500": [
+    1.0097884751762498,
+    0.9995765562930161
+   ],
+   "strip_TM_550": [
+    0.9804077018497415,
+    0.9346701564256047
+   ],
+   "strip_TM_600": [
+    0.9182432739130906,
+    0.7276283081174515
+   ]
+  },
+  "8": {
+   "strip_TE_400": [
+    1.0039752707715053,
+    0.6110460746537473
+   ],
+   "strip_TE_450": [
+    1.012874913306008,
+    0.920942593781951
+   ],
+   "strip_TE_500": [
+    1.019064063762703,
+    0.9546776479082975
+   ],
+   "strip_TE_550": [
+    1.0235289548618178,
+    0.9695339041893757
+   ],
+   "strip_TE_600": [
+    1.0268890454167734,
+    0.9784108068230605
+   ],
+   "strip_TM_400": [
+    1.0760371901167445,
+    1.0832367147864954
+   ],
+   "strip_TM_450": [
+    1.0573164380600915,
+    1.059952670688432
+   ],
+   "strip_TM_500": [
+    1.0311819688457813,
+    1.0202970862555085
+   ],
+   "strip_TM_550": [
+    0.9898427014623093,
+    0.9373083264399039
+   ],
+   "strip_TM_600": [
+    0.9100976589207213,
+    0.7127419751502493
+   ]
+  },
+  "10": {
+   "strip_TE_400": [
+    1.0092808999913456,
+    -1.2742270732882859
+   ],
+   "strip_TE_450": [
+    1.021250959373832,
+    0.8917857995403131
+   ],
+   "strip_TE_500": [
+    1.0295368700229541,
+    0.9440189213061204
+   ],
+   "strip_TE_550": [
+    1.0354787218404315,
+    0.9650743320457092
+   ],
+   "strip_TE_600": [
+    1.0399186222221164,
+    0.9772332958099674
+   ],
+   "strip_TM_400": [
+    1.1054268413865775,
+    1.1146201459532408
+   ],
+   "strip_TM_450": [
+    1.082858695642073,
+    1.0873166478077734
+   ],
+   "strip_TM_500": [
+    1.0518309947215376,
+    1.0421206187466587
+   ],
+   "strip_TM_550": [
+    1.0040061514991814,
+    0.9517515901258223
+   ],
+   "strip_TM_600": [
+    0.9164738380331867,
+    0.7279901287501169
+   ]
+  },
+  "15": {
+   "strip_TE_400": [
+    1.0295302875227985,
+    1.383038542547168
+   ],
+   "strip_TE_450": [
+    1.051572070526291,
+    0.7455286181184568
+   ],
+   "strip_TE_500": [
+    1.0666295791046903,
+    0.9096704570527833
+   ],
+   "strip_TE_550": [
+    1.0772670509551343,
+    0.9560373146096021
+   ],
+   "strip_TE_600": [
+    1.0850918898376845,
+    0.9800650276272278
+   ],
+   "strip_TM_400": [
+    1.1993597676897019,
+    1.2140841390391324
+   ],
+   "strip_TM_450": [
+    1.1681710091620199,
+    1.1785516557601907
+   ],
+   "strip_TM_500": [
+    1.1265620984739098,
+    1.1234446303167516
+   ],
+   "strip_TM_550": [
+    1.0658436191676224,
+    1.0236116142075984
+   ],
+   "strip_TM_600": [
+    0.9658075810650175,
+    0.8143179903790251
+   ]
+  }
+ }
+}
