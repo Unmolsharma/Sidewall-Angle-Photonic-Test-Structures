@@ -445,11 +445,70 @@
 | 0.611771 | half-step check, 15 deg, standard, realistic, 1 copy (deg) | `results/final_checks/data/tilt_checks.json` | `15 : standard : realistic, 1 copy` |
 | 0.00986015 | half-step check, 15 deg, half step, shape known (deg) | `results/final_checks/data/tilt_checks.json` | `15 : half step : shape known` |
 | 0.611541 | half-step check, 15 deg, half step, realistic, 1 copy (deg) | `results/final_checks/data/tilt_checks.json` | `15 : half step : realistic, 1 copy` |
+| -50.7321 | prediction of a 500 nm strip, 1 copies: error_per_degree_pm | `results/why_it_matters/data/why.json` | `prediction : strip : 1 : error_per_degree_pm` |
+| 1.52701 | prediction of a 500 nm strip, 1 copies: crossover_deg | `results/why_it_matters/data/why.json` | `prediction : strip : 1 : crossover_deg` |
+| 0.366926 | prediction of a 500 nm strip, 1 copies: fitted_error_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : strip : 1 : fitted_error_pm  (x 0.001)` |
+| 0.358654 | prediction of a 500 nm strip, 1 copies: fixed_error_pm_if_handbook_right (nm) | `results/why_it_matters/data/why.json` | `prediction : strip : 1 : fixed_error_pm_if_handbook_right  (x 0.001)` |
+| 0.817833 | prediction of a 500 nm strip, 1 copies: own_local_variation_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : strip : 1 : own_local_variation_pm  (x 0.001)` |
+| 0.389611 | prediction of a 500 nm strip, 1 copies: angle fixed, handbook 3 deg wrong (nm) | `results/why_it_matters/data/why.json` | `prediction : strip : 1 : fixed_error_pm : 3  (x 0.001)` |
+| -36.8114 | prediction of a 500 nm strip, 10 copies: error_per_degree_pm | `results/why_it_matters/data/why.json` | `prediction : strip : 10 : error_per_degree_pm` |
+| 0.581811 | prediction of a 500 nm strip, 10 copies: crossover_deg | `results/why_it_matters/data/why.json` | `prediction : strip : 10 : crossover_deg` |
+| 0.116765 | prediction of a 500 nm strip, 10 copies: fitted_error_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : strip : 10 : fitted_error_pm  (x 0.001)` |
+| 0.114784 | prediction of a 500 nm strip, 10 copies: fixed_error_pm_if_handbook_right (nm) | `results/why_it_matters/data/why.json` | `prediction : strip : 10 : fixed_error_pm_if_handbook_right  (x 0.001)` |
+| 0.817833 | prediction of a 500 nm strip, 10 copies: own_local_variation_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : strip : 10 : own_local_variation_pm  (x 0.001)` |
+| 0.159283 | prediction of a 500 nm strip, 10 copies: angle fixed, handbook 3 deg wrong (nm) | `results/why_it_matters/data/why.json` | `prediction : strip : 10 : fixed_error_pm : 3  (x 0.001)` |
+| -637.601 | prediction of a 500 nm rib, 1 copies: error_per_degree_pm | `results/why_it_matters/data/why.json` | `prediction : rib : 1 : error_per_degree_pm` |
+| 1.52701 | prediction of a 500 nm rib, 1 copies: crossover_deg | `results/why_it_matters/data/why.json` | `prediction : rib : 1 : crossover_deg` |
+| 1.57242 | prediction of a 500 nm rib, 1 copies: fitted_error_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 1 : fitted_error_pm  (x 0.001)` |
+| 1.23473 | prediction of a 500 nm rib, 1 copies: fixed_error_pm_if_handbook_right (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 1 : fixed_error_pm_if_handbook_right  (x 0.001)` |
+| 0.466251 | prediction of a 500 nm rib, 1 copies: own_local_variation_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 1 : own_local_variation_pm  (x 0.001)` |
+| 1.33488 | prediction of a 500 nm rib, 1 copies: etch_depth_error_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 1 : etch_depth_error_pm  (x 0.001)` |
+| 1.37963 | prediction of a 500 nm rib, 1 copies: own_wall_shape_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 1 : own_wall_shape_pm  (x 0.001)` |
+| 2.2767 | prediction of a 500 nm rib, 1 copies: angle fixed, handbook 3 deg wrong (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 1 : fixed_error_pm : 3  (x 0.001)` |
+| -680.383 | prediction of a 500 nm rib, 10 copies: error_per_degree_pm | `results/why_it_matters/data/why.json` | `prediction : rib : 10 : error_per_degree_pm` |
+| 0.581811 | prediction of a 500 nm rib, 10 copies: crossover_deg | `results/why_it_matters/data/why.json` | `prediction : rib : 10 : crossover_deg` |
+| 1.10421 | prediction of a 500 nm rib, 10 copies: fitted_error_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 10 : fitted_error_pm  (x 0.001)` |
+| 1.03081 | prediction of a 500 nm rib, 10 copies: fixed_error_pm_if_handbook_right (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 10 : fixed_error_pm_if_handbook_right  (x 0.001)` |
+| 0.466251 | prediction of a 500 nm rib, 10 copies: own_local_variation_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 10 : own_local_variation_pm  (x 0.001)` |
+| 1.33488 | prediction of a 500 nm rib, 10 copies: etch_depth_error_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 10 : etch_depth_error_pm  (x 0.001)` |
+| 1.37963 | prediction of a 500 nm rib, 10 copies: own_wall_shape_pm (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 10 : own_wall_shape_pm  (x 0.001)` |
+| 2.28667 | prediction of a 500 nm rib, 10 copies: angle fixed, handbook 3 deg wrong (nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 10 : fixed_error_pm : 3  (x 0.001)` |
+| -667.442 | rib, etch depth (pm per nm) | `results/why_it_matters/data/why.json` | `prediction : rib : 10 : etch_depth_pm_per_nm` |
+| 1.2137 | handbook prior 2 deg, 1 copies (deg) | `results/why_it_matters/data/why.json` | `handbook_prior : 2 deg : 1` |
+| 1.50768 | TE and TM from one ring, ten measurements, five rings, 1 copies (deg) | `results/why_it_matters/data/why.json` | `same_ring : ten measurements, five rings : 1` |
+| 1.64338 | TE and TM from one ring, four measurements, two rings, 1 copies (deg) | `results/why_it_matters/data/why.json` | `same_ring : four measurements, two rings : 1` |
+| 0.558652 | handbook prior 2 deg, 10 copies (deg) | `results/why_it_matters/data/why.json` | `handbook_prior : 2 deg : 10` |
+| 0.578045 | TE and TM from one ring, ten measurements, five rings, 10 copies (deg) | `results/why_it_matters/data/why.json` | `same_ring : ten measurements, five rings : 10` |
+| 0.613131 | TE and TM from one ring, four measurements, two rings, 10 copies (deg) | `results/why_it_matters/data/why.json` | `same_ring : four measurements, two rings : 10` |
+| 1.05472 | angle of a die relative to the wafer average, 1 copies (deg) | `results/why_it_matters/data/why.json` | `wafer_map : 1` |
+| 0.33353 | angle of a die relative to the wafer average, 10 copies (deg) | `results/why_it_matters/data/why.json` | `wafer_map : 10` |
+| 0.192564 | angle of a die relative to the wafer average, 30 copies (deg) | `results/why_it_matters/data/why.json` | `wafer_map : 30` |
+| 0.0249837 | false bound at vertical walls, EMpy, original averaging, indices known (deg) | `results/why_it_matters/data/solver_lesson.json` | `bounds : EMpy, original averaging : indices_known` |
+| 4.83678 | largest departure of R from 1, EMpy, original averaging (%) | `results/why_it_matters/data/solver_lesson.json` | `bounds : EMpy, original averaging : max_ratio_error  (x 100)` |
+| 0.248501 | false bound at vertical walls, EMpy, cell-exact averaging, indices known (deg) | `results/why_it_matters/data/solver_lesson.json` | `bounds : EMpy, cell-exact averaging : indices_known` |
+| 1.04129 | largest departure of R from 1, EMpy, cell-exact averaging (%) | `results/why_it_matters/data/solver_lesson.json` | `bounds : EMpy, cell-exact averaging : max_ratio_error  (x 100)` |
+| 0.728725 | false bound at vertical walls, femwell, remeshed, indices known (deg) | `results/why_it_matters/data/solver_lesson.json` | `bounds : femwell, remeshed : indices_known` |
+| 0.769106 | false bound at vertical walls, femwell, remeshed, ideal case (deg) | `results/why_it_matters/data/solver_lesson.json` | `bounds : femwell, remeshed : ideal_case` |
+| 0.166062 | largest departure of R from 1, femwell, remeshed (%) | `results/why_it_matters/data/solver_lesson.json` | `bounds : femwell, remeshed : max_ratio_error  (x 100)` |
+| 2.0733 | false bound at vertical walls, femwell, moved nodes, indices known (deg) | `results/why_it_matters/data/solver_lesson.json` | `bounds : femwell, moved nodes : indices_known` |
+| 2.91382 | false bound at vertical walls, femwell, moved nodes, ideal case (deg) | `results/why_it_matters/data/solver_lesson.json` | `bounds : femwell, moved nodes : ideal_case` |
+| 0.0970397 | largest departure of R from 1, femwell, moved nodes (%) | `results/why_it_matters/data/solver_lesson.json` | `bounds : femwell, moved nodes : max_ratio_error  (x 100)` |
+| 17.532 | false bound, moved nodes, step x0.5 (deg) | `results/why_it_matters/data/solver_lesson.json` | `femwell_steps_ideal_case : moved nodes, step x0.5` |
+| 0.634923 | false bound, moved nodes, step x2 (deg) | `results/why_it_matters/data/solver_lesson.json` | `femwell_steps_ideal_case : moved nodes, step x2` |
+| 0.790636 | EMpy (cell-exact) against femwell, ten strips, largest n_eff difference (%) | `results/why_it_matters/data/solver_lesson.json` | `agreement : corrected : neff_max_rel_diff_ten_strips  (x 100)` |
+| 5.81607 | EMpy (cell-exact) against femwell, 30 structures, median difference of dneff_dw (%) | `results/why_it_matters/data/solver_lesson.json` | `agreement : corrected : median_derivative_diff_all : dneff_dw  (x 100)` |
+| 4.74201 | EMpy (cell-exact) against femwell, 30 structures, median difference of dneff_dt (%) | `results/why_it_matters/data/solver_lesson.json` | `agreement : corrected : median_derivative_diff_all : dneff_dt  (x 100)` |
+| 5.90955 | EMpy (cell-exact) against femwell, 30 structures, median difference of dneff_da (%) | `results/why_it_matters/data/solver_lesson.json` | `agreement : corrected : median_derivative_diff_all : dneff_da  (x 100)` |
+| 13.3016 | EMpy (cell-exact) against femwell, 30 structures, median difference of dng_dw (%) | `results/why_it_matters/data/solver_lesson.json` | `agreement : corrected : median_derivative_diff_all : dng_dw  (x 100)` |
+| 8.19902 | EMpy (cell-exact) against femwell, 30 structures, median difference of dng_dt (%) | `results/why_it_matters/data/solver_lesson.json` | `agreement : corrected : median_derivative_diff_all : dng_dt  (x 100)` |
+| 13.9974 | EMpy (cell-exact) against femwell, 30 structures, median difference of dng_da (%) | `results/why_it_matters/data/solver_lesson.json` | `agreement : corrected : median_derivative_diff_all : dng_da  (x 100)` |
+| 0.916474 | n_eff ratio R, TM 600 nm, tilt 10 deg | `results/final_checks/data/tilts.json` | `strip_ratio_neff_ng : 10 : strip_TM_600 : 0` |
 
 ## Model inputs and quoted values
 
 | Value | What | Source |
 |---|---|---|
+| 3.8 | Wang et al. 2026: width error (nm) per degree of sidewall angle | full text, Europe PMC PMC13079818 |
 | 0.3 0.1 | local variation: nm, deg; nm (assumed) | src/wall_shape_core.py MOD |
 | 0.6 0.2 | rough case (assumed) | src/final_checks_analysis.py ROUGH |
 | 2.75e-6 1.07e-3 4.26 1.55 | noise for 1 pm, L = 100 um, n_g = 4.26, at 1.55 um | results/montecarlo noise model (noise_sourced.py) |

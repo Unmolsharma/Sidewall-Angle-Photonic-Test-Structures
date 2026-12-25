@@ -1,3 +1,24 @@
+# arXiv version, 2026-12-25
+
+No existing result changed. New numbers come from `src/why_it_matters.py` and `src/solver_lesson.py` (`results/why_it_matters/`),
+which use saved solves only.
+
+**New.** Section "When is measuring better than assuming?" with Fig. 6; "Mapping the angle across a wafer"; TE and TM read from one
+ring; appendix paragraph and Table IV on false angle information from derivative errors; four contributions instead of three.
+
+**Changed in meaning.**
+- Introduction: what the angle is for. The fitted width hides a wrong angle for strips; ribs show it, if they share the strip's angle.
+- The bound is called a Bayesian (hybrid) Cramer-Rao bound, not the limit of an unbiased fit.
+- The signal is proportional to the tilt at small tilts only; the 600 nm TM strip levels off (Fig. 2b), "consistent with" mode mixing.
+- "Ten copies" is stated as 100 rings, with the 40- and 20-ring options beside it.
+- At vertical walls strips fail; two rib widths give a finite bound but several degrees in the realistic case.
+
+**Wording and references.** "Other work extracted", "data used by Zhang et al."; Janz et al. cited as published (Opt. Express 32, 551);
+capitals protected in `refs.bib`; added Wang et al. 2026 and Simsek et al. 2026; Butt et al. assume vertical walls.
+
+**Shortened.** Related work, Nonlinear fits, Appendices C and D (the rib table became text), Conclusion. Fig. 5 is one column wide.
+Dropped: the comparison with the trimming range of Jayatilleka et al. and the sentence that the mismatch affects most circuits.
+
 # Rewrite of 2026-12-25: tilted walls
 
 The previous version (v5, "strips are blind to the angle, two rib widths fix it") is in `paper/archive/v5`, with its own

@@ -134,9 +134,38 @@ def extra(d):
         for l in ('standard', 'half step'):
             for k in ('shape known', 'realistic, 1 copy'):
                 d(f'half-step check, {a} deg, {l}, {k} (deg)', FC + 'tilt_checks.json', a, l, k)
+    Y = 'results/why_it_matters/data/why.json'
+    for dev in ('strip', 'rib'):
+        for N in ('1', '10'):
+            for k in ('error_per_degree_pm', 'crossover_deg'):
+                d(f'prediction of a 500 nm {dev}, {N} copies: {k}', Y, 'prediction', dev, N, k)
+            for k in ('fitted_error_pm', 'fixed_error_pm_if_handbook_right', 'own_local_variation_pm') + (('etch_depth_error_pm', 'own_wall_shape_pm') if dev == 'rib' else ()):
+                d(f'prediction of a 500 nm {dev}, {N} copies: {k} (nm)', Y, 'prediction', dev, N, k, scale=1e-3)
+            d(f'prediction of a 500 nm {dev}, {N} copies: angle fixed, handbook 3 deg wrong (nm)', Y, 'prediction', dev, N, 'fixed_error_pm', '3', scale=1e-3)
+    d('rib, etch depth (pm per nm)', Y, 'prediction', 'rib', '10', 'etch_depth_pm_per_nm')
+    for N in ('1', '10'):
+        d(f'handbook prior 2 deg, {N} copies (deg)', Y, 'handbook_prior', '2 deg', N)
+        for k in ('ten measurements, five rings', 'four measurements, two rings'):
+            d(f'TE and TM from one ring, {k}, {N} copies (deg)', Y, 'same_ring', k, N)
+    for N in ('1', '10', '30'):
+        d(f'angle of a die relative to the wafer average, {N} copies (deg)', Y, 'wafer_map', N)
+    Y = 'results/why_it_matters/data/solver_lesson.json'
+    for k in get(Y, 'bounds'):
+        d(f'false bound at vertical walls, {k}, indices known (deg)', Y, 'bounds', k, 'indices_known')
+        if get(Y, 'bounds', k, 'ideal_case'):
+            d(f'false bound at vertical walls, {k}, ideal case (deg)', Y, 'bounds', k, 'ideal_case')
+        d(f'largest departure of R from 1, {k} (%)', Y, 'bounds', k, 'max_ratio_error', scale=100)
+    for f in ('0.5', '2'):
+        d(f'false bound, moved nodes, step x{f} (deg)', Y, 'femwell_steps_ideal_case', f'moved nodes, step x{f}')
+    d('EMpy (cell-exact) against femwell, ten strips, largest n_eff difference (%)', Y, 'agreement', 'corrected', 'neff_max_rel_diff_ten_strips', scale=100)
+    for k in get(Y, 'agreement', 'corrected', 'median_derivative_diff_all'):
+        d(f'EMpy (cell-exact) against femwell, 30 structures, median difference of {k} (%)', Y, 'agreement', 'corrected', 'median_derivative_diff_all', k, scale=100)
+    a = 'strip_TM_600'
+    d('n_eff ratio R, TM 600 nm, tilt 10 deg', FC + 'tilts.json', 'strip_ratio_neff_ng', '10', a, 0)
 
 
 INPUT = [
+    ('3.8', 'Wang et al. 2026: width error (nm) per degree of sidewall angle', 'full text, Europe PMC PMC13079818'),
     ('0.3 0.1', 'local variation: nm, deg; nm (assumed)', 'src/wall_shape_core.py MOD'), ('0.6 0.2', 'rough case (assumed)', 'src/final_checks_analysis.py ROUGH'),
     ('2.75e-6 1.07e-3 4.26 1.55', 'noise for 1 pm, L = 100 um, n_g = 4.26, at 1.55 um', 'results/montecarlo noise model (noise_sourced.py)'),
     ('1.1e-5 1.0e-3', 'fitting errors of Xing et al. 2018', 'results/final/CITATIONS.md'), ('1.4e-3', 'n_eff error of Zhang et al. 2024', 'full text read by U. Sharma'),
