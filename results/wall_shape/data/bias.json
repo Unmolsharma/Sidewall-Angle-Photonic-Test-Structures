@@ -1,0 +1,302 @@
+{
+ "5": {
+  "ten strips TE+TM": {
+   "bow on strips": {
+    "shared_fit": 0.2405346579645599,
+    "fit_weighted_for_local_variation": -0.5486724821393132
+   },
+   "foot10 on strips": {
+    "shared_fit": 0.0031315758062261277,
+    "fit_weighted_for_local_variation": 0.2447578652999428
+   },
+   "foot20 on strips": {
+    "shared_fit": 0.02664654911348421,
+    "fit_weighted_for_local_variation": 0.3397639660599577
+   },
+   "foot40 on strips": {
+    "shared_fit": 0.08631686558854731,
+    "fit_weighted_for_local_variation": 0.4088524646207024
+   },
+   "round10 on strips": {
+    "shared_fit": 0.1553608598791218,
+    "fit_weighted_for_local_variation": -0.10015867156576735
+   },
+   "round20 on strips": {
+    "shared_fit": 0.2215978101819085,
+    "fit_weighted_for_local_variation": -0.1055459814852112
+   },
+   "round40 on strips": {
+    "shared_fit": 0.28385978911320114,
+    "fit_weighted_for_local_variation": -0.04702905869505188
+   }
+  },
+  "five strips TE": {
+   "bow on strips": {
+    "shared_fit": -0.12507020225826762,
+    "fit_weighted_for_local_variation": -1.1448433113549117
+   },
+   "foot10 on strips": {
+    "shared_fit": 0.12790554948288707,
+    "fit_weighted_for_local_variation": 0.48839718261358656
+   },
+   "foot20 on strips": {
+    "shared_fit": 0.177554679442125,
+    "fit_weighted_for_local_variation": 0.6238546004395188
+   },
+   "foot40 on strips": {
+    "shared_fit": 0.2355662616699691,
+    "fit_weighted_for_local_variation": 0.6787990938025565
+   },
+   "round10 on strips": {
+    "shared_fit": 0.011444694507005033,
+    "fit_weighted_for_local_variation": -0.30962216942629
+   },
+   "round20 on strips": {
+    "shared_fit": 0.05178852918863219,
+    "fit_weighted_for_local_variation": -0.3577871426760383
+   },
+   "round40 on strips": {
+    "shared_fit": 0.12155543404357845,
+    "fit_weighted_for_local_variation": -0.29546069735195085
+   }
+  },
+  "best eight strips": {
+   "bow on strips": {
+    "shared_fit": 0.24776278547459116,
+    "fit_weighted_for_local_variation": -0.5048540100212533
+   },
+   "foot10 on strips": {
+    "shared_fit": 0.0008627608941675542,
+    "fit_weighted_for_local_variation": 0.23377828201129228
+   },
+   "foot20 on strips": {
+    "shared_fit": 0.023829139718652338,
+    "fit_weighted_for_local_variation": 0.3242205824485935
+   },
+   "foot40 on strips": {
+    "shared_fit": 0.08345353990573343,
+    "fit_weighted_for_local_variation": 0.3920702834772812
+   },
+   "round10 on strips": {
+    "shared_fit": 0.15809483775661703,
+    "fit_weighted_for_local_variation": -0.08783199239185445
+   },
+   "round20 on strips": {
+    "shared_fit": 0.2249010305580818,
+    "fit_weighted_for_local_variation": -0.08857064567768168
+   },
+   "round40 on strips": {
+    "shared_fit": 0.2870743164183113,
+    "fit_weighted_for_local_variation": -0.029208606354272408
+   }
+  },
+  "two-width": {
+   "bow on strips": {
+    "shared_fit": -0.3188517957042767,
+    "fit_weighted_for_local_variation": -0.9351559834502998
+   },
+   "foot10 on strips": {
+    "shared_fit": 0.0452417363762688,
+    "fit_weighted_for_local_variation": 0.3417249107049081
+   },
+   "foot20 on strips": {
+    "shared_fit": 0.054095739287194036,
+    "fit_weighted_for_local_variation": 0.43515988433880026
+   },
+   "foot40 on strips": {
+    "shared_fit": 0.04602631163075842,
+    "fit_weighted_for_local_variation": 0.4632627527664654
+   },
+   "round10 on strips": {
+    "shared_fit": 0.005598676919423465,
+    "fit_weighted_for_local_variation": -0.21728767400172797
+   },
+   "round20 on strips": {
+    "shared_fit": 0.02886645756989947,
+    "fit_weighted_for_local_variation": -0.2483013331779091
+   },
+   "round40 on strips": {
+    "shared_fit": 0.0822166994554817,
+    "fit_weighted_for_local_variation": -0.1915935383697263
+   },
+   "bow on ribs": {
+    "shared_fit": 0.16289615001045038,
+    "fit_weighted_for_local_variation": 0.1933819428723605
+   },
+   "foot10 on ribs": {
+    "shared_fit": 0.12881161666157756,
+    "fit_weighted_for_local_variation": 0.004030462489134384
+   },
+   "foot20 on ribs": {
+    "shared_fit": 0.17702915287660073,
+    "fit_weighted_for_local_variation": 0.0191260244647439
+   },
+   "foot40 on ribs": {
+    "shared_fit": 0.2390402895992048,
+    "fit_weighted_for_local_variation": 0.05640594994794906
+   },
+   "round10 on ribs": {
+    "shared_fit": 0.02520545648571135,
+    "fit_weighted_for_local_variation": 0.05037466038923982
+   },
+   "round20 on ribs": {
+    "shared_fit": 0.036411676563298204,
+    "fit_weighted_for_local_variation": 0.06401248129353523
+   },
+   "round40 on ribs": {
+    "shared_fit": 0.035755305723312404,
+    "fit_weighted_for_local_variation": 0.05906928984636657
+   }
+  }
+ },
+ "2": {
+  "ten strips TE+TM": {
+   "bow on strips": {
+    "shared_fit": 0.4838398265488306,
+    "fit_weighted_for_local_variation": -0.9710129586043919
+   },
+   "foot10 on strips": {
+    "shared_fit": -0.07339157061384373,
+    "fit_weighted_for_local_variation": 0.3796488050310576
+   },
+   "foot20 on strips": {
+    "shared_fit": -0.07043536542639353,
+    "fit_weighted_for_local_variation": 0.513237624358241
+   },
+   "foot40 on strips": {
+    "shared_fit": -0.010673396276624853,
+    "fit_weighted_for_local_variation": 0.5867503803422763
+   },
+   "round10 on strips": {
+    "shared_fit": 0.23591567226121637,
+    "fit_weighted_for_local_variation": -0.23444091646298673
+   },
+   "round20 on strips": {
+    "shared_fit": 0.3238081864611249,
+    "fit_weighted_for_local_variation": -0.27632676403301426
+   },
+   "round40 on strips": {
+    "shared_fit": 0.38765323675696994,
+    "fit_weighted_for_local_variation": -0.21917416545462134
+   }
+  },
+  "five strips TE": {
+   "bow on strips": {
+    "shared_fit": -0.36697296570409815,
+    "fit_weighted_for_local_variation": -2.9449497976147327
+   },
+   "foot10 on strips": {
+    "shared_fit": 0.2290698094666447,
+    "fit_weighted_for_local_variation": 1.106203751544915
+   },
+   "foot20 on strips": {
+    "shared_fit": 0.2910833360584499,
+    "fit_weighted_for_local_variation": 1.3892869495069076
+   },
+   "foot40 on strips": {
+    "shared_fit": 0.3413148752403078,
+    "fit_weighted_for_local_variation": 1.442368459325185
+   },
+   "round10 on strips": {
+    "shared_fit": -0.09150485282354794,
+    "fit_weighted_for_local_variation": -0.9254681427832345
+   },
+   "round20 on strips": {
+    "shared_fit": -0.06270545778855549,
+    "fit_weighted_for_local_variation": -1.1191121103789379
+   },
+   "round40 on strips": {
+    "shared_fit": 0.015624233265719649,
+    "fit_weighted_for_local_variation": -1.0513460297221673
+   }
+  },
+  "best eight strips": {
+   "bow on strips": {
+    "shared_fit": 0.49085395495175543,
+    "fit_weighted_for_local_variation": -0.8764453540570598
+   },
+   "foot10 on strips": {
+    "shared_fit": -0.07573018894219183,
+    "fit_weighted_for_local_variation": 0.35520508983708726
+   },
+   "foot20 on strips": {
+    "shared_fit": -0.07325762947098582,
+    "fit_weighted_for_local_variation": 0.47880426383579255
+   },
+   "foot40 on strips": {
+    "shared_fit": -0.013458814676915556,
+    "fit_weighted_for_local_variation": 0.5498129457439171
+   },
+   "round10 on strips": {
+    "shared_fit": 0.23849247504262105,
+    "fit_weighted_for_local_variation": -0.20880382414182289
+   },
+   "round20 on strips": {
+    "shared_fit": 0.32693955346664444,
+    "fit_weighted_for_local_variation": -0.24058737556150067
+   },
+   "round40 on strips": {
+    "shared_fit": 0.3907445641307693,
+    "fit_weighted_for_local_variation": -0.18118443017815425
+   }
+  },
+  "two-width": {
+   "bow on strips": {
+    "shared_fit": -0.42133903965669417,
+    "fit_weighted_for_local_variation": -1.1300998280108987
+   },
+   "foot10 on strips": {
+    "shared_fit": 0.033889622795823235,
+    "fit_weighted_for_local_variation": 0.30256131255505603
+   },
+   "foot20 on strips": {
+    "shared_fit": 0.03153939677548806,
+    "fit_weighted_for_local_variation": 0.37370611561092426
+   },
+   "foot40 on strips": {
+    "shared_fit": 0.0010268675343820517,
+    "fit_weighted_for_local_variation": 0.35907861980256106
+   },
+   "round10 on strips": {
+    "shared_fit": -0.013573955340307796,
+    "fit_weighted_for_local_variation": -0.25290072144517844
+   },
+   "round20 on strips": {
+    "shared_fit": 0.0028233630048914416,
+    "fit_weighted_for_local_variation": -0.29831296628669923
+   },
+   "round40 on strips": {
+    "shared_fit": 0.05291942476740333,
+    "fit_weighted_for_local_variation": -0.24827665589158518
+   },
+   "bow on ribs": {
+    "shared_fit": 0.21569724105255833,
+    "fit_weighted_for_local_variation": 0.4226975168624959
+   },
+   "foot10 on ribs": {
+    "shared_fit": 0.17671866495116423,
+    "fit_weighted_for_local_variation": 0.03473847753954136
+   },
+   "foot20 on ribs": {
+    "shared_fit": 0.23902196388963443,
+    "fit_weighted_for_local_variation": 0.07677268888306744
+   },
+   "foot40 on ribs": {
+    "shared_fit": 0.31941598476928734,
+    "fit_weighted_for_local_variation": 0.16667155116250204
+   },
+   "round10 on ribs": {
+    "shared_fit": 0.03526147824991943,
+    "fit_weighted_for_local_variation": 0.10455914545133357
+   },
+   "round20 on ribs": {
+    "shared_fit": 0.04991205875947741,
+    "fit_weighted_for_local_variation": 0.13434346808348585
+   },
+   "round40 on ribs": {
+    "shared_fit": 0.04826366971203583,
+    "fit_weighted_for_local_variation": 0.1249939381308776
+   }
+  }
+ }
+}

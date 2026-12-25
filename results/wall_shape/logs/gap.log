@@ -1,0 +1,13 @@
+as specified                     {'two-width': [6.556, 3.313, 2.764], 'ten strips TE+TM': [1.527, 0.582, 0.434]}
+no trends                        {'two-width': [6.291, 2.578, 1.917], 'ten strips TE+TM': [1.511, 0.579, 0.432]}
+dispersion slopes known          {'two-width': [3.456, 2.473, 2.247], 'ten strips TE+TM': [1.359, 0.56, 0.424]}
+shape known                      {'two-width': [6.366, 2.942, 2.283], 'ten strips TE+TM': [1.485, 0.475, 0.276]}
+slope prior 0.1e-3 per 50 nm     {'two-width': [3.613, 2.634, 2.425], 'ten strips TE+TM': [1.502, 0.581, 0.434]}
+slope prior 0.2e-3 per 50 nm     {'two-width': [3.993, 2.834, 2.551], 'ten strips TE+TM': [1.52, 0.582, 0.434]}
+slope prior 0.3e-3 per 50 nm     {'two-width': [4.437, 2.986, 2.629], 'ten strips TE+TM': [1.524, 0.582, 0.434]}
+slope prior 0.5e-3 per 50 nm     {'two-width': [5.181, 3.15, 2.701], 'ten strips TE+TM': [1.526, 0.582, 0.434]}
+slope prior 0.7e-3 per 50 nm     {'two-width': [5.651, 3.22, 2.729], 'ten strips TE+TM': [1.526, 0.582, 0.434]}
+slope prior 1e-3 per 50 nm       {'two-width': [6.03, 3.264, 2.746], 'ten strips TE+TM': [1.527, 0.582, 0.434]}
+slope prior 3e-3 per 50 nm       {'two-width': [6.486, 3.307, 2.762], 'ten strips TE+TM': [1.527, 0.582, 0.434]}
+slope prior 10e-3 per 50 nm      {'two-width': [6.55, 3.313, 2.764], 'ten strips TE+TM': [1.527, 0.582, 0.434]}
+wrote gap.json
